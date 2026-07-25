@@ -1,0 +1,24 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : SOT32-8.dra                                   )
+(    Software Version : 17.4S035                                      )
+(    Date/Time        : Sun Jul 19 23:18:51 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB
+    Name      = sot32-8.psm
+    User      = Guo_JT
+    Machine   = GUO-PC
+
+
+Create symbol started.
+ 
+ ERROR(SPMHCS-1): Symbol is missing a refdes. 
+
+ERROR(SPMHA1-291): Create symbol has been aborted.
+

@@ -1,0 +1,84 @@
+Mon Jul 20 22:54:03 2026				Page     1
+
+
+ 
+Update Symbols/Modules Logfile
+	Mon Jul 20 22:54:03 2026
+
+------ Module Refresh Messages ------
+
+SUMMARY:    Updated 0 out of 0 modules
+
+------ End Module Messages     ------
+
+
+
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Symbol                                                   )
+(                                                                     )
+(    Drawing          : GD32A503CCT3_PCB.brd                          )
+(    Software Version : 17.4S035                                      )
+(    Date/Time        : Mon Jul 20 22:54:03 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Mon Jul 20 22:54:03 2026				Page     1
+
+
+------ Symbol Refresh Directives ------
+
+Input design  = 'C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd'
+Output design = ''
+
+Update mechanical symbols              = 'NO'
+Update format symbols                  = 'NO'
+Update package symbols                 = 'YES'
+Update shape/flash symbols             = 'YES'
+Update symbol padstacks                = 'NO'
+Preserve padstacks replaced on pins    = 'NO'
+Reset symbol text and size locations   = 'NO'
+Reset Pin Escapes (fanouts)            = 'NO'
+Ripup Etch                             = 'NO'
+Reset custom drill data                = 'NO'
+
+
+------ Library Paths ------
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           E:/Cadence/SPB_17.4/share/local/pcb/symbols 
+           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
+           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           E:/Cadence/SPB_17.4/share/local/pcb/padstacks 
+           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
+           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/Pads 
+
+
+------ Symbol Refresh Messages ------
+
+'LQFP-48P'  symbol refreshed successfully.
+'LED0603'  symbol refreshed successfully.
+'R0603'  symbol refreshed successfully.
+'C0603'  symbol refreshed successfully.
+'AB00'  symbol refreshed successfully.
+
+
+------ Updating padstacks referring to the refreshed shapes and flash symbols.  ------
+
+
+
+----- Symbol Update Summary ----
+
+Updated symbols: 5 out 5
+    Design updated.
+

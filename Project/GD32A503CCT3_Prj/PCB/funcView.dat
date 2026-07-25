@@ -1,0 +1,15 @@
+A!FUNC_LOGICAL_PATH!COMP_DEVICE_TYPE!REFDES!FUNC_PRIM_FILE!COMP_PARENT_PPT!COMP_PARENT_PPT_PART!COMP_PARENT_PART_TYPE!FUNC_SCH_SIZE!FUNC_HAS_FIXED_SIZE!FUNC_DES!FUNC_GROUP!FUNC_ROOM!FUNC_TERM_IDENT!FUNC_CDS_FSP_INSTANCE_ID!FUNC_CDS_FSP_IS_FPGA!FUNC_CDS_FSP_UID!
+J!C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd!Mon Jul 20 22:28:36 2026!-19685.039!-19685.039!19685.039!19685.039!0.001!mils!GD32A503CCT3!10.400000 mil!2!UP TO DATE!
+S!@gd32a503cct3.schematic1(sch_1):ins134@my_lib.\gd32a503cct3.normal\(chips)!GD32A503CCT3_LQFP-48P_GD32A503CCT3!U1!.\chipsView.dat!!!!!!F1!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins2525@discrete.\cap np.normal\(chips)!CAP NP_C0603_1UF!C1!.\chipsView.dat!!!!!!F12!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins3300@discrete.\cap np.normal\(chips)!CAP NP_C0603_12PF!C2!.\chipsView.dat!!!!!!F11!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins3392@discrete.\cap np.normal\(chips)!CAP NP_C0603_12PF!C3!.\chipsView.dat!!!!!!F10!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins5663@discrete.\led.normal\(chips)!LED_LED0603_LED!D1!.\chipsView.dat!!!!!!F9!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins260@connector.\con2.normal\(chips)!CON2_PZ_2PIN_2-54MM_CON2!J1!.\chipsView.dat!!!!!!F8!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins5223@connector.\con4.normal\(chips)!CON4_PZ_4PIN_2-54MM_CON4!J2!.\chipsView.dat!!!!!!F7!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins6400@connector.\con20.normal\(chips)!CON20_PZ_20PIN_2-54MM_CON20!J3!.\chipsView.dat!!!!!!F6!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins7061@connector.\con20.normal\(chips)!CON20_PZ_20PIN_2-54MM_CON20!J4!.\chipsView.dat!!!!!!F5!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins2491@discrete.\r.normal\(chips)!R_R0603_10K!R1!.\chipsView.dat!!!!!!F4!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins892@discrete.\r.normal\(chips)!R_R0603_10K!R2!.\chipsView.dat!!!!!!F3!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins5638@discrete.\r.normal\(chips)!R_R0603_1K!R3!.\chipsView.dat!!!!!!F2!!!!!!!
+S!@gd32a503cct3.schematic1(sch_1):ins2750@my_lib.\crystal-4p.normal\(chips)!CRYSTAL-4P_SMD3225-4P_XC2OO-114-20M!X1!.\chipsView.dat!!!!!!F0!!!!!!!

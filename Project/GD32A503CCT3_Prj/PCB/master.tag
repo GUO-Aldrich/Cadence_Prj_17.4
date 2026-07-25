@@ -1,0 +1,1 @@
+GD32A503CCT3_PCB.brd

@@ -1,0 +1,599 @@
+\t (00:00:01) allegro 17.4 S035 Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Mon Jul 20 22:58:56 2026
+\t (00:00:01)         Host=GUO-PC User=Guo_JT Pid=30384 CPUs=16
+\t (00:00:01) CmdLine= E:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:00:01) 
+   (00:00:01) Loading axlcore.cxt 
+\t (00:00:04) Opening existing design...
+\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "GD32A503CCT3_PCB"
+\d (00:00:04) Design opened: C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd
+\i (00:00:04) trapsize 4928
+\i (00:00:04) trapsize 5054
+\i (00:00:04) trapsize 5081
+\i (00:00:04) trapsize 5198
+\i (00:00:04) trapsize 5296
+\t (00:00:04) Loaded GPU Plugin from: plugins/gpu
+\i (00:00:04) trapsize 5022
+\i (00:00:04) trapsize 5150
+\i (00:00:04) trapsize 5178
+\i (00:00:04) trapsize 5296
+\i (00:00:04) etchedit 
+\i (00:00:06) QtSignal ColorVisibilityPane CVPGlobalVisOn clicked
+\i (00:00:07) QtSignal ColorVisibilityPane CVPGlobalVisOn clicked
+\i (00:00:07) QtSignal ColorVisibilityPane CVPGlobalVisOn clicked
+\i (00:00:07) zoom out 1 
+\i (00:00:07) setwindow pcb
+\i (00:00:07) zoom out 194.694 -227.394
+\i (00:00:07) trapsize 10592
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out 194.694 -229.513
+\i (00:00:08) trapsize 21183
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out 194.694 -229.513
+\i (00:00:08) trapsize 42366
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out 194.693 -280.352
+\i (00:00:08) trapsize 84733
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 194.692 -280.352
+\i (00:00:08) trapsize 42366
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 194.693 -280.352
+\i (00:00:08) trapsize 21183
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 194.693 -280.352
+\i (00:00:08) trapsize 10592
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 194.693 -280.352
+\i (00:00:08) trapsize 5296
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in 87.718 -267.642
+\i (00:00:09) trapsize 2648
+\i (00:00:09) drag_start grid 117.375 -230.041
+\i (00:00:09) drag_stop -140.531 23.628
+\i (00:00:10) zoom out 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom out -73.274 10.389
+\i (00:00:10) trapsize 5296
+\i (00:00:10) zoom out 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom out -67.979 -22.445
+\i (00:00:10) trapsize 10592
+\i (00:00:11) zoom in 1 
+\i (00:00:11) setwindow pcb
+\i (00:00:11) zoom in 306.965 -81.759
+\i (00:00:11) trapsize 5296
+\i (00:00:12) add line 
+\i (00:00:17) setwindow form.mini
+\i (00:00:17) FORM mini class 'PACKAGE GEOMETRY' 
+\i (00:00:22) FORM mini class 'BOARD GEOMETRY' 
+\t (00:00:25) Pick to complete the window.
+\i (00:00:26) setwindow pcb
+\i (00:00:26) zoom points
+\i (00:00:26) pick -5149.838 -4766.856
+\i (00:00:26) pick 5877.098 3839.683
+\i (00:00:26) trapsize 30716
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in -524.054 123.083
+\i (00:00:27) trapsize 15358
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in -527.125 123.084
+\i (00:00:27) trapsize 7679
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in 31.901 -13.601
+\i (00:00:27) trapsize 3839
+\i (00:00:28) zoom in 1 
+\i (00:00:28) setwindow pcb
+\i (00:00:28) zoom in 22.686 -34.334
+\i (00:00:28) trapsize 1920
+\i (00:00:28) pick grid -239.549 -1.314
+\t (00:00:28) last pick:  -240.000 -1.000
+\i (00:00:32) setwindow form.mini
+\i (00:00:32) FORM mini line_width 10.000 
+\i (00:00:34) setwindow pcb
+\i (00:00:34) zoom out 1 
+\i (00:00:34) setwindow pcb
+\i (00:00:34) zoom out -231.486 217.919
+\i (00:00:34) trapsize 3839
+\i (00:01:05) grid toggle 
+\t (00:01:05) Grids are drawn 4.000, 4.000 apart for enhanced viewing.
+\i (00:01:08) grid toggle 
+\i (00:01:22) pick grid -203.075 -627.530
+\t (00:01:22) last pick:  -203.000 -628.000
+\i (00:01:25) pick grid 579.408 -583.761
+\t (00:01:25) last pick:  579.000 -584.000
+\i (00:01:27) pick grid 541.781 205.633
+\t (00:01:27) last pick:  542.000 206.000
+\i (00:01:32) pick grid -241.469 174.149
+\t (00:01:32) last pick:  -241.000 174.000
+\i (00:01:33) zoom in 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom in -246.076 -12.448
+\i (00:01:33) trapsize 1920
+\i (00:01:33) zoom in 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom in -246.460 -14.368
+\i (00:01:33) trapsize 960
+\i (00:01:33) zoom in 1 
+\i (00:01:33) setwindow pcb
+\i (00:01:33) zoom in -246.460 -15.520
+\i (00:01:33) trapsize 480
+\i (00:01:39) pick grid -241.276 1.374
+\t (00:01:39) last pick:  -241.000 1.000
+\t (00:01:39) last pick:  -240.000 -1.000
+\i (00:01:41) done 
+\i (00:01:41) etchedit 
+\i (00:01:42) pick grid -208.929 -21.567
+\t (00:01:42) last pick:  -209.000 -22.000
+\i (00:01:42) zoom out 1 
+\i (00:01:42) setwindow pcb
+\i (00:01:42) zoom out -210.465 -22.335
+\i (00:01:42) trapsize 960
+\i (00:01:42) zoom out 1 
+\i (00:01:42) setwindow pcb
+\i (00:01:42) zoom out -210.465 -22.334
+\i (00:01:42) trapsize 1920
+\i (00:01:42) zoom out 1 
+\i (00:01:42) setwindow pcb
+\i (00:01:42) zoom out -210.465 -22.334
+\i (00:01:42) trapsize 3839
+\i (00:01:43) roam start
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 32
+\i (00:01:43) roam y 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 32
+\i (00:01:43) roam y 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam x 16
+\i (00:01:43) roam y 16
+\i (00:01:43) roam x 32
+\i (00:01:43) roam end
+\i (00:01:45) quickplace 
+\i (00:01:47) setwindow form.quickplc
+\i (00:01:47) FORM quickplc place  
+\e (00:01:47) Component(s) could not be placed.  See logfile for errors.
+\i (00:01:48) FORM quickplc done  
+\i (00:01:48) setwindow pcb
+\i (00:01:48) etchedit 
+\i (00:01:49) zoom out 1 
+\i (00:01:49) setwindow pcb
+\i (00:01:49) zoom out 209.606 -166.663
+\i (00:01:49) trapsize 7679
+\i (00:01:49) zoom in 1 
+\i (00:01:49) setwindow pcb
+\i (00:01:49) zoom in 380.079 198.855
+\i (00:01:49) trapsize 3839
+\i (00:01:50) roam start
+\i (00:01:50) roam y -16
+\i (00:01:50) roam x -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -32
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -32
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -32
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam x -16
+\i (00:01:50) roam y -16
+\i (00:01:50) roam x -16
+\i (00:01:50) roam end
+\i (00:01:51) drag_start grid 613.519 235.714
+\i (00:01:52) drag_stop -381.674 684.933
+\i (00:01:53) move 
+\i (00:01:54) pick grid -45.336 364.721
+\t (00:01:54) last pick:  -45.000 365.000
+\t (00:01:54) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503CCT3 / LQFP-48P.
+\t (00:01:54) Moving R2 / R_R0603_10K / R0603.
+\t (00:01:54) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:01:54) Moving R3 / R_R0603_1K / R0603.
+\t (00:01:54) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:01:54) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:01:54) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:01:54) Moving R1 / R_R0603_10K / R0603.
+\t (00:01:54) Pick new location for the element(s).
+\i (00:01:55) pick grid -20.763 -207.361
+\t (00:01:55) last pick:  -21.000 -207.000
+\i (00:01:55) etchedit 
+\i (00:01:55) zoom out 1 
+\i (00:01:55) setwindow pcb
+\i (00:01:55) zoom out 176.586 -138.251
+\i (00:01:55) trapsize 7679
+\i (00:01:55) zoom in 1 
+\i (00:01:55) setwindow pcb
+\i (00:01:55) zoom in 175.051 -196.611
+\i (00:01:55) trapsize 3839
+\i (00:01:56) zoom in 1 
+\i (00:01:56) setwindow pcb
+\i (00:01:56) zoom in 173.516 -201.986
+\i (00:01:56) trapsize 1920
+\i (00:01:56) roam start
+\i (00:01:56) roam y 16
+\i (00:01:56) roam x 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam x 16
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam x 16
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam x 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam x 16
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 16
+\i (00:01:56) roam y 32
+\i (00:01:56) roam y 32
+\i (00:01:56) roam end
+\i (00:01:57) pick grid 244.531 -159.382
+\t (00:01:57) last pick:  245.000 -159.000
+\i (00:01:58) zoom out 1 
+\i (00:01:58) setwindow pcb
+\i (00:01:58) zoom out 231.476 -337.918
+\i (00:01:58) trapsize 3839
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in 4.180 137.410
+\i (00:01:59) trapsize 1920
+\i (00:01:59) zoom in 1 
+\i (00:01:59) setwindow pcb
+\i (00:01:59) zoom in 2.644 136.642
+\i (00:01:59) trapsize 960
+\i (00:02:00) zoom out 1 
+\i (00:02:00) setwindow pcb
+\i (00:02:00) zoom out 17.810 55.821
+\i (00:02:00) trapsize 1920
+\i (00:02:00) zoom out 1 
+\i (00:02:00) setwindow pcb
+\i (00:02:00) zoom out 17.427 54.669
+\i (00:02:00) trapsize 3839
+\i (00:02:01) roam start
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 32
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 32
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam x -16
+\i (00:02:01) roam y 32
+\i (00:02:01) roam y 16
+\i (00:02:01) roam y 16
+\i (00:02:01) roam x -16
+\i (00:02:01) roam y 32
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 32
+\i (00:02:02) roam x -16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 32
+\i (00:02:02) roam x -16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 32
+\i (00:02:02) roam y 32
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam y 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam x 16
+\i (00:02:02) roam end
+\i (00:02:03) pick grid 368.560 -432.355
+\t (00:02:03) last pick:  369.000 -432.000
+\i (00:02:04) move 
+\t (00:02:04) Select element(s) to move.
+\i (00:02:05) pick grid -16.924 -192.004
+\t (00:02:05) last pick:  -17.000 -192.000
+\i (00:02:06) place manual -h 
+\i (00:02:07) pick grid 32.222 -191.236
+\t (00:02:07) last pick:  32.000 -191.000
+\t (00:02:07) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503CCT3 / LQFP-48P.
+\t (00:02:07) last pick:  -18.724 -157.724
+\i (00:02:08) pick grid 204.998 -125.197
+\t (00:02:08) last pick:  205.000 -125.000
+\i (00:02:08) pick grid 193.480 -127.501
+\t (00:02:08) last pick:  193.000 -128.000
+\t (00:02:08) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503CCT3 / LQFP-48P.
+\t (00:02:08) last pick:  205.000 -125.000
+\i (00:02:09) angle 45 
+\t (00:02:09) last pick:  45.000 0.000
+\i (00:02:09) angle 45 
+\t (00:02:09) last pick:  45.000 0.000
+\i (00:02:09) angle 45 
+\t (00:02:09) last pick:  45.000 0.000
+\i (00:02:09) angle 45 
+\t (00:02:09) last pick:  45.000 0.000
+\i (00:02:10) angle 45 
+\t (00:02:10) last pick:  45.000 0.000
+\i (00:02:11) angle 45 
+\t (00:02:11) last pick:  45.000 0.000
+\i (00:02:12) pick grid 300.985 -82.195
+\t (00:02:12) last pick:  301.000 -82.000
+\i (00:02:12) pick grid 36.061 -86.802
+\t (00:02:12) last pick:  36.000 -87.000
+\i (00:02:13) pick grid 39.901 66.009
+\t (00:02:13) last pick:  40.000 66.000
+\t (00:02:13) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:02:13) last pick:  39.400 74.551
+\i (00:02:13) angle 45 
+\t (00:02:13) last pick:  45.000 0.000
+\i (00:02:14) angle 45 
+\t (00:02:14) last pick:  45.000 0.000
+\i (00:02:14) angle 45 
+\t (00:02:14) last pick:  45.000 0.000
+\i (00:02:14) angle 45 
+\t (00:02:14) last pick:  45.000 0.000
+\i (00:02:14) angle 45 
+\t (00:02:14) last pick:  45.000 0.000
+\i (00:02:15) angle 45 
+\t (00:02:15) last pick:  45.000 0.000
+\i (00:02:15) angle 45 
+\t (00:02:15) last pick:  45.000 0.000
+\i (00:02:15) angle 45 
+\t (00:02:15) last pick:  45.000 0.000
+\i (00:02:16) pick grid 61.402 -343.279
+\t (00:02:16) last pick:  61.000 -343.000
+\i (00:02:17) pick grid 69.848 -339.440
+\t (00:02:17) last pick:  70.000 -339.000
+\t (00:02:17) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:02:17) last pick:  61.000 -343.000
+\i (00:02:17) pick grid -67.605 -350.958
+\t (00:02:17) last pick:  -68.000 -351.000
+\i (00:02:18) pick grid 221.892 -342.512
+\t (00:02:18) last pick:  222.000 -343.000
+\t (00:02:18) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:02:18) last pick:  229.651 -334.000
+\i (00:02:18) pick grid -80.659 -429.284
+\t (00:02:18) last pick:  -81.000 -429.000
+\i (00:02:19) zoom in 1 
+\i (00:02:19) setwindow pcb
+\i (00:02:19) zoom in -35.353 -429.284
+\i (00:02:19) trapsize 1920
+\i (00:02:20) pick grid 304.441 -335.216
+\t (00:02:20) last pick:  304.000 -335.000
+\t (00:02:20) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:02:20) last pick:  327.851 -334.000
+\i (00:02:20) pick grid 44.124 -345.199
+\t (00:02:20) last pick:  44.000 -345.000
+\i (00:02:20) zoom out 1 
+\i (00:02:20) setwindow pcb
+\i (00:02:20) zoom out 92.886 -352.878
+\i (00:02:20) trapsize 3839
+\i (00:02:21) pick grid 441.511 -338.287
+\t (00:02:21) last pick:  442.000 -338.000
+\t (00:02:21) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:02:21) last pick:  426.051 -334.000
+\i (00:02:22) pick grid 41.437 -415.077
+\t (00:02:22) last pick:  41.000 -415.000
+\i (00:02:23) pick grid 517.532 -332.912
+\t (00:02:23) last pick:  518.000 -333.000
+\t (00:02:23) Moving R1 / R_R0603_10K / R0603.
+\t (00:02:23) last pick:  524.251 -334.000
+\i (00:02:23) pick grid 154.318 -421.220
+\t (00:02:23) last pick:  154.000 -421.000
+\i (00:02:24) pick grid -79.891 66.394
+\t (00:02:24) last pick:  -80.000 66.000
+\t (00:02:24) Moving R3 / R_R0603_1K / R0603.
+\t (00:02:24) last pick:  -70.700 64.551
+\i (00:02:25) pick grid 57.563 -289.142
+\t (00:02:25) last pick:  58.000 -289.000
+\i (00:02:25) pick grid -152.841 53.339
+\t (00:02:25) last pick:  -153.000 53.000
+\t (00:02:25) Moving R2 / R_R0603_10K / R0603.
+\t (00:02:25) last pick:  -168.900 64.551
+\i (00:02:26) pick grid -74.515 -274.552
+\t (00:02:26) last pick:  -75.000 -275.000
+\i (00:02:26) pick grid -59.157 -160.136
+\t (00:02:26) last pick:  -59.000 -160.000
+\i (00:02:28) shape add rect 
+\i (00:02:31) shape add 
+\i (00:02:31) pick grid -175.878 59.483
+\t (00:02:31) last pick:  -176.000 59.000
+\i (00:02:34) pick grid -134.411 110.164
+\t (00:02:34) last pick:  -134.000 110.000
+\i (00:02:35) pick grid 32.990 75.608
+\t (00:02:35) last pick:  33.000 76.000
+\i (00:02:36) zoom in 1 
+\i (00:02:36) setwindow pcb
+\i (00:02:36) zoom in 59.866 -312.947
+\i (00:02:36) trapsize 1920
+\i (00:02:38) pick grid -16.540 -297.205
+\t (00:02:38) last pick:  -17.000 -297.000
+\i (00:02:40) pick grid -6.557 -321.010
+\t (00:02:40) last pick:  -7.000 -321.000
+\i (00:02:41) pick grid 36.829 -323.697
+\t (00:02:41) last pick:  37.000 -324.000
+\i (00:02:43) pick grid 95.573 -398.567
+\t (00:02:43) last pick:  96.000 -399.000
+\i (00:02:44) pick grid 79.447 -466.526
+\t (00:02:44) last pick:  79.000 -467.000
+\i (00:02:45) pick grid -158.984 -474.205
+\t (00:02:45) last pick:  -159.000 -474.000
+\i (00:02:48) done 
+\i (00:02:48) etchedit 
+\i (00:02:49) zoom out 1 
+\i (00:02:49) setwindow pcb
+\i (00:02:49) zoom out -95.249 -292.213
+\i (00:02:49) trapsize 3839
+\i (00:02:49) zoom in 1 
+\i (00:02:49) setwindow pcb
+\i (00:02:49) zoom in -76.819 -197.762
+\i (00:02:49) trapsize 1920
+\i (00:02:50) zoom out 1 
+\i (00:02:50) setwindow pcb
+\i (00:02:50) zoom out -86.034 -195.074
+\i (00:02:50) trapsize 3839
+\i (00:02:55) setwindow form.mini
+\i (00:02:55) FORM mini class 'ANTI ETCH' 
+\i (00:02:56) FORM mini subclass TOP 
+\i (00:02:56) setwindow pcb
+\i (00:02:56) updateport CVPane
+\i (00:02:57) zoom in 1 
+\i (00:02:57) setwindow pcb
+\i (00:02:57) zoom in -109.838 -224.254
+\i (00:02:57) trapsize 1920
+\i (00:02:59) delete 
+\i (00:03:00) pick grid -98.320 -203.137
+\t (00:03:00) last pick:  -98.000 -203.000
+\t (00:03:00) Shape "Package Geometry/Assembly_Top"
+\i (00:03:01) delete 
+\i (00:03:01) zoom out 1 
+\i (00:03:01) setwindow pcb
+\i (00:03:01) zoom out -103.695 -195.842
+\i (00:03:01) trapsize 3839
+\i (00:03:03) shape add rect 
+\i (00:03:06) pick grid -162.055 -178.180
+\t (00:03:06) last pick:  -162.000 -178.000
+\i (00:03:08) pick grid -14.619 -468.445
+\t (00:03:08) last pick:  -15.000 -468.000
+\i (00:03:09) zoom in 1 
+\i (00:03:09) setwindow pcb
+\i (00:03:09) zoom in -89.105 -416.996
+\i (00:03:09) trapsize 1920
+\i (00:03:09) zoom in 1 
+\i (00:03:09) setwindow pcb
+\i (00:03:09) zoom in -89.489 -391.656
+\i (00:03:09) trapsize 960
+\i (00:03:11) zoom out 1 
+\i (00:03:11) setwindow pcb
+\i (00:03:11) zoom out -135.754 -398.758
+\i (00:03:11) trapsize 1920
+\i (00:03:15) shape edit boundary 
+\i (00:03:15) pick grid 278.909 -293.173
+\t (00:03:15) last pick:  279.000 -293.000
+\i (00:03:17) shape select 
+\i (00:03:18) drag_start grid 298.490 -291.637
+\i (00:03:18) drag_stop grid 342.260 -370.346
+\i (00:03:18) drag_start grid 324.215 -378.409
+\i (00:03:18) drag_stop grid 200.584 -366.507
+\i (00:03:20) pick grid -72.019 -230.206
+\t (00:03:20) last pick:  -72.000 -230.000
+\i (00:03:25) setwindow form.mini
+\i (00:03:25) FORM mini class ANALYSIS 
+\i (00:03:33) FORM mini class 'BOARD GEOMETRY' 
+\i (00:03:37) FORM mini subclass OUTLINE 
+\i (00:03:37) setwindow pcb
+\i (00:03:37) updateport CVPane
+\i (00:03:39) pick grid 180.234 -330.032
+\t (00:03:39) last pick:  180.000 -330.000
+\w (00:03:39) WARNING(SPMHGE-604): No editable vertex was found.
+\i (00:03:39) pick grid -95.824 -219.071
+\t (00:03:39) last pick:  -96.000 -219.000
+\w (00:03:39) WARNING(SPMHGE-604): No editable vertex was found.
+\i (00:03:40) pick grid -196.034 -209.472
+\t (00:03:40) last pick:  -196.000 -209.000
+\w (00:03:40) WARNING(SPMHGE-604): No editable vertex was found.
+\i (00:03:41) done 
+\i (00:03:41) etchedit 
+\i (00:03:42) pick grid -197.570 -222.527
+\t (00:03:42) last pick:  -198.000 -223.000
+\i (00:03:42) pick grid -148.809 -209.856
+\t (00:03:42) last pick:  -149.000 -210.000
+\i (00:03:43) drag_start grid -7.900 -210.624
+\i (00:03:43) drag_stop -159.175 -173.765
+\i (00:03:44) delete 
+\t (00:03:44) Selected item not valid for current operation, ignored: Ratsnest "N00429, U1.4:R2.1"
+\i (00:03:44) etchedit 
+\i (00:03:45) zoom out 1 
+\i (00:03:45) setwindow pcb
+\i (00:03:45) zoom out -110.030 -211.008
+\i (00:03:45) trapsize 3839
+\i (00:03:45) pick grid -96.208 -201.793
+\t (00:03:45) last pick:  -96.000 -202.000
+\i (00:03:45) zoom in 1 
+\i (00:03:45) setwindow pcb
+\i (00:03:45) zoom in 45.085 -235.580
+\i (00:03:45) trapsize 1920
+\i (00:03:46) zoom in 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom in 45.085 -236.732
+\i (00:03:46) trapsize 960
+\i (00:03:46) zoom in 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom in 45.086 -237.308
+\i (00:03:46) trapsize 480
+\i (00:03:46) zoom out 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom out 45.278 -237.692
+\i (00:03:46) trapsize 960
+\i (00:03:46) zoom out 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom out 45.278 -237.691
+\i (00:03:46) trapsize 1920
+\i (00:03:46) zoom out 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom out 45.277 -239.611
+\i (00:03:46) trapsize 3839
+\i (00:03:46) zoom out 1 
+\i (00:03:46) setwindow pcb
+\i (00:03:46) zoom out 45.278 -244.217
+\i (00:03:46) trapsize 7679
+\i (00:03:46) roam start
+\i (00:03:46) roam y -16
+\i (00:03:46) roam y -32
+\i (00:03:46) roam y -32
+\i (00:03:46) roam y -16
+\i (00:03:46) roam y -32
+\i (00:03:47) roam x 16
+\i (00:03:47) roam y -16
+\i (00:03:47) roam y -16
+\i (00:03:47) roam x 16
+\i (00:03:47) roam y -16
+\i (00:03:47) roam end
+\i (00:03:47) save 
+\i (00:03:48) fillin yes 
+\i (00:03:48) etchedit 
+\i (00:03:51) exit 
+\t (00:03:52)     Journal end - Mon Jul 20 23:02:47 2026

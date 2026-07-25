@@ -1,0 +1,25 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    QUICKPLACE LOG                                                   )
+(                                                                     )
+(    Drawing          : GD32A503CCT3_PCB.brd                          )
+(    Software Version : 17.4S035                                      )
+(    Date/Time        : Mon Jul 20 22:34:33 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+State: Placing on layer TOP
+
+ERROR:   Could not find symbol:  J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM
+ERROR:   Could not find symbol:  J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM
+ERROR:   Could not find symbol:  J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM
+ERROR:   Could not find symbol:  X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114-20M / SMD3225-4P
+ERROR:   Could not find symbol:  J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM
+         Placed symbol:  C3 / CAP NP_C0603_12PF / C0603 at (-291.900 473.000)
+
+
+Placed 1 of 6 applicable (6 total) symbols.
+
+-----------------------------------------------------------------------
+
