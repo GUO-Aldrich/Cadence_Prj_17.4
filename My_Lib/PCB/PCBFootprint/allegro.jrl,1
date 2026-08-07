@@ -1,0 +1,27 @@
+\t (00:05:13) allegro 17.4 P001 Windows SPB 64-bit Edition
+\t (00:05:13)     Journal start - Fri Aug  7 14:57:14 2026
+\t (00:05:13)         Host=CH-ITZC-0645C User=guojt Pid=5200 CPUs=8
+\t (00:05:13) CmdLine= e:\cadence\spb_17.4\tools\bin\allegro.exe C:\Users\Liyh1\Desktop\Task_Six\ZHD ZHD20260050B-485\PCB\r02_imu_zhd20260050.brd
+\t (00:05:13) 
+\d (00:05:13) Design opened: C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint/molex_2239390060.dra
+\i (00:05:13) trapsize 960
+\i (00:05:14) zoom in 1 
+\i (00:05:14) setwindow pcb
+\i (00:05:14) zoom in -4.9070 -0.7580
+\i (00:05:14) trapsize 480
+\i (00:05:16) save 
+\i (00:05:19) fillin yes 
+\t (00:05:20) Symbol 'molex_2239390060.psm' created.
+\i (00:05:25) opencd 'C:/Users/Liyh1/Desktop/Task_Six/ZHD ZHD20260050B-485/SCH/r02_imu_zhd20260050.brd' 
+\t (00:05:26) Opening existing design...
+\t (00:05:26) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:05:26) trapsize 265
+\i (00:05:26) trapsize 273
+\t (00:05:26) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:05:26) trapsize 262
+\i (00:05:26) setwindow form.mini
+\i (00:05:26) FORM mini tree  'Package symbols' 
+\i (00:05:26) setwindow pcb
+\i (00:05:26) trapsize 262
+\t (00:05:26) > Sending response DoneOpenBoard
+\t (00:05:26)     Journal end - Fri Aug  7 14:57:27 2026

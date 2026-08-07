@@ -1,0 +1,2434 @@
+\t (00:00:02) allegro 17.4 P001 Windows SPB 64-bit Edition
+\t (00:00:02)     Journal start - Tue Jul 28 15:01:24 2026
+\t (00:00:02)         Host=CH-ITZC-0645C User=guojt Pid=12956 CPUs=8
+\t (00:00:02) CmdLine= allegro.exe -proj C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/GD32A503CCT3.opj C:/Users/Liyh1/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/gd32a503cct3.brd
+\t (00:00:02) 
+   (00:00:02) Loading axlcore.cxt 
+\t (00:00:05) Opening existing design...
+\i (00:00:05) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged gd32a503cct3
+\d (00:00:05) Design opened: C:/Users/Liyh1/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/gd32a503cct3.brd
+\i (00:00:06) trapsize 10845
+\i (00:00:06) trapsize 11152
+\i (00:00:06) trapsize 11062
+\i (00:00:06) setwindow form.mini
+\i (00:00:06) FORM mini tree  'Components by refdes' 
+\i (00:00:06) setwindow pcb
+\i (00:00:06) trapsize 11914
+\t (00:00:06) > Sending response DoneOpenBoard
+\i (00:00:07) placementedit 
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out -276.293 -421.294
+\i (00:00:08) trapsize 23828
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out -281.059 -435.590
+\i (00:00:08) trapsize 47655
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 33.467 -854.958
+\i (00:00:08) trapsize 23828
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in 33.467 -859.724
+\i (00:00:09) trapsize 11914
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in 31.085 -859.724
+\i (00:00:09) trapsize 5957
+\i (00:00:09) zoom out 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom out 318.209 -827.556
+\i (00:00:09) trapsize 11914
+\i (00:00:09) zoom out 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom out 301.529 -832.322
+\i (00:00:09) trapsize 23828
+\i (00:00:10) roam start
+\i (00:00:10) roam x -112
+\i (00:00:10) roam x -16
+\i (00:00:10) roam x -16
+\i (00:00:10) roam y -16
+\i (00:00:10) roam end
+\i (00:00:11) grid toggle 
+\t (00:00:11) Grids are drawn 32.000, 32.000 apart for enhanced viewing.
+\i (00:00:11) placementedit 
+\i (00:00:12) zoom in 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom in 192.065 -274.958
+\t (00:00:12) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:00:12) trapsize 11914
+\i (00:00:12) zoom in 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom in 192.066 -274.958
+\t (00:00:12) Grids are drawn 8.000, 8.000 apart for enhanced viewing.
+\i (00:00:12) trapsize 5957
+\i (00:00:13) zoom out 1 
+\i (00:00:13) setwindow pcb
+\i (00:00:13) zoom out 95.563 -283.298
+\t (00:00:13) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:00:13) trapsize 11914
+\i (00:00:13) roam start
+\i (00:00:13) roam x 16
+\i (00:00:13) roam x 16
+\i (00:00:13) roam x 16
+\i (00:00:13) roam x 16
+\i (00:00:14) roam end
+\i (00:00:27) quickplace 
+\i (00:00:33) setwindow form.quickplc
+\i (00:00:33) FORM quickplc place  
+\i (00:00:34) FORM quickplc done  
+\i (00:00:34) setwindow pcb
+\i (00:00:34) placementedit 
+\i (00:00:35) zoom out 1 
+\i (00:00:35) setwindow pcb
+\i (00:00:35) zoom out 423.195 -526.340
+\t (00:00:35) Grids are drawn 32.000, 32.000 apart for enhanced viewing.
+\i (00:00:35) trapsize 23828
+\i (00:00:36) zoom in 1 
+\i (00:00:36) setwindow pcb
+\i (00:00:36) zoom in 275.464 298.100
+\t (00:00:36) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:00:36) trapsize 11914
+\i (00:00:36) zoom in 1 
+\i (00:00:36) setwindow pcb
+\i (00:00:36) zoom in -148.670 550.674
+\t (00:00:36) Grids are drawn 8.000, 8.000 apart for enhanced viewing.
+\i (00:00:36) trapsize 5957
+\i (00:00:36) zoom in 1 
+\i (00:00:36) setwindow pcb
+\i (00:00:36) zoom in -148.670 550.674
+\t (00:00:36) Grids are drawn 4.000, 4.000 apart for enhanced viewing.
+\i (00:00:36) trapsize 2978
+\i (00:00:37) pick grid -154.031 535.186
+\t (00:00:37) last pick:  -154.000 535.000
+\i (00:00:37) move 
+\t (00:00:37) last pick:  -150.500 528.500
+\t (00:00:37) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:00:37) Pick new location for the element(s).
+\i (00:00:38) pick grid -160.584 537.569
+\t (00:00:38) last pick:  -161.000 538.000
+\i (00:00:38) placementedit 
+\i (00:00:38) zoom out 1 
+\i (00:00:38) setwindow pcb
+\i (00:00:38) zoom out -29.531 470.851
+\t (00:00:38) Grids are drawn 8.000, 8.000 apart for enhanced viewing.
+\i (00:00:38) trapsize 5957
+\i (00:00:38) zoom out 1 
+\i (00:00:38) setwindow pcb
+\i (00:00:38) zoom out -36.680 472.042
+\t (00:00:38) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:00:38) trapsize 11914
+\i (00:00:39) roam start
+\i (00:00:39) roam y 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam x 16
+\i (00:00:39) roam y 16
+\i (00:00:39) roam end
+\i (00:00:40) roam start
+\i (00:00:40) roam x 48
+\i (00:00:40) roam y 80
+\i (00:00:40) roam x 16
+\i (00:00:40) roam y 16
+\i (00:00:40) roam x 16
+\i (00:00:40) roam end
+\i (00:00:41) drag_start grid 666.238 -680.030
+\i (00:00:41) drag_stop 134.879 -579.953
+\i (00:00:42) pick grid 570.927 -551.360
+\t (00:00:42) last pick:  571.000 -551.000
+\i (00:00:43) pick grid 582.841 -534.681
+\t (00:00:43) last pick:  583.000 -535.000
+\i (00:00:44) drag_start grid 675.769 -711.006
+\i (00:00:44) drag_stop -384.566 -529.915
+\i (00:00:44) pick grid -391.714 -546.595
+\t (00:00:44) last pick:  -392.000 -547.000
+\i (00:00:45) setwindow form.find
+\i (00:00:45) FORM find all_on  
+\i (00:00:46) setwindow pcb
+\i (00:00:46) pick grid -67.657 -637.140
+\t (00:00:46) last pick:  -68.000 -637.000
+\i (00:00:47) pick grid dbl -58.126 -632.374
+\t (00:00:47) last pick:  -58.000 -632.000
+\i (00:00:47) pick grid -62.891 -629.992
+\t (00:00:47) last pick:  -63.000 -630.000
+\i (00:00:47) zoom in 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom in -170.116 -608.547
+\t (00:00:47) Grids are drawn 8.000, 8.000 apart for enhanced viewing.
+\i (00:00:47) trapsize 5957
+\i (00:00:47) zoom in 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom in -170.116 -608.546
+\t (00:00:47) Grids are drawn 4.000, 4.000 apart for enhanced viewing.
+\i (00:00:47) trapsize 2978
+\i (00:00:47) zoom in 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom in -170.711 -607.951
+\t (00:00:47) Grids are drawn 2.000, 2.000 apart for enhanced viewing.
+\i (00:00:47) trapsize 1489
+\i (00:00:48) drag_start grid -182.626 -642.202
+\i (00:00:48) drag_stop -241.302 -590.079
+\i (00:00:49) pick grid -228.494 -598.121
+\t (00:00:49) last pick:  -228.000 -598.000
+\i (00:00:49) zoom out 1 
+\i (00:00:49) setwindow pcb
+\i (00:00:49) zoom out -235.642 -597.823
+\t (00:00:49) Grids are drawn 4.000, 4.000 apart for enhanced viewing.
+\i (00:00:49) trapsize 2978
+\i (00:00:50) zoom out 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom out -201.093 -595.440
+\t (00:00:50) Grids are drawn 8.000, 8.000 apart for enhanced viewing.
+\i (00:00:50) trapsize 5957
+\i (00:00:50) roam start
+\i (00:00:50) roam x 16
+\i (00:00:50) roam y 16
+\i (00:00:50) roam x 32
+\i (00:00:50) roam x 32
+\i (00:00:50) roam x 32
+\i (00:00:50) roam y 16
+\i (00:00:50) roam x 32
+\i (00:00:50) roam x 112
+\i (00:00:50) roam y 16
+\i (00:00:50) roam x 48
+\i (00:00:50) roam x 48
+\i (00:00:50) roam y 16
+\i (00:00:50) roam x 64
+\i (00:00:50) roam x 32
+\i (00:00:50) roam x 32
+\i (00:00:50) roam x 32
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam x -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam y -16
+\i (00:00:51) roam x -16
+\i (00:00:51) roam end
+\i (00:00:51) zoom out 1 
+\i (00:00:51) setwindow pcb
+\i (00:00:51) zoom out 313.661 -521.504
+\t (00:00:51) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:00:51) trapsize 11914
+\i (00:00:52) roam start
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -32
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -32
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -48
+\i (00:00:52) roam y -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -32
+\i (00:00:52) roam x -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam y -16
+\i (00:00:52) roam x -16
+\i (00:00:52) roam y -16
+\i (00:00:52) roam end
+\i (00:01:02) add connect 
+\t (00:01:02) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+\t (00:01:02) Pick first element.
+\i (00:01:03) add connect 
+\t (00:01:03) Pick first element.
+\i (00:01:05) zoom in 1 
+\i (00:01:05) setwindow pcb
+\i (00:01:05) zoom in -72.343 -301.090
+\i (00:01:05) trapsize 5957
+\i (00:01:05) zoom in 1 
+\i (00:01:05) setwindow pcb
+\i (00:01:05) zoom in -72.343 -301.090
+\i (00:01:05) trapsize 2978
+\i (00:01:09) pick grid -107.489 -271.901
+\t (00:01:09) last pick:  -105.000 -270.000
+\t (00:01:09) last pick:  -102.600 -275.000
+\t (00:01:09) Target Symbol Pin is defined on TOP.
+\t (00:01:09) last pick:  -102.600 -275.000
+\i (00:01:11) cancel '/`å–æ¶ˆæ“`ä½`œ/' 
+\i (00:01:11) placementedit 
+\i (00:01:14) zoom out 1 
+\i (00:01:14) setwindow pcb
+\i (00:01:14) zoom out 170.701 -419.037
+\i (00:01:14) trapsize 5957
+\i (00:01:16) roam start
+\i (00:01:16) roam x 16
+\i (00:01:16) roam end
+\i (00:01:17) move 
+\t (00:01:17) Select element(s) to move.
+\i (00:01:19) grid toggle 
+\i (00:01:20) grid toggle 
+\i (00:01:20) zoom in 1 
+\i (00:01:20) setwindow pcb
+\i (00:01:20) zoom in 25.345 -2.051
+\i (00:01:20) trapsize 2978
+\i (00:01:20) zoom in 1 
+\i (00:01:20) setwindow pcb
+\i (00:01:20) zoom in 25.345 -3.242
+\i (00:01:20) trapsize 1489
+\i (00:01:21) zoom out 1 
+\i (00:01:21) setwindow pcb
+\i (00:01:21) zoom out 35.770 39.648
+\i (00:01:21) trapsize 2978
+\i (00:01:22) roam start
+\i (00:01:22) roam x 192
+\i (00:01:22) roam y 48
+\i (00:01:22) roam x 32
+\i (00:01:22) roam y 16
+\i (00:01:22) roam x 96
+\i (00:01:22) roam y 16
+\i (00:01:22) roam x 32
+\i (00:01:22) roam x 64
+\i (00:01:22) roam x 112
+\i (00:01:22) roam y 16
+\i (00:01:22) roam x 64
+\i (00:01:22) roam y 16
+\i (00:01:22) roam x 32
+\i (00:01:22) roam x 48
+\i (00:01:22) roam end
+\i (00:01:22) zoom out 1 
+\i (00:01:22) setwindow pcb
+\i (00:01:22) zoom out 343.446 -13.376
+\i (00:01:22) trapsize 5957
+\i (00:01:23) zoom in 1 
+\i (00:01:23) setwindow pcb
+\i (00:01:23) zoom in 217.158 -30.056
+\i (00:01:23) trapsize 2978
+\i (00:01:27) trapsize 2981
+\i (00:01:27) trapsize 3088
+\i (00:01:27) trapsize 3093
+\i (00:01:28) trapsize 3100
+\i (00:01:28) trapsize 3098
+\i (00:01:28) trapsize 3080
+\i (00:01:28) trapsize 2995
+\i (00:01:29) trapsize 2978
+\i (00:01:29) zoom out 1 
+\i (00:01:29) setwindow pcb
+\i (00:01:29) zoom out 131.378 -113.453
+\i (00:01:29) trapsize 5957
+\i (00:01:30) roam start
+\i (00:01:30) roam x 32
+\i (00:01:30) roam x 112
+\i (00:01:30) roam y 16
+\i (00:01:30) roam x 96
+\i (00:01:30) roam y 16
+\i (00:01:30) roam x 128
+\i (00:01:30) roam y 32
+\i (00:01:30) roam x 64
+\i (00:01:30) roam y 16
+\i (00:01:30) roam x 32
+\i (00:01:30) roam x 64
+\i (00:01:30) roam y 16
+\i (00:01:30) roam x 32
+\i (00:01:30) roam end
+\i (00:01:30) roam start
+\i (00:01:30) roam x -16
+\i (00:01:30) roam x -32
+\i (00:01:30) roam x -32
+\i (00:01:30) roam x -32
+\i (00:01:30) roam y -16
+\i (00:01:30) roam x -32
+\i (00:01:30) roam x -16
+\i (00:01:30) roam x -32
+\i (00:01:30) roam x -16
+\i (00:01:30) roam y -16
+\i (00:01:31) roam x -32
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -32
+\i (00:01:31) roam x -32
+\i (00:01:31) roam y -32
+\i (00:01:31) roam x -48
+\i (00:01:31) roam y -32
+\i (00:01:31) roam x -48
+\i (00:01:31) roam y -32
+\i (00:01:31) roam x -48
+\i (00:01:31) roam y -32
+\i (00:01:31) roam x -32
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam y -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -16
+\i (00:01:31) roam x -32
+\i (00:01:31) roam x -32
+\i (00:01:31) roam x -32
+\i (00:01:31) roam end
+\i (00:01:33) grid toggle 
+\i (00:01:34) zoom out 1 
+\i (00:01:34) setwindow pcb
+\i (00:01:34) zoom out 469.734 17.005
+\i (00:01:34) trapsize 11914
+\i (00:01:35) zoom in 1 
+\i (00:01:35) setwindow pcb
+\i (00:01:35) zoom in 124.231 -304.670
+\i (00:01:35) trapsize 5957
+\i (00:01:36) roam start
+\i (00:01:36) roam x 192
+\i (00:01:36) roam x 32
+\i (00:01:36) roam x 48
+\i (00:01:36) roam x 32
+\i (00:01:36) roam x 32
+\i (00:01:36) roam x 16
+\i (00:01:36) roam end
+\i (00:01:37) pick grid 270.771 -65.200
+\t (00:01:37) last pick:  270.000 -65.000
+\i (00:01:38) move 
+\t (00:01:38) Select element(s) to move.
+\i (00:01:39) pick grid 215.967 -110.473
+\t (00:01:39) last pick:  215.000 -110.000
+\i (00:01:40) setwindow form.find
+\i (00:01:40) FORM find all_on  
+\i (00:01:41) setwindow pcb
+\i (00:01:41) pick grid 165.929 -83.071
+\t (00:01:41) last pick:  165.000 -85.000
+\t (00:01:41) last pick:  301.000 -82.000
+\t (00:01:41) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:01:41) Pick new location for the element(s).
+\i (00:01:42) pick grid 286.259 -83.071
+\t (00:01:42) last pick:  285.000 -85.000
+\i (00:01:44) pick grid 580.533 -522.694
+\t (00:01:44) last pick:  580.000 -525.000
+\t (00:01:44) last pick:  169.000 -211.000
+\t (00:01:44) Pick new location for the element(s).
+\i (00:01:46) Delete '/`åˆ é`™`¤/' 
+\i (00:01:47) pick grid 576.959 -332.072
+\t (00:01:47) last pick:  575.000 -330.000
+\t (00:01:47) Line "Board Geometry/Outline"
+\i (00:01:47) Delete '/`åˆ é`™`¤/' 
+\i (00:01:48) zoom out 1 
+\i (00:01:48) setwindow pcb
+\i (00:01:48) zoom out 350.594 -354.708
+\i (00:01:48) trapsize 11914
+\i (00:01:55) pick grid 1041.603 -56.860
+\t (00:01:55) last pick:  1040.000 -55.000
+\i (00:01:57) add line 
+\i (00:02:50) setwindow form.mini
+\i (00:02:50) FORM mini class PACKAGE GEOMETRY 
+\i (00:02:59) FORM mini class BOARD GEOMETRY 
+\i (00:03:02) setwindow pcb
+\i (00:03:02) grid toggle 
+\t (00:03:02) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:03:06) pick 0 0 
+\t (00:03:06) last pick:  0.000 0.000
+\i (00:03:11) setwindow form.mini
+\i (00:03:11) FORM mini line_width 10.000 
+\i (00:03:13) setwindow pcb
+\i (00:03:13) zoom out 1 
+\i (00:03:13) setwindow pcb
+\i (00:03:13) zoom out 28.920 746.138
+\t (00:03:13) Grids are drawn 32.000, 32.000 apart for enhanced viewing.
+\i (00:03:13) trapsize 23828
+\i (00:03:13) roam start
+\i (00:03:13) roam y 96
+\i (00:03:13) roam y 16
+\i (00:03:14) roam y 16
+\i (00:03:14) roam y 16
+\i (00:03:14) roam y -32
+\i (00:03:14) roam y -16
+\i (00:03:14) roam y -16
+\i (00:03:14) roam end
+\i (00:03:16) roam start
+\i (00:03:16) roam y -64
+\i (00:03:17) roam x 16
+\i (00:03:17) roam y -32
+\i (00:03:17) roam end
+\i (00:03:24) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\t (00:03:24) Select element(s) to move.
+\i (00:03:25) zoom in 1 
+\i (00:03:25) setwindow pcb
+\i (00:03:25) zoom in 173.084 -174.803
+\t (00:03:25) Grids are drawn 16.000, 16.000 apart for enhanced viewing.
+\i (00:03:25) trapsize 11914
+\i (00:03:27) grid toggle 
+\i (00:03:27) zoom in 1 
+\i (00:03:27) setwindow pcb
+\i (00:03:27) zoom in 387.535 -105.702
+\i (00:03:27) trapsize 5957
+\i (00:03:29) drag_start grid 335.114 -204.587
+\i (00:03:29) drag_stop 517.396 -209.353
+\t (00:03:29) last pick:  285.000 -85.000
+\t (00:03:29) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:29) Pick new location for the element(s).
+\i (00:03:30) pick grid 515.014 -124.764
+\t (00:03:30) last pick:  515.000 -125.000
+\i (00:03:31) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:31) last pick:  90.000 0.000
+\i (00:03:32) pick grid 540.033 -178.377
+\t (00:03:32) last pick:  540.000 -178.000
+\t (00:03:32) last pick:  515.000 -125.000
+\t (00:03:32) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:32) Pick new location for the element(s).
+\i (00:03:33) pick grid 488.803 -143.826
+\t (00:03:33) last pick:  489.000 -144.000
+\i (00:03:33) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:33) last pick:  90.000 0.000
+\i (00:03:34) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:34) last pick:  90.000 0.000
+\i (00:03:34) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:34) last pick:  90.000 0.000
+\i (00:03:36) pick grid 438.765 -180.759
+\t (00:03:36) last pick:  439.000 -181.000
+\t (00:03:36) last pick:  489.000 -144.000
+\t (00:03:36) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:36) Pick new location for the element(s).
+\i (00:03:36) pick grid 531.693 -115.233
+\t (00:03:36) last pick:  532.000 -115.000
+\i (00:03:38) setwindow form.mini
+\i (00:03:38) FORM mini angle 0.000 
+\i (00:03:39) setwindow pcb
+\i (00:03:39) pick grid 457.827 -62.812
+\t (00:03:39) last pick:  458.000 -63.000
+\t (00:03:39) last pick:  532.000 -115.000
+\t (00:03:39) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:39) Pick new location for the element(s).
+\i (00:03:40) pick grid 488.803 -87.831
+\t (00:03:40) last pick:  489.000 -88.000
+\i (00:03:42) setwindow form.mini
+\i (00:03:42) FORM mini angle 90.000 
+\i (00:03:44) setwindow pcb
+\i (00:03:44) pick grid 447.104 -100.936
+\t (00:03:44) last pick:  447.000 -101.000
+\t (00:03:44) last pick:  489.000 -88.000
+\t (00:03:44) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:44) Pick new location for the element(s).
+\i (00:03:45) pick grid 611.516 -135.487
+\t (00:03:45) last pick:  612.000 -135.000
+\i (00:03:45) zoom out 1 
+\i (00:03:45) setwindow pcb
+\i (00:03:45) zoom out 281.501 -142.635
+\i (00:03:45) trapsize 11914
+\i (00:03:46) pick grid 367.281 279.118
+\t (00:03:46) last pick:  367.000 279.000
+\t (00:03:46) last pick:  777.000 274.000
+\t (00:03:46) Moving J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:03:46) Pick new location for the element(s).
+\i (00:03:48) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:48) last pick:  90.000 0.000
+\i (00:03:49) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:49) last pick:  90.000 0.000
+\i (00:03:49) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:49) last pick:  90.000 0.000
+\i (00:03:50) pick grid 1563.439 -452.396
+\t (00:03:50) last pick:  1563.000 -452.000
+\i (00:03:51) pick grid 574.584 -173.611
+\t (00:03:51) last pick:  575.000 -174.000
+\t (00:03:51) last pick:  612.000 -135.000
+\t (00:03:51) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:03:51) Pick new location for the element(s).
+\i (00:03:51) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:51) last pick:  90.000 0.000
+\i (00:03:51) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:51) last pick:  90.000 0.000
+\i (00:03:52) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:52) last pick:  90.000 0.000
+\i (00:03:53) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:53) last pick:  90.000 0.000
+\i (00:03:55) pick grid 710.402 -159.314
+\t (00:03:55) last pick:  710.000 -159.000
+\i (00:03:56) pick grid 453.062 391.109
+\t (00:03:56) last pick:  453.000 391.000
+\t (00:03:56) last pick:  777.000 392.000
+\t (00:03:56) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:03:56) Pick new location for the element(s).
+\i (00:03:56) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:56) last pick:  90.000 0.000
+\i (00:03:58) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:58) last pick:  90.000 0.000
+\i (00:03:58) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:03:58) last pick:  90.000 0.000
+\i (00:03:59) pick grid -378.530 -357.085
+\t (00:03:59) last pick:  -379.000 -357.000
+\i (00:04:00) zoom in 1 
+\i (00:04:00) setwindow pcb
+\i (00:04:00) zoom in 52.754 -399.975
+\i (00:04:00) trapsize 5957
+\i (00:04:01) zoom out 1 
+\i (00:04:01) setwindow pcb
+\i (00:04:01) zoom out 27.735 -376.147
+\i (00:04:01) trapsize 11914
+\i (00:04:01) zoom out 1 
+\i (00:04:01) setwindow pcb
+\i (00:04:01) zoom out 56.329 -366.616
+\i (00:04:01) trapsize 23828
+\i (00:04:01) zoom in 1 
+\i (00:04:01) setwindow pcb
+\i (00:04:01) zoom in 227.889 176.658
+\i (00:04:01) trapsize 11914
+\i (00:04:02) zoom in 1 
+\i (00:04:02) setwindow pcb
+\i (00:04:02) zoom in 192.147 505.482
+\i (00:04:02) trapsize 5957
+\i (00:04:02) zoom in 1 
+\i (00:04:02) setwindow pcb
+\i (00:04:02) zoom in 189.764 505.482
+\i (00:04:02) trapsize 2978
+\i (00:04:03) zoom out 1 
+\i (00:04:03) setwindow pcb
+\i (00:04:03) zoom out 149.853 478.676
+\i (00:04:03) trapsize 5957
+\i (00:04:03) zoom out 1 
+\i (00:04:03) setwindow pcb
+\i (00:04:03) zoom out 149.853 473.910
+\i (00:04:03) trapsize 11914
+\i (00:04:04) pick grid 161.767 545.394
+\t (00:04:04) last pick:  162.000 545.000
+\t (00:04:04) last pick:  150.000 510.000
+\t (00:04:04) Moving J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM.
+\t (00:04:04) Pick new location for the element(s).
+\i (00:04:04) zoom out 1 
+\i (00:04:04) setwindow pcb
+\i (00:04:04) zoom out 764.612 -481.586
+\i (00:04:04) trapsize 23828
+\i (00:04:04) zoom out 1 
+\i (00:04:04) setwindow pcb
+\i (00:04:04) zoom out 674.065 -534.008
+\i (00:04:04) trapsize 47656
+\i (00:04:05) zoom in 1 
+\i (00:04:05) setwindow pcb
+\i (00:04:05) zoom in 702.659 -848.536
+\i (00:04:05) trapsize 23828
+\i (00:04:05) zoom in 1 
+\i (00:04:05) setwindow pcb
+\i (00:04:05) zoom in 702.659 -848.536
+\i (00:04:05) trapsize 11914
+\i (00:04:06) pick grid 707.425 -869.981
+\t (00:04:06) last pick:  707.000 -870.000
+\i (00:04:06) zoom out 1 
+\i (00:04:06) setwindow pcb
+\i (00:04:06) zoom out 797.970 -824.708
+\i (00:04:06) trapsize 23828
+\i (00:04:06) drag_start grid 2151.392 -1634.855
+\i (00:04:07) drag_stop -636.465 848.006
+\i (00:04:07) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\e (00:04:07) angle command is not allowed in this mode.
+\i (00:04:08) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\e (00:04:08) angle command is not allowed in this mode.
+\i (00:04:08) drag_start grid 750.315 -214.715
+\i (00:04:09) drag_stop 955.234 581.134
+\t (00:04:09) last pick:  710.000 -159.000
+\t (00:04:09) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:04:09) Pick new location for the element(s).
+\i (00:04:09) pick grid 678.832 -219.481
+\t (00:04:09) last pick:  679.000 -219.000
+\i (00:04:10) drag_start grid 2241.938 -1706.338
+\i (00:04:10) drag_stop -1346.535 1243.548
+\i (00:04:11) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\e (00:04:11) angle command is not allowed in this mode.
+\i (00:04:13) pick grid 2399.202 266.607
+\t (00:04:13) last pick:  2399.000 267.000
+\t (00:04:13) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:04:13) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:04:13) Moving R3 / R_R0603_1K / R0603.
+\t (00:04:13) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:04:13) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:04:13) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:04:13) Moving R1 / R_R0603_10K / R0603.
+\t (00:04:13) Moving R2 / R_R0603_10K / R0603.
+\t (00:04:13) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:04:13) Moving J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM.
+\t (00:04:13) Moving J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM.
+\t (00:04:13) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:04:13) Moving J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:04:14) Pick new location for the element(s).
+\i (00:04:14) pick grid 2632.714 1081.519
+\t (00:04:14) last pick:  2633.000 1082.000
+\i (00:04:16) grid toggle 
+\t (00:04:16) Grids are drawn 32.000, 32.000 apart for enhanced viewing.
+\i (00:04:17) grid toggle 
+\i (00:04:17) grid toggle 
+\i (00:04:18) grid toggle 
+\i (00:04:18) pick grid 2146.627 557.307
+\t (00:04:18) last pick:  2147.000 557.000
+\i (00:04:19) pick grid 1746.319 738.398
+\t (00:04:19) last pick:  1746.000 738.000
+\t (00:04:19) last pick:  1797.000 363.000
+\t (00:04:19) Moving J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:04:19) Pick new location for the element(s).
+\i (00:04:19) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:19) last pick:  90.000 0.000
+\i (00:04:20) pick grid 1212.575 1786.823
+\t (00:04:20) last pick:  1213.000 1787.000
+\i (00:04:21) pick grid 812.267 705.039
+\t (00:04:21) last pick:  812.000 705.000
+\t (00:04:21) last pick:  913.000 596.000
+\t (00:04:21) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:04:21) Pick new location for the element(s).
+\i (00:04:21) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:21) last pick:  90.000 0.000
+\i (00:04:22) pick grid 1241.169 943.318
+\t (00:04:22) last pick:  1241.000 943.000
+\i (00:04:22) pick grid 1670.070 1071.988
+\t (00:04:22) last pick:  1670.000 1072.000
+\i (00:04:23) pick grid -117.018 442.933
+\t (00:04:23) last pick:  -117.000 443.000
+\t (00:04:23) last pick:  -145.000 458.000
+\t (00:04:23) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:04:23) Pick new location for the element(s).
+\i (00:04:23) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:23) last pick:  90.000 0.000
+\i (00:04:24) pick grid 1260.231 390.512
+\t (00:04:24) last pick:  1260.000 391.000
+\i (00:04:24) zoom in 1 
+\i (00:04:24) setwindow pcb
+\i (00:04:24) zoom in 1045.780 -0.265
+\i (00:04:24) trapsize 11914
+\i (00:04:25) pick grid 1005.273 -52.686
+\t (00:04:25) last pick:  1005.000 -53.000
+\t (00:04:25) last pick:  941.000 -55.000
+\t (00:04:25) Moving J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM.
+\t (00:04:25) Pick new location for the element(s).
+\i (00:04:26) roam start
+\i (00:04:26) roam x -16
+\i (00:04:26) roam y 16
+\i (00:04:26) roam x -16
+\i (00:04:26) roam y 16
+\i (00:04:26) roam x -16
+\i (00:04:26) roam y 16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam y -16
+\i (00:04:27) roam x 16
+\i (00:04:27) roam end
+\i (00:04:28) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:28) last pick:  90.000 0.000
+\i (00:04:29) pick grid 2184.153 1011.824
+\t (00:04:29) last pick:  2184.000 1012.000
+\i (00:04:30) pick grid 1864.860 914.129
+\t (00:04:30) last pick:  1865.000 914.000
+\i (00:04:31) zoom in 1 
+\i (00:04:31) setwindow pcb
+\i (00:04:31) zoom in 1385.920 809.287
+\i (00:04:31) trapsize 5957
+\i (00:04:31) zoom in 1 
+\i (00:04:31) setwindow pcb
+\i (00:04:31) zoom in 1384.729 809.287
+\i (00:04:31) trapsize 2978
+\i (00:04:32) zoom out 1 
+\i (00:04:32) setwindow pcb
+\i (00:04:32) zoom out 1350.775 788.438
+\i (00:04:32) trapsize 5957
+\i (00:04:33) zoom out 1 
+\i (00:04:33) setwindow pcb
+\i (00:04:33) zoom out 1269.760 780.098
+\i (00:04:33) trapsize 11914
+\i (00:04:34) zoom out 1 
+\i (00:04:34) setwindow pcb
+\i (00:04:34) zoom out 657.384 827.755
+\i (00:04:34) trapsize 23828
+\i (00:04:34) zoom in 1 
+\i (00:04:34) setwindow pcb
+\i (00:04:34) zoom in 357.153 1113.688
+\i (00:04:34) trapsize 11914
+\i (00:04:34) zoom in 1 
+\i (00:04:34) setwindow pcb
+\i (00:04:34) zoom in 357.154 1120.837
+\i (00:04:34) trapsize 5957
+\i (00:04:35) zoom out 1 
+\i (00:04:35) setwindow pcb
+\i (00:04:35) zoom out 243.972 1175.641
+\i (00:04:35) trapsize 11914
+\i (00:04:36) pick grid 65.263 1347.202
+\t (00:04:36) last pick:  65.000 1347.000
+\t (00:04:36) last pick:  73.000 1353.000
+\t (00:04:36) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:04:36) Pick new location for the element(s).
+\i (00:04:38) pick grid 1788.016 899.238
+\t (00:04:38) last pick:  1788.000 899.000
+\i (00:04:38) pick grid 1232.828 958.808
+\t (00:04:38) last pick:  1233.000 959.000
+\t (00:04:38) last pick:  1241.000 943.000
+\t (00:04:38) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:04:38) Pick new location for the element(s).
+\i (00:04:38) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:38) last pick:  90.000 0.000
+\i (00:04:39) pick grid 1185.172 958.808
+\t (00:04:39) last pick:  1185.000 959.000
+\i (00:04:39) pick grid 1649.815 1097.009
+\t (00:04:39) last pick:  1650.000 1097.000
+\i (00:04:41) zoom in 1 
+\i (00:04:41) setwindow pcb
+\i (00:04:41) zoom in 1080.329 849.200
+\i (00:04:41) trapsize 5957
+\i (00:04:41) zoom in 1 
+\i (00:04:41) setwindow pcb
+\i (00:04:41) zoom in 1088.669 938.554
+\i (00:04:41) trapsize 2978
+\i (00:04:42) zoom in 1 
+\i (00:04:42) setwindow pcb
+\i (00:04:42) zoom in 1086.883 959.404
+\i (00:04:42) trapsize 1489
+\i (00:04:42) zoom out 1 
+\i (00:04:42) setwindow pcb
+\i (00:04:42) zoom out 1081.521 956.723
+\i (00:04:42) trapsize 2978
+\i (00:04:42) zoom out 1 
+\i (00:04:42) setwindow pcb
+\i (00:04:42) zoom out 1080.330 950.171
+\i (00:04:42) trapsize 5957
+\i (00:04:42) zoom out 1 
+\i (00:04:42) setwindow pcb
+\i (00:04:42) zoom out 1080.329 950.171
+\i (00:04:42) trapsize 11914
+\i (00:04:44) pick grid 1351.967 387.835
+\t (00:04:44) last pick:  1352.000 388.000
+\t (00:04:44) last pick:  1260.000 391.000
+\t (00:04:44) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:04:44) Pick new location for the element(s).
+\i (00:04:44) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:44) last pick:  90.000 0.000
+\i (00:04:44) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:04:44) last pick:  90.000 0.000
+\i (00:04:45) pick grid 1351.967 390.218
+\t (00:04:45) last pick:  1352.000 390.000
+\i (00:04:46) pick grid 1442.513 547.482
+\t (00:04:46) last pick:  1443.000 547.000
+\i (00:04:46) zoom in 1 
+\i (00:04:46) setwindow pcb
+\i (00:04:46) zoom in 243.973 340.179
+\i (00:04:46) trapsize 5957
+\i (00:04:47) zoom out 1 
+\i (00:04:47) setwindow pcb
+\i (00:04:47) zoom out 255.887 318.734
+\i (00:04:47) trapsize 11914
+\i (00:04:47) drag_start grid 320.222 309.203
+\i (00:04:48) drag_stop 5.694 697.597
+\i (00:04:48) drag_start grid 165.341 526.037
+\i (00:04:49) drag_stop 639.515 764.315
+\i (00:04:50) drag_start grid 315.456 321.117
+\i (00:04:50) drag_stop -120.593 738.104
+\i (00:04:51) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\t (00:04:51) Select element(s) to move.
+\i (00:04:52) pick grid 153.427 449.788
+\t (00:04:52) last pick:  153.000 450.000
+\t (00:04:52) last pick:  164.000 464.000
+\t (00:04:52) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:04:52) Pick new location for the element(s).
+\i (00:04:53) pick grid 146.278 492.678
+\t (00:04:53) last pick:  146.000 493.000
+\i (00:04:53) drag_start grid 272.566 323.500
+\i (00:04:53) drag_stop -3.837 671.386
+\i (00:04:54) drag_start grid 131.982 478.381
+\i (00:04:54) drag_stop 749.123 647.559
+\i (00:04:55) pick grid 229.676 278.227
+\t (00:04:55) last pick:  230.000 278.000
+\t (00:04:55) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:04:55) Moving R2 / R_R0603_10K / R0603.
+\t (00:04:55) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:04:55) Moving R3 / R_R0603_1K / R0603.
+\t (00:04:55) Pick new location for the element(s).
+\i (00:04:55) drag_start grid 351.198 282.993
+\i (00:04:55) drag_stop grid 232.059 490.295
+\i (00:04:56) pick grid 224.910 297.289
+\t (00:04:56) last pick:  225.000 297.000
+\i (00:04:57) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\t (00:04:57) Select element(s) to move.
+\i (00:04:57) drag_start grid 286.863 244.868
+\i (00:04:58) drag_stop -61.024 1004.976
+\i (00:04:58) drag_start grid 151.044 690.449
+\i (00:04:59) drag_stop 901.621 773.846
+\i (00:05:00) pick grid 351.198 190.064
+\t (00:05:00) last pick:  351.000 190.000
+\t (00:05:00) Moving R3 / R_R0603_1K / R0603.
+\t (00:05:00) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:05:00) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:05:00) Moving R2 / R_R0603_10K / R0603.
+\t (00:05:00) Pick new location for the element(s).
+\i (00:05:02) pick grid 1437.747 106.667
+\t (00:05:02) last pick:  1438.000 107.000
+\i (00:05:02) pick grid 615.687 199.595
+\t (00:05:02) last pick:  616.000 200.000
+\i (00:05:03) pick grid 279.714 392.601
+\t (00:05:03) last pick:  280.000 393.000
+\t (00:05:03) last pick:  275.000 400.000
+\t (00:05:03) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:05:03) Pick new location for the element(s).
+\i (00:05:03) pick grid 1073.181 633.262
+\t (00:05:03) last pick:  1073.000 633.000
+\i (00:05:05) pick grid 139.130 364.007
+\t (00:05:05) last pick:  139.000 364.000
+\t (00:05:05) last pick:  153.000 386.000
+\t (00:05:05) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:05:05) Pick new location for the element(s).
+\i (00:05:05) pick grid 1080.330 595.137
+\t (00:05:05) last pick:  1080.000 595.000
+\i (00:05:06) zoom out 1 
+\i (00:05:06) setwindow pcb
+\i (00:05:06) zoom out 1349.584 885.837
+\i (00:05:06) trapsize 23828
+\i (00:05:08) zoom in 1 
+\i (00:05:08) setwindow pcb
+\i (00:05:08) zoom in 930.215 1395.753
+\i (00:05:08) trapsize 11914
+\i (00:05:09) zoom out 1 
+\i (00:05:09) setwindow pcb
+\i (00:05:09) zoom out 834.904 1464.854
+\i (00:05:09) trapsize 23828
+\i (00:05:09) roam start
+\i (00:05:09) roam x 48
+\i (00:05:09) roam y -48
+\i (00:05:09) roam end
+\i (00:05:10) zoom in 1 
+\i (00:05:10) setwindow pcb
+\i (00:05:10) zoom in 864.091 1578.927
+\i (00:05:10) trapsize 11914
+\i (00:05:11) drag_start grid 618.664 1762.401
+\i (00:05:11) drag_stop 1090.455 1724.277
+\t (00:05:11) last pick:  1213.000 1787.000
+\t (00:05:11) Moving J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:05:11) Pick new location for the element(s).
+\i (00:05:14) pick grid 1362.093 1419.280
+\t (00:05:14) last pick:  1362.000 1419.000
+\i (00:05:15) pick grid 716.358 1176.236
+\t (00:05:15) last pick:  716.000 1176.000
+\i (00:05:15) zoom in 1 
+\i (00:05:15) setwindow pcb
+\i (00:05:15) zoom in 744.952 1278.696
+\i (00:05:15) trapsize 5957
+\i (00:05:15) zoom in 1 
+\i (00:05:15) setwindow pcb
+\i (00:05:15) zoom in 744.952 1278.696
+\i (00:05:15) trapsize 2978
+\i (00:05:17) pick grid 760.440 1323.374
+\t (00:05:17) last pick:  760.000 1323.000
+\t (00:05:17) last pick:  701.000 1324.000
+\t (00:05:17) Moving J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM.
+\t (00:05:17) Pick new location for the element(s).
+\i (00:05:17) zoom out 1 
+\i (00:05:17) setwindow pcb
+\i (00:05:17) zoom out 730.060 1273.335
+\i (00:05:17) trapsize 5957
+\i (00:05:17) zoom out 1 
+\i (00:05:17) setwindow pcb
+\i (00:05:17) zoom out 730.060 1267.378
+\i (00:05:17) trapsize 11914
+\i (00:05:19) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:19) last pick:  90.000 0.000
+\i (00:05:19) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:19) last pick:  90.000 0.000
+\i (00:05:19) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:19) last pick:  90.000 0.000
+\i (00:05:20) pick grid 496.547 967.148
+\t (00:05:20) last pick:  497.000 967.000
+\i (00:05:25) pick grid 479.868 943.320
+\t (00:05:25) last pick:  480.000 943.000
+\t (00:05:25) last pick:  497.000 967.000
+\t (00:05:25) Moving J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM.
+\t (00:05:25) Pick new location for the element(s).
+\i (00:05:26) pick grid 417.915 960.000
+\t (00:05:26) last pick:  418.000 960.000
+\i (00:05:26) pick grid 808.692 1045.780
+\t (00:05:26) last pick:  809.000 1046.000
+\i (00:05:27) zoom in 1 
+\i (00:05:27) setwindow pcb
+\i (00:05:27) zoom in 1685.557 776.526
+\i (00:05:27) trapsize 5957
+\i (00:05:28) pick grid 1785.634 898.048
+\t (00:05:28) last pick:  1786.000 898.000
+\t (00:05:28) last pick:  1788.000 899.000
+\t (00:05:28) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:05:28) Pick new location for the element(s).
+\i (00:05:28) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:28) last pick:  90.000 0.000
+\i (00:05:30) pick grid 1579.523 979.062
+\t (00:05:30) last pick:  1580.000 979.000
+\i (00:05:30) zoom in 1 
+\i (00:05:30) setwindow pcb
+\i (00:05:30) zoom in 1587.863 1044.589
+\i (00:05:30) trapsize 2978
+\i (00:05:30) zoom in 1 
+\i (00:05:30) setwindow pcb
+\i (00:05:30) zoom in 1584.289 1043.397
+\i (00:05:30) trapsize 1489
+\i (00:05:31) pick grid 1673.048 1026.718
+\t (00:05:31) last pick:  1673.000 1027.000
+\i (00:05:32) zoom out 1 
+\i (00:05:32) setwindow pcb
+\i (00:05:32) zoom out 1565.525 939.150
+\i (00:05:32) trapsize 2978
+\i (00:05:32) zoom out 1 
+\i (00:05:32) setwindow pcb
+\i (00:05:32) zoom out 1565.524 941.534
+\i (00:05:32) trapsize 5957
+\i (00:05:33) roam start
+\i (00:05:33) roam y 80
+\i (00:05:33) roam y 16
+\i (00:05:33) roam end
+\i (00:05:34) zoom in 1 
+\i (00:05:34) setwindow pcb
+\i (00:05:34) zoom in 1390.389 600.787
+\i (00:05:34) trapsize 2978
+\i (00:05:34) pick grid 1383.837 650.230
+\t (00:05:34) last pick:  1384.000 650.000
+\t (00:05:34) last pick:  1381.000 655.000
+\t (00:05:35) Moving R3 / R_R0603_1K / R0603.
+\t (00:05:35) Pick new location for the element(s).
+\i (00:05:36) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:36) last pick:  90.000 0.000
+\i (00:05:36) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:36) last pick:  90.000 0.000
+\i (00:05:37) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:37) last pick:  90.000 0.000
+\i (00:05:38) pick grid 1448.768 899.827
+\t (00:05:38) last pick:  1449.000 900.000
+\i (00:05:38) zoom in 1 
+\i (00:05:38) setwindow pcb
+\i (00:05:38) zoom in 1466.043 889.104
+\i (00:05:38) trapsize 1489
+\i (00:05:38) zoom in 1 
+\i (00:05:38) setwindow pcb
+\i (00:05:38) zoom in 1460.384 893.572
+\i (00:05:38) trapsize 745
+\i (00:05:39) zoom out 1 
+\i (00:05:39) setwindow pcb
+\i (00:05:39) zoom out 1473.638 892.976
+\i (00:05:39) trapsize 1489
+\i (00:05:39) zoom out 1 
+\i (00:05:39) setwindow pcb
+\i (00:05:39) zoom out 1473.042 892.381
+\i (00:05:39) trapsize 2978
+\i (00:05:40) drag_start grid 1443.853 895.359
+\i (00:05:40) drag_stop 1452.193 775.624
+\t (00:05:40) last pick:  1449.000 900.000
+\t (00:05:40) Moving R3 / R_R0603_1K / R0603.
+\t (00:05:40) Pick new location for the element(s).
+\i (00:05:40) pick grid 1464.703 766.689
+\t (00:05:40) last pick:  1465.000 767.000
+\i (00:05:42) zoom out 1 
+\i (00:05:42) setwindow pcb
+\i (00:05:42) zoom out 1196.044 598.702
+\i (00:05:42) trapsize 5957
+\i (00:05:42) zoom out 1 
+\i (00:05:42) setwindow pcb
+\i (00:05:42) zoom out 1198.426 599.894
+\i (00:05:42) trapsize 11914
+\i (00:05:42) zoom in 1 
+\i (00:05:42) setwindow pcb
+\i (00:05:42) zoom in 1176.982 616.574
+\i (00:05:42) trapsize 5957
+\i (00:05:42) zoom in 1 
+\i (00:05:42) setwindow pcb
+\i (00:05:42) zoom in 1168.642 613.000
+\i (00:05:42) trapsize 2978
+\i (00:05:43) pick grid 1097.158 585.002
+\t (00:05:43) last pick:  1097.000 585.000
+\t (00:05:43) last pick:  1080.000 595.000
+\t (00:05:43) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:05:43) Pick new location for the element(s).
+\i (00:05:46) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:46) last pick:  90.000 0.000
+\i (00:05:46) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:46) last pick:  90.000 0.000
+\i (00:05:47) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:47) last pick:  90.000 0.000
+\i (00:05:47) pick grid 1456.959 1049.049
+\t (00:05:47) last pick:  1457.000 1049.000
+\i (00:05:48) pick grid 1081.670 622.531
+\t (00:05:48) last pick:  1082.000 623.000
+\t (00:05:48) last pick:  1073.000 633.000
+\t (00:05:48) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:05:48) Pick new location for the element(s).
+\i (00:05:49) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:49) last pick:  90.000 0.000
+\i (00:05:49) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:49) last pick:  90.000 0.000
+\i (00:05:50) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:05:50) last pick:  90.000 0.000
+\i (00:05:50) pick grid 1464.107 912.635
+\t (00:05:50) last pick:  1464.000 913.000
+\i (00:05:50) pick grid 1595.160 851.278
+\t (00:05:50) last pick:  1595.000 851.000
+\i (00:05:51) zoom in 1 
+\i (00:05:51) setwindow pcb
+\i (00:05:51) zoom in 1452.789 933.484
+\i (00:05:51) trapsize 1489
+\i (00:05:51) zoom out 1 
+\i (00:05:51) setwindow pcb
+\i (00:05:51) zoom out 1474.234 905.486
+\i (00:05:51) trapsize 2978
+\i (00:05:51) zoom out 1 
+\i (00:05:51) setwindow pcb
+\i (00:05:51) zoom out 1474.233 904.891
+\i (00:05:51) trapsize 5957
+\i (00:05:52) pick grid 1473.042 926.337
+\t (00:05:52) last pick:  1473.000 926.000
+\t (00:05:52) last pick:  1464.000 913.000
+\t (00:05:52) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:05:52) Pick new location for the element(s).
+\i (00:05:53) pick grid 1177.576 723.800
+\t (00:05:53) last pick:  1178.000 724.000
+\i (00:05:54) zoom in 1 
+\i (00:05:54) setwindow pcb
+\i (00:05:54) zoom in 1274.079 646.359
+\i (00:05:54) trapsize 2978
+\i (00:05:54) zoom in 1 
+\i (00:05:54) setwindow pcb
+\i (00:05:54) zoom in 1271.696 646.955
+\i (00:05:54) trapsize 1489
+\i (00:05:55) pick grid 1256.506 670.187
+\t (00:05:55) last pick:  1257.000 670.000
+\t (00:05:55) last pick:  1248.000 669.000
+\t (00:05:55) Moving R2 / R_R0603_10K / R0603.
+\t (00:05:55) Pick new location for the element(s).
+\i (00:05:55) zoom out 1 
+\i (00:05:55) setwindow pcb
+\i (00:05:55) zoom out 1341.094 659.465
+\i (00:05:55) trapsize 2978
+\i (00:05:55) zoom out 1 
+\i (00:05:55) setwindow pcb
+\i (00:05:55) zoom out 1339.903 659.465
+\i (00:05:55) trapsize 5957
+\i (00:05:57) pick grid 1310.118 739.289
+\t (00:05:57) last pick:  1310.000 739.000
+\i (00:05:57) zoom in 1 
+\i (00:05:57) setwindow pcb
+\i (00:05:57) zoom in 1374.453 603.470
+\i (00:05:57) trapsize 2978
+\i (00:05:58) pick grid 1400.068 587.982
+\t (00:05:58) last pick:  1400.000 588.000
+\t (00:05:58) last pick:  1367.000 599.000
+\t (00:05:58) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:05:58) Pick new location for the element(s).
+\i (00:05:59) zoom out 1 
+\i (00:05:59) setwindow pcb
+\i (00:05:59) zoom out 1455.468 754.181
+\i (00:05:59) trapsize 5957
+\i (00:05:59) zoom out 1 
+\i (00:05:59) setwindow pcb
+\i (00:05:59) zoom out 1455.468 755.373
+\i (00:05:59) trapsize 11914
+\i (00:06:00) zoom in 1 
+\i (00:06:00) setwindow pcb
+\i (00:06:00) zoom in 1498.358 898.341
+\i (00:06:00) trapsize 5957
+\i (00:06:00) zoom in 1 
+\i (00:06:00) setwindow pcb
+\i (00:06:00) zoom in 1498.358 899.532
+\i (00:06:00) trapsize 2978
+\i (00:06:00) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:06:00) last pick:  90.000 0.000
+\i (00:06:02) pick grid 1463.808 911.447
+\t (00:06:02) last pick:  1464.000 911.000
+\i (00:06:03) zoom out 1 
+\i (00:06:03) setwindow pcb
+\i (00:06:03) zoom out 1520.995 858.430
+\i (00:06:03) trapsize 5957
+\i (00:06:03) zoom out 1 
+\i (00:06:03) setwindow pcb
+\i (00:06:03) zoom out 1515.038 857.238
+\i (00:06:03) trapsize 11914
+\i (00:06:03) zoom in 1 
+\i (00:06:03) setwindow pcb
+\i (00:06:03) zoom in 1593.670 892.980
+\i (00:06:03) trapsize 5957
+\i (00:06:03) zoom in 1 
+\i (00:06:03) setwindow pcb
+\i (00:06:03) zoom in 1512.655 870.343
+\i (00:06:03) trapsize 2978
+\i (00:06:04) roam start
+\i (00:06:04) roam x -64
+\i (00:06:04) roam y -16
+\i (00:06:04) roam x -16
+\i (00:06:04) roam x -32
+\i (00:06:04) roam x -32
+\i (00:06:04) roam x -32
+\i (00:06:04) roam x -32
+\i (00:06:04) roam x -16
+\i (00:06:04) roam x -16
+\i (00:06:04) roam x 16
+\i (00:06:04) roam x 16
+\i (00:06:04) roam x 48
+\i (00:06:04) roam x 16
+\i (00:06:04) roam x 80
+\i (00:06:04) roam x 32
+\i (00:06:04) roam x 16
+\i (00:06:04) roam y -16
+\i (00:06:04) roam y -16
+\i (00:06:05) roam x 16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -16
+\i (00:06:05) roam x -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -64
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -32
+\i (00:06:05) roam x -32
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -32
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam y -16
+\i (00:06:05) roam x 16
+\i (00:06:05) roam x 16
+\i (00:06:05) roam x 16
+\i (00:06:05) roam x 16
+\i (00:06:05) roam x 48
+\i (00:06:05) roam x 64
+\i (00:06:05) roam x 48
+\i (00:06:05) roam x 80
+\i (00:06:05) roam x 64
+\i (00:06:05) roam x 64
+\i (00:06:05) roam x 32
+\i (00:06:05) roam x 32
+\i (00:06:05) roam x 16
+\i (00:06:05) roam y 16
+\i (00:06:05) roam end
+\i (00:06:06) pick grid 1460.972 930.802
+\t (00:06:06) last pick:  1461.000 931.000
+\t (00:06:06) last pick:  1464.000 911.000
+\t (00:06:06) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:06:06) Pick new location for the element(s).
+\i (00:06:07) pick grid 1452.036 944.503
+\t (00:06:07) last pick:  1452.000 945.000
+\i (00:06:08) pick grid 1582.494 969.522
+\t (00:06:08) last pick:  1582.000 970.000
+\t (00:06:08) last pick:  1580.000 979.000
+\t (00:06:08) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:06:08) Pick new location for the element(s).
+\i (00:06:08) pick grid 1557.474 1004.073
+\t (00:06:08) last pick:  1557.000 1004.000
+\i (00:06:09) zoom in 1 
+\i (00:06:09) setwindow pcb
+\i (00:06:09) zoom in 1452.036 1005.264
+\i (00:06:09) trapsize 1489
+\i (00:06:09) pick grid 1455.313 1028.496
+\t (00:06:09) last pick:  1455.000 1028.000
+\t (00:06:09) last pick:  1457.000 1049.000
+\t (00:06:09) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:09) Pick new location for the element(s).
+\i (00:06:12) pick grid 1452.036 1044.580
+\t (00:06:12) last pick:  1452.000 1045.000
+\i (00:06:15) zoom out 1 
+\i (00:06:15) setwindow pcb
+\i (00:06:15) zoom out 1469.907 905.783
+\i (00:06:15) trapsize 2978
+\i (00:06:15) pick grid 1612.278 865.872
+\t (00:06:15) last pick:  1612.000 866.000
+\i (00:06:16) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\t (00:06:16) Select element(s) to move.
+\i (00:06:17) drag_start grid 1637.298 865.872
+\i (00:06:18) drag_stop 1397.232 1146.445
+\i (00:06:19) pick grid 1545.560 1001.691
+\t (00:06:19) last pick:  1546.000 1002.000
+\t (00:06:19) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:19) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:06:19) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:06:19) Pick new location for the element(s).
+\i (00:06:21) pick grid 1545.560 1005.265
+\t (00:06:21) last pick:  1546.000 1005.000
+\i (00:06:22) pick grid 1524.115 875.403
+\t (00:06:22) last pick:  1524.000 875.000
+\i (00:06:22) zoom in 1 
+\i (00:06:22) setwindow pcb
+\i (00:06:22) zoom in 1437.740 964.758
+\i (00:06:22) trapsize 1489
+\i (00:06:23) pick grid 1452.930 967.737
+\t (00:06:23) last pick:  1453.000 968.000
+\t (00:06:23) last pick:  1452.000 948.000
+\t (00:06:23) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:06:23) Pick new location for the element(s).
+\i (00:06:26) pick grid 1456.206 955.227
+\t (00:06:26) last pick:  1456.000 955.000
+\i (00:06:26) pick grid 1449.356 1014.201
+\t (00:06:26) last pick:  1449.000 1014.000
+\t (00:06:26) last pick:  1452.000 1048.000
+\t (00:06:26) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:26) Pick new location for the element(s).
+\i (00:06:28) pick grid 1454.717 1048.751
+\t (00:06:28) last pick:  1455.000 1049.000
+\i (00:06:28) zoom out 1 
+\i (00:06:28) setwindow pcb
+\i (00:06:28) zoom out 1402.891 1026.710
+\i (00:06:28) trapsize 2978
+\i (00:06:31) pick grid 1547.645 1001.692
+\t (00:06:31) last pick:  1548.000 1002.000
+\t (00:06:31) last pick:  1557.000 1007.000
+\t (00:06:31) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:06:31) Pick new location for the element(s).
+\i (00:06:33) pick grid 1556.581 1000.501
+\t (00:06:33) last pick:  1557.000 1001.000
+\i (00:06:33) zoom in 1 
+\i (00:06:33) setwindow pcb
+\i (00:06:33) zoom in 1447.568 1027.903
+\i (00:06:33) trapsize 1489
+\i (00:06:33) zoom in 1 
+\i (00:06:33) setwindow pcb
+\i (00:06:33) zoom in 1447.568 1027.903
+\i (00:06:33) trapsize 745
+\i (00:06:34) pick grid 1452.334 1044.136
+\t (00:06:34) last pick:  1452.000 1044.000
+\t (00:06:34) last pick:  1455.000 1049.000
+\t (00:06:34) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:34) Pick new location for the element(s).
+\i (00:06:35) pick grid 1455.759 1046.519
+\t (00:06:35) last pick:  1456.000 1047.000
+\i (00:06:36) zoom out 1 
+\i (00:06:36) setwindow pcb
+\i (00:06:36) zoom out 1424.038 1024.776
+\i (00:06:36) trapsize 1489
+\i (00:06:36) zoom out 1 
+\i (00:06:36) setwindow pcb
+\i (00:06:36) zoom out 1427.314 1015.244
+\i (00:06:36) trapsize 2978
+\i (00:06:37) zoom in 1 
+\i (00:06:37) setwindow pcb
+\i (00:06:37) zoom in 1480.331 925.890
+\i (00:06:37) trapsize 1489
+\i (00:06:39) pick grid 1525.306 894.020
+\t (00:06:39) last pick:  1525.000 894.000
+\i (00:06:39) zoom out 1 
+\i (00:06:39) setwindow pcb
+\i (00:06:39) zoom out 1523.221 892.531
+\i (00:06:39) trapsize 2978
+\i (00:06:39) drag_start grid 1659.634 884.192
+\i (00:06:40) drag_stop 1404.677 1118.300
+\i (00:06:41) drag_start grid 1457.098 1013.458
+\i (00:06:42) drag_stop 1438.631 1034.307
+\t (00:06:42) last pick:  1456.000 1047.000
+\t (00:06:42) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:42) Pick new location for the element(s).
+\i (00:06:43) undo 
+\i (00:06:43) trapsize 1489
+\i (00:06:43) placementedit 
+\i (00:06:44) zoom out 1 
+\i (00:06:44) setwindow pcb
+\i (00:06:44) zoom out 1564.324 894.914
+\i (00:06:44) trapsize 2978
+\i (00:06:44) zoom out 1 
+\i (00:06:44) setwindow pcb
+\i (00:06:44) zoom out 1560.749 896.701
+\i (00:06:44) trapsize 5957
+\i (00:06:44) drag_start grid 1703.716 851.428
+\i (00:06:45) drag_stop 1379.657 1183.827
+\i (00:06:45) pick grid 1745.415 972.950
+\t (00:06:45) last pick:  1745.000 973.000
+\i (00:06:46) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\t (00:06:46) Select element(s) to move.
+\i (00:06:46) zoom in 1 
+\i (00:06:46) setwindow pcb
+\i (00:06:46) zoom in 1632.232 895.510
+\i (00:06:46) trapsize 2978
+\i (00:06:47) drag_start grid 1688.228 880.022
+\i (00:06:47) drag_stop 1408.847 1165.956
+\i (00:06:48) pick grid 1455.311 1010.480
+\t (00:06:48) last pick:  1455.000 1010.000
+\t (00:06:48) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:06:48) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:06:48) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:06:48) Pick new location for the element(s).
+\i (00:06:53) pick grid 1435.057 1006.906
+\t (00:06:53) last pick:  1435.000 1007.000
+\i (00:06:53) pick grid 1499.393 1132.002
+\t (00:06:53) last pick:  1499.000 1132.000
+\i (00:06:54) zoom out 1 
+\i (00:06:54) setwindow pcb
+\i (00:06:54) zoom out 1505.945 1117.109
+\i (00:06:54) trapsize 5957
+\i (00:06:54) zoom out 1 
+\i (00:06:54) setwindow pcb
+\i (00:06:54) zoom out 1505.945 1105.196
+\i (00:06:54) trapsize 11914
+\i (00:06:55) zoom in 1 
+\i (00:06:55) setwindow pcb
+\i (00:06:55) zoom in 1270.051 650.084
+\i (00:06:55) trapsize 5957
+\i (00:06:56) zoom in 1 
+\i (00:06:56) setwindow pcb
+\i (00:06:56) zoom in 1248.606 639.361
+\i (00:06:56) trapsize 2978
+\i (00:06:56) zoom in 1 
+\i (00:06:56) setwindow pcb
+\i (00:06:56) zoom in 1248.606 638.766
+\i (00:06:56) trapsize 1489
+\i (00:06:57) zoom out 1 
+\i (00:06:57) setwindow pcb
+\i (00:06:57) zoom out 1208.098 621.491
+\i (00:06:57) trapsize 2978
+\i (00:06:57) zoom out 1 
+\i (00:06:57) setwindow pcb
+\i (00:06:57) zoom out 1260.519 620.895
+\i (00:06:57) trapsize 5957
+\i (00:06:57) zoom out 1 
+\i (00:06:57) setwindow pcb
+\i (00:06:57) zoom out 1261.711 613.748
+\i (00:06:57) trapsize 11914
+\i (00:06:58) zoom in 1 
+\i (00:06:58) setwindow pcb
+\i (00:06:58) zoom in 1261.712 616.130
+\i (00:06:58) trapsize 5957
+\i (00:06:58) pick grid 1277.200 620.896
+\t (00:06:58) last pick:  1277.000 621.000
+\t (00:06:58) last pick:  1235.000 622.000
+\t (00:06:58) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:06:58) Pick new location for the element(s).
+\i (00:07:00) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:00) last pick:  90.000 0.000
+\i (00:07:00) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:00) last pick:  90.000 0.000
+\i (00:07:00) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:00) last pick:  90.000 0.000
+\i (00:07:01) pick grid 1911.021 1041.457
+\t (00:07:01) last pick:  1911.000 1041.000
+\i (00:07:02) pick grid 1454.718 785.308
+\t (00:07:02) last pick:  1455.000 785.000
+\t (00:07:02) last pick:  1465.000 767.000
+\t (00:07:02) Moving R3 / R_R0603_1K / R0603.
+\t (00:07:02) Pick new location for the element(s).
+\i (00:07:03) zoom in 1 
+\i (00:07:03) setwindow pcb
+\i (00:07:03) zoom in 1924.126 917.552
+\i (00:07:03) trapsize 2978
+\i (00:07:03) zoom in 1 
+\i (00:07:03) setwindow pcb
+\i (00:07:03) zoom in 1924.722 919.339
+\i (00:07:03) trapsize 1489
+\i (00:07:04) pick grid 1911.617 928.572
+\t (00:07:04) last pick:  1912.000 929.000
+\i (00:07:05) pick grid 1847.579 894.320
+\t (00:07:05) last pick:  1848.000 894.000
+\i (00:07:06) pick grid 1916.978 940.486
+\t (00:07:06) last pick:  1917.000 940.000
+\t (00:07:06) last pick:  1912.000 929.000
+\t (00:07:06) Moving R3 / R_R0603_1K / R0603.
+\t (00:07:06) Pick new location for the element(s).
+\i (00:07:06) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:06) last pick:  90.000 0.000
+\i (00:07:06) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:06) last pick:  90.000 0.000
+\i (00:07:07) pick grid 1910.425 931.848
+\t (00:07:07) last pick:  1910.000 932.000
+\i (00:07:08) zoom out 1 
+\i (00:07:08) setwindow pcb
+\i (00:07:08) zoom out 1897.022 923.807
+\i (00:07:08) trapsize 2978
+\i (00:07:08) zoom out 1 
+\i (00:07:08) setwindow pcb
+\i (00:07:08) zoom out 1896.426 922.615
+\i (00:07:08) trapsize 5957
+\i (00:07:08) zoom in 1 
+\i (00:07:08) setwindow pcb
+\i (00:07:08) zoom in 1908.340 926.189
+\i (00:07:08) trapsize 2978
+\i (00:07:08) zoom in 1 
+\i (00:07:08) setwindow pcb
+\i (00:07:08) zoom in 1908.340 926.785
+\i (00:07:08) trapsize 1489
+\i (00:07:08) zoom out 1 
+\i (00:07:08) setwindow pcb
+\i (00:07:08) zoom out 1916.382 951.507
+\i (00:07:08) trapsize 2978
+\i (00:07:08) zoom out 1 
+\i (00:07:09) setwindow pcb
+\i (00:07:09) zoom out 1915.785 946.741
+\i (00:07:09) trapsize 5957
+\i (00:07:09) zoom in 1 
+\i (00:07:09) setwindow pcb
+\i (00:07:09) zoom in 1964.633 947.933
+\i (00:07:09) trapsize 2978
+\i (00:07:09) zoom in 1 
+\i (00:07:09) setwindow pcb
+\i (00:07:09) zoom in 1941.401 943.167
+\i (00:07:09) trapsize 1489
+\i (00:07:09) zoom in 1 
+\i (00:07:09) setwindow pcb
+\i (00:07:09) zoom in 1941.400 943.167
+\i (00:07:09) trapsize 745
+\i (00:07:09) zoom in 1 
+\i (00:07:09) setwindow pcb
+\i (00:07:09) zoom in 1949.740 941.678
+\i (00:07:09) trapsize 372
+\i (00:07:10) pick grid 1952.048 941.007
+\t (00:07:10) last pick:  1952.000 941.000
+\i (00:07:10) zoom out 1 
+\i (00:07:10) setwindow pcb
+\i (00:07:10) zoom out 1923.380 918.371
+\i (00:07:10) trapsize 745
+\i (00:07:11) zoom out 1 
+\i (00:07:11) setwindow pcb
+\i (00:07:11) zoom out 1909.233 903.479
+\i (00:07:11) trapsize 1489
+\i (00:07:11) zoom out 1 
+\i (00:07:11) setwindow pcb
+\i (00:07:11) zoom out 1909.233 903.182
+\i (00:07:11) trapsize 2978
+\i (00:07:14) roam start
+\i (00:07:14) roam x 96
+\i (00:07:14) roam x 16
+\i (00:07:14) roam y 16
+\i (00:07:14) roam x 16
+\i (00:07:14) roam end
+\i (00:07:16) pick grid 2180.572 858.723
+\t (00:07:16) last pick:  2181.000 859.000
+\t (00:07:16) last pick:  2184.000 1012.000
+\t (00:07:16) Moving J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM.
+\t (00:07:16) Pick new location for the element(s).
+\i (00:07:17) pick grid dbl 2180.572 858.723
+\t (00:07:17) last pick:  2181.000 859.000
+\i (00:07:17) zoom center 
+\t (00:07:17) Pick center for the new display.
+\i (00:07:17) pick -cursor '/`å`œ¨`ä¸`­`å¿ƒ`åŒºæ˜¾ç`¤ºæ‚¨æ‰€é€‰`ä¸`­ç`š„`å†…`å®¹/' 
+\t (00:07:17) last pick:  2182.955 868.254
+\i (00:07:18) trapsize 2978
+\i (00:07:18) zoom out 1 
+\i (00:07:18) setwindow pcb
+\i (00:07:18) zoom out 2000.673 861.404
+\i (00:07:18) trapsize 5957
+\i (00:07:18) zoom out 1 
+\i (00:07:18) setwindow pcb
+\i (00:07:18) zoom out 2004.246 856.639
+\i (00:07:18) trapsize 11914
+\i (00:07:19) undo 
+\i (00:07:19) trapsize 372
+\i (00:07:20) placementedit 
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.883 922.764
+\i (00:07:20) trapsize 745
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.883 922.765
+\i (00:07:20) trapsize 1489
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.586 922.169
+\i (00:07:20) trapsize 2978
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.584 922.170
+\i (00:07:20) trapsize 5957
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.585 922.170
+\i (00:07:20) trapsize 11914
+\i (00:07:20) zoom out 1 
+\i (00:07:20) setwindow pcb
+\i (00:07:20) zoom out 1891.584 922.171
+\i (00:07:20) trapsize 23828
+\i (00:07:21) roam start
+\i (00:07:21) roam x 160
+\i (00:07:21) roam x 16
+\i (00:07:21) roam x 16
+\i (00:07:21) roam x 16
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -64
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -48
+\i (00:07:21) roam x -48
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -48
+\i (00:07:21) roam x -16
+\i (00:07:21) roam y -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -16
+\i (00:07:21) roam x -32
+\i (00:07:21) roam x -16
+\i (00:07:21) roam end
+\i (00:07:22) zoom in 1 
+\i (00:07:22) setwindow pcb
+\i (00:07:22) zoom in 1302.523 759.249
+\i (00:07:22) trapsize 11914
+\i (00:07:22) zoom in 1 
+\i (00:07:22) setwindow pcb
+\i (00:07:22) zoom in 1357.327 740.186
+\i (00:07:22) trapsize 5957
+\i (00:07:22) zoom in 1 
+\i (00:07:22) setwindow pcb
+\i (00:07:22) zoom in 1113.092 717.550
+\i (00:07:22) trapsize 2978
+\i (00:07:22) zoom in 1 
+\i (00:07:22) setwindow pcb
+\i (00:07:22) zoom in 1116.070 719.338
+\i (00:07:22) trapsize 1489
+\i (00:07:24) drag_start grid 1184.576 722.912
+\i (00:07:24) move 
+\t (00:07:24) last pick:  1178.000 724.000
+\t (00:07:24) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:07:24) Pick new location for the element(s).
+\i (00:07:24) drag_stop grid 1270.951 664.534
+\i (00:07:25) placementedit 
+\i (00:07:25) drag_start grid 1269.760 681.511
+\i (00:07:25) move 
+\t (00:07:25) last pick:  1271.000 665.000
+\t (00:07:25) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:07:25) Pick new location for the element(s).
+\i (00:07:25) drag_stop grid 1193.511 695.510
+\i (00:07:26) placementedit 
+\i (00:07:26) drag_start grid 1287.035 736.911
+\i (00:07:26) move 
+\t (00:07:26) last pick:  1310.000 739.000
+\t (00:07:26) Moving R2 / R_R0603_10K / R0603.
+\t (00:07:26) Pick new location for the element(s).
+\i (00:07:27) drag_stop grid 1281.376 709.509
+\i (00:07:27) placementedit 
+\i (00:07:27) drag_start grid 1286.439 708.913
+\i (00:07:27) move 
+\t (00:07:27) last pick:  1281.000 710.000
+\t (00:07:27) Moving R2 / R_R0603_10K / R0603.
+\t (00:07:27) Pick new location for the element(s).
+\i (00:07:28) drag_stop grid 1276.610 700.573
+\i (00:07:28) placementedit 
+\i (00:07:28) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\e (00:07:28) angle command is not allowed in this mode.
+\i (00:07:29) pick grid 1276.313 703.552
+\t (00:07:29) last pick:  1276.000 704.000
+\i (00:07:29) move 
+\t (00:07:29) last pick:  1277.000 701.000
+\t (00:07:29) Moving R2 / R_R0603_10K / R0603.
+\t (00:07:29) Pick new location for the element(s).
+\i (00:07:30) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:30) last pick:  90.000 0.000
+\i (00:07:30) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:30) last pick:  90.000 0.000
+\i (00:07:31) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:07:31) last pick:  90.000 0.000
+\i (00:07:33) zoom out 1 
+\i (00:07:33) setwindow pcb
+\i (00:07:33) zoom out 1253.080 693.425
+\i (00:07:33) trapsize 2978
+\i (00:07:34) zoom out 1 
+\i (00:07:34) setwindow pcb
+\i (00:07:34) zoom out 1251.889 693.425
+\i (00:07:34) trapsize 5957
+\i (00:07:34) zoom in 1 
+\i (00:07:34) setwindow pcb
+\i (00:07:34) zoom in 1251.889 691.042
+\i (00:07:34) trapsize 2978
+\i (00:07:36) pick grid 1248.911 692.830
+\t (00:07:36) last pick:  1249.000 693.000
+\i (00:07:36) placementedit 
+\i (00:07:37) pick grid 1340.052 723.806
+\t (00:07:37) last pick:  1340.000 724.000
+\i (00:07:37) zoom in 1 
+\i (00:07:38) setwindow pcb
+\i (00:07:38) zoom in 1374.007 897.749
+\i (00:07:38) trapsize 1489
+\i (00:07:38) zoom in 1 
+\i (00:07:38) setwindow pcb
+\i (00:07:38) zoom in 1374.007 897.749
+\i (00:07:38) trapsize 745
+\i (00:07:38) zoom out 1 
+\i (00:07:38) setwindow pcb
+\i (00:07:38) zoom out 1358.072 909.514
+\i (00:07:38) trapsize 1489
+\i (00:07:38) zoom out 1 
+\i (00:07:38) setwindow pcb
+\i (00:07:38) zoom out 1358.072 905.940
+\i (00:07:38) trapsize 2978
+\i (00:07:47) pick grid 1194.255 722.466
+\t (00:07:47) last pick:  1194.000 722.000
+\i (00:07:47) move 
+\t (00:07:47) last pick:  1194.000 696.000
+\t (00:07:47) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:07:47) Pick new location for the element(s).
+\i (00:07:48) pick grid 1292.545 703.404
+\t (00:07:48) last pick:  1293.000 703.000
+\i (00:07:49) placementedit 
+\i (00:07:49) pick grid 1239.528 712.935
+\t (00:07:49) last pick:  1240.000 713.000
+\i (00:07:49) move 
+\t (00:07:49) last pick:  1249.000 693.000
+\t (00:07:49) Moving R2 / R_R0603_10K / R0603.
+\t (00:07:49) Pick new location for the element(s).
+\i (00:07:54) pick grid 1221.657 704.000
+\t (00:07:54) last pick:  1222.000 704.000
+\i (00:07:55) placementedit 
+\i (00:07:55) zoom in 1 
+\i (00:07:55) setwindow pcb
+\i (00:07:55) zoom in 1344.370 891.048
+\i (00:07:55) trapsize 1489
+\i (00:07:55) zoom in 1 
+\i (00:07:55) setwindow pcb
+\i (00:07:55) zoom in 1344.370 891.048
+\i (00:07:55) trapsize 745
+\i (00:07:55) zoom out 1 
+\i (00:07:55) setwindow pcb
+\i (00:07:55) zoom out 1356.136 906.834
+\i (00:07:55) trapsize 1489
+\i (00:07:57) pick grid 1351.965 907.429
+\t (00:07:57) last pick:  1352.000 907.000
+\i (00:07:57) move 
+\t (00:07:57) last pick:  1185.000 959.000
+\t (00:07:57) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:07:57) Pick new location for the element(s).
+\i (00:07:58) undo 
+\i (00:07:58) trapsize 1489
+\i (00:07:58) placementedit 
+\i (00:07:58) zoom out 1 
+\i (00:07:58) setwindow pcb
+\i (00:07:58) zoom out 1362.688 852.328
+\i (00:07:58) trapsize 2978
+\i (00:07:58) zoom out 1 
+\i (00:07:58) setwindow pcb
+\i (00:07:58) zoom out 1360.305 849.349
+\i (00:07:58) trapsize 5957
+\i (00:07:59) pick grid 868.260 601.540
+\t (00:07:59) last pick:  868.000 602.000
+\i (00:07:59) save 
+\i (00:28:59) fillin yes 
+\t (00:28:59) > Sending response DoneOpenBoard
+\i (00:28:59) placementedit 
+\i (00:29:01) zoom out 1 
+\i (00:29:01) setwindow pcb
+\i (00:29:01) zoom out 1201.850 600.349
+\i (00:29:01) trapsize 11914
+\i (00:29:01) zoom out 1 
+\i (00:29:01) setwindow pcb
+\i (00:29:01) zoom out 1285.247 755.230
+\i (00:29:01) trapsize 23828
+\i (00:29:02) roam start
+\i (00:29:02) roam x 176
+\i (00:29:02) roam y -16
+\i (00:29:02) roam x 16
+\i (00:29:02) roam x 48
+\i (00:29:02) roam x 32
+\i (00:29:02) roam x 32
+\i (00:29:02) roam x 16
+\i (00:29:02) roam x 16
+\i (00:29:02) roam end
+\i (00:29:02) zoom in 1 
+\i (00:29:02) setwindow pcb
+\i (00:29:02) zoom in 883.153 1011.824
+\i (00:29:02) trapsize 11914
+\i (00:29:02) zoom in 1 
+\i (00:29:02) setwindow pcb
+\i (00:29:02) zoom in 1895.836 966.551
+\i (00:29:02) trapsize 5957
+\i (00:29:04) zoom in 1 
+\i (00:29:04) setwindow pcb
+\i (00:29:04) zoom in 1246.528 697.296
+\i (00:29:04) trapsize 2978
+\i (00:29:04) zoom in 1 
+\i (00:29:04) setwindow pcb
+\i (00:29:04) zoom in 1246.528 699.083
+\i (00:29:04) trapsize 1489
+\i (00:29:12) zoom out 1 
+\i (00:29:12) setwindow pcb
+\i (00:29:12) zoom out 1235.805 718.146
+\i (00:29:12) trapsize 2978
+\i (00:29:13) pick grid 1217.934 722.316
+\t (00:29:13) last pick:  1218.000 722.000
+\i (00:29:13) move 
+\t (00:29:13) last pick:  1222.000 704.000
+\t (00:29:13) Moving R2 / R_R0603_10K / R0603.
+\t (00:29:13) Pick new location for the element(s).
+\i (00:29:15) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:29:15) last pick:  90.000 0.000
+\i (00:29:18) pick grid 1466.339 855.751
+\t (00:29:18) last pick:  1466.000 856.000
+\i (00:29:18) placementedit 
+\i (00:29:19) zoom out 1 
+\i (00:29:19) setwindow pcb
+\i (00:29:19) zoom out 1556.289 774.737
+\i (00:29:19) trapsize 5957
+\i (00:29:20) zoom out 1 
+\i (00:29:21) setwindow pcb
+\i (00:29:21) zoom out 1489.572 834.306
+\i (00:29:21) trapsize 11914
+\i (00:29:21) zoom in 1 
+\i (00:29:21) setwindow pcb
+\i (00:29:21) zoom in 1337.074 696.105
+\i (00:29:21) trapsize 5957
+\i (00:29:21) zoom in 1 
+\i (00:29:21) setwindow pcb
+\i (00:29:21) zoom in 1334.691 696.106
+\i (00:29:21) trapsize 2978
+\i (00:29:22) zoom out 1 
+\i (00:29:22) setwindow pcb
+\i (00:29:22) zoom out 1261.421 678.235
+\i (00:29:22) trapsize 5957
+\i (00:29:22) zoom out 1 
+\i (00:29:22) setwindow pcb
+\i (00:29:22) zoom out 1077.946 694.915
+\i (00:29:22) trapsize 11914
+\i (00:29:23) zoom in 1 
+\i (00:29:23) setwindow pcb
+\i (00:29:23) zoom in 1942.897 954.639
+\i (00:29:23) trapsize 5957
+\i (00:29:23) zoom in 1 
+\i (00:29:23) setwindow pcb
+\i (00:29:23) zoom in 1942.897 957.022
+\i (00:29:23) trapsize 2978
+\i (00:29:24) zoom out 1 
+\i (00:29:25) setwindow pcb
+\i (00:29:25) zoom out 1746.318 846.819
+\i (00:29:25) trapsize 5957
+\i (00:29:26) zoom in 1 
+\i (00:29:26) setwindow pcb
+\i (00:29:26) zoom in 1422.259 946.895
+\i (00:29:26) trapsize 2978
+\i (00:29:26) zoom in 1 
+\i (00:29:26) setwindow pcb
+\i (00:29:26) zoom in 1422.259 946.895
+\i (00:29:26) trapsize 1489
+\i (00:29:27) zoom out 1 
+\i (00:29:27) setwindow pcb
+\i (00:29:27) zoom out 1447.279 936.471
+\i (00:29:27) trapsize 2978
+\i (00:29:28) zoom out 1 
+\i (00:29:28) setwindow pcb
+\i (00:29:28) zoom out 1431.790 935.279
+\i (00:29:28) trapsize 5957
+\i (00:29:28) zoom out 1 
+\i (00:29:28) setwindow pcb
+\i (00:29:28) zoom out 1430.598 930.514
+\i (00:29:28) trapsize 11914
+\i (00:29:28) roam start
+\i (00:29:28) roam x -16
+\i (00:29:28) roam x -32
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -48
+\i (00:29:29) roam x -32
+\i (00:29:29) roam x -32
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam end
+\i (00:29:29) roam start
+\i (00:29:29) roam x -64
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -32
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam y 16
+\i (00:29:29) roam x -16
+\i (00:29:29) roam end
+\i (00:29:30) zoom out 1 
+\i (00:29:30) setwindow pcb
+\i (00:29:30) zoom out 759.249 709.210
+\i (00:29:30) trapsize 23828
+\i (00:29:30) zoom out 1 
+\i (00:29:30) setwindow pcb
+\i (00:29:30) zoom out 563.861 532.884
+\i (00:29:30) trapsize 47656
+\i (00:29:30) zoom in 1 
+\i (00:29:30) setwindow pcb
+\i (00:29:30) zoom in 363.706 142.107
+\i (00:29:30) trapsize 23828
+\i (00:29:30) zoom in 1 
+\i (00:29:30) setwindow pcb
+\i (00:29:30) zoom in 339.879 113.514
+\i (00:29:30) trapsize 11914
+\i (00:29:30) zoom in 1 
+\i (00:29:31) setwindow pcb
+\i (00:29:31) zoom in 251.716 65.858
+\i (00:29:31) trapsize 5957
+\i (00:29:31) zoom in 1 
+\i (00:29:31) setwindow pcb
+\i (00:29:31) zoom in 293.415 132.577
+\i (00:29:31) trapsize 2978
+\i (00:29:31) zoom in 1 
+\i (00:29:31) setwindow pcb
+\i (00:29:31) zoom in 321.413 165.936
+\i (00:29:31) trapsize 1489
+\i (00:29:31) zoom out 1 
+\i (00:29:31) setwindow pcb
+\i (00:29:31) zoom out 352.687 277.033
+\i (00:29:31) trapsize 2978
+\i (00:29:31) zoom out 1 
+\i (00:29:31) setwindow pcb
+\i (00:29:31) zoom out 352.686 277.034
+\i (00:29:31) trapsize 5957
+\i (00:29:32) zoom in 1 
+\i (00:29:32) setwindow pcb
+\i (00:29:32) zoom in 353.877 447.403
+\i (00:29:32) trapsize 2978
+\i (00:29:32) zoom in 1 
+\i (00:29:32) setwindow pcb
+\i (00:29:32) zoom in 354.473 444.425
+\i (00:29:32) trapsize 1489
+\i (00:29:33) pick grid 354.473 395.280
+\t (00:29:33) last pick:  354.000 395.000
+\i (00:29:33) move 
+\t (00:29:33) last pick:  388.000 394.000
+\t (00:29:33) Moving R1 / R_R0603_10K / R0603.
+\t (00:29:33) Pick new location for the element(s).
+\i (00:29:33) zoom out 1 
+\i (00:29:33) setwindow pcb
+\i (00:29:33) zoom out 390.811 392.600
+\i (00:29:33) trapsize 2978
+\i (00:29:33) zoom out 1 
+\i (00:29:33) setwindow pcb
+\i (00:29:33) zoom out 389.619 387.834
+\i (00:29:33) trapsize 5957
+\i (00:29:33) zoom out 1 
+\i (00:29:33) setwindow pcb
+\i (00:29:33) zoom out 619.557 403.322
+\i (00:29:33) trapsize 11914
+\i (00:29:33) zoom out 1 
+\i (00:29:33) setwindow pcb
+\i (00:29:33) zoom out 750.611 431.917
+\i (00:29:33) trapsize 23828
+\i (00:29:34) roam start
+\i (00:29:34) roam x 144
+\i (00:29:34) roam y -16
+\i (00:29:34) roam x 32
+\i (00:29:34) roam x 16
+\i (00:29:34) roam x 32
+\i (00:29:34) roam x 16
+\i (00:29:34) roam x 16
+\i (00:29:34) roam end
+\i (00:29:34) zoom in 1 
+\i (00:29:34) setwindow pcb
+\i (00:29:34) zoom in 1297.758 735.421
+\i (00:29:34) trapsize 11914
+\i (00:29:34) zoom in 1 
+\i (00:29:34) setwindow pcb
+\i (00:29:34) zoom in 1295.376 735.421
+\i (00:29:34) trapsize 5957
+\i (00:29:34) zoom in 1 
+\i (00:29:34) setwindow pcb
+\i (00:29:34) zoom in 1282.271 729.464
+\i (00:29:34) trapsize 2978
+\i (00:29:34) zoom in 1 
+\i (00:29:34) setwindow pcb
+\i (00:29:34) zoom in 1263.804 712.189
+\i (00:29:34) trapsize 1489
+\i (00:29:35) iangle 90 '/ç©ºæ ¼é`”®æ—‹è½`¬ç‰©`ä½“90`åº¦/' 
+\t (00:29:35) last pick:  90.000 0.000
+\i (00:29:38) pick grid 1238.190 703.253
+\t (00:29:38) last pick:  1238.000 703.000
+\i (00:29:38) placementedit 
+\i (00:29:39) pick grid 1362.690 695.807
+\t (00:29:39) last pick:  1363.000 696.000
+\i (00:29:39) zoom in 1 
+\i (00:29:39) setwindow pcb
+\i (00:29:39) zoom in 1271.846 691.935
+\i (00:29:39) trapsize 745
+\i (00:29:39) zoom in 1 
+\i (00:29:39) setwindow pcb
+\i (00:29:39) zoom in 1271.847 691.935
+\i (00:29:39) trapsize 372
+\i (00:29:39) zoom in 1 
+\i (00:29:39) setwindow pcb
+\i (00:29:39) zoom in 1271.102 691.935
+\i (00:29:39) trapsize 186
+\i (00:29:40) zoom out 1 
+\i (00:29:40) setwindow pcb
+\i (00:29:40) zoom out 1267.751 691.377
+\i (00:29:40) trapsize 372
+\i (00:29:40) zoom out 1 
+\i (00:29:40) setwindow pcb
+\i (00:29:40) zoom out 1267.826 690.781
+\i (00:29:40) trapsize 745
+\i (00:29:40) zoom out 1 
+\i (00:29:40) setwindow pcb
+\i (00:29:40) zoom out 1267.826 690.633
+\i (00:29:40) trapsize 1489
+\i (00:29:40) pick grid 1336.627 667.401
+\t (00:29:40) last pick:  1337.000 667.000
+\i (00:29:41) zoom out 1 
+\i (00:29:41) setwindow pcb
+\i (00:29:41) zoom out 1344.073 656.678
+\i (00:29:41) trapsize 2978
+\i (00:29:41) zoom out 1 
+\i (00:29:41) setwindow pcb
+\i (00:29:41) zoom out 1345.860 653.700
+\i (00:29:41) trapsize 5957
+\i (00:29:42) zoom in 1 
+\i (00:29:42) setwindow pcb
+\i (00:29:42) zoom in 1291.058 714.460
+\i (00:29:42) trapsize 2978
+\i (00:29:42) zoom in 1 
+\i (00:29:42) setwindow pcb
+\i (00:29:42) zoom in 1290.462 714.460
+\i (00:29:42) trapsize 1489
+\i (00:29:43) pick grid 1245.786 720.417
+\t (00:29:43) last pick:  1246.000 720.000
+\i (00:29:43) move 
+\t (00:29:43) last pick:  1238.000 703.000
+\t (00:29:43) Moving R1 / R_R0603_10K / R0603.
+\t (00:29:43) Pick new location for the element(s).
+\i (00:29:44) undo 
+\i (00:29:44) trapsize 1489
+\i (00:29:44) placementedit 
+\i (00:29:45) pick grid 1132.010 716.247
+\t (00:29:45) last pick:  1132.000 716.000
+\i (00:29:46) add line 
+\i (00:29:49) zoom out 1 
+\i (00:29:49) setwindow pcb
+\i (00:29:49) zoom out 1352.116 757.349
+\i (00:29:49) trapsize 2978
+\i (00:29:50) zoom out 1 
+\i (00:29:50) setwindow pcb
+\i (00:29:50) zoom out 1338.414 758.541
+\i (00:29:50) trapsize 5957
+\i (00:29:50) zoom out 1 
+\i (00:29:50) setwindow pcb
+\i (00:29:50) zoom out 1300.291 749.011
+\i (00:29:50) trapsize 11914
+\i (00:29:50) zoom out 1 
+\i (00:29:50) setwindow pcb
+\i (00:29:50) zoom out 1297.908 746.627
+\i (00:29:50) trapsize 23827
+\i (00:29:50) zoom in 1 
+\i (00:29:50) setwindow pcb
+\i (00:29:50) zoom in 969.089 779.987
+\i (00:29:50) trapsize 11914
+\i (00:29:51) roam start
+\i (00:29:51) roam x 96
+\i (00:29:51) roam x 16
+\i (00:29:51) roam x 32
+\i (00:29:51) roam x 16
+\i (00:29:51) roam y 16
+\i (00:29:51) roam x 16
+\i (00:29:51) roam x 16
+\i (00:29:51) roam end
+\i (00:29:52) zoom out 1 
+\i (00:29:52) setwindow pcb
+\i (00:29:52) zoom out 1149.653 749.353
+\i (00:29:52) trapsize 23827
+\i (00:29:53) pick grid 253.743 1540.423
+\t (00:29:53) last pick:  254.000 1540.000
+\i (00:29:55) pick grid 329.991 263.273
+\t (00:29:55) last pick:  330.000 263.000
+   (00:29:55) WARNING(SPMHA2-118): 'DESIGN_OUTLINE' and 'CUTOUT' are the preferred subclasses for defining an outline. Use these subclasses instead of the 'OUTLINE' subclass. [help]
+\i (00:29:56) fillin confirm
+\i (00:29:58) pick grid 2441.100 325.225
+\t (00:29:58) last pick:  2441.000 325.000
+\i (00:30:00) pick grid 2393.446 1559.485
+\t (00:30:00) last pick:  2393.000 1559.000
+\i (00:30:00) zoom in 1 
+\i (00:30:00) setwindow pcb
+\i (00:30:00) zoom in 225.150 1497.534
+\i (00:30:00) trapsize 11914
+\i (00:30:00) zoom in 1 
+\i (00:30:00) setwindow pcb
+\i (00:30:00) zoom in 220.385 1478.472
+\i (00:30:00) trapsize 5957
+\i (00:30:00) zoom in 1 
+\i (00:30:00) setwindow pcb
+\i (00:30:00) zoom in 218.002 1466.559
+\i (00:30:00) trapsize 2978
+\i (00:30:02) zoom in 1 
+\i (00:30:02) setwindow pcb
+\i (00:30:02) zoom in 254.935 1539.828
+\i (00:30:02) trapsize 1489
+\i (00:30:02) zoom in 1 
+\i (00:30:02) setwindow pcb
+\i (00:30:02) zoom in 254.935 1539.829
+\i (00:30:02) trapsize 745
+\i (00:30:03) pick grid 253.595 1539.680
+\t (00:30:03) last pick:  254.000 1540.000
+\i (00:30:04) prepopup 264.615 1523.001
+\i (00:30:05) done 
+\i (00:30:05) placementedit 
+\i (00:30:05) pick grid 274.593 1516.895
+\t (00:30:05) last pick:  275.000 1517.000
+\i (00:30:06) pick grid 251.808 1520.320
+\t (00:30:06) last pick:  252.000 1520.000
+\i (00:30:06) zoom out 1 
+\i (00:30:06) setwindow pcb
+\i (00:30:06) zoom out 255.531 1512.576
+\i (00:30:06) trapsize 1489
+\i (00:30:06) zoom out 1 
+\i (00:30:06) setwindow pcb
+\i (00:30:06) zoom out 255.531 1511.981
+\i (00:30:06) trapsize 2978
+\i (00:30:07) zoom out 1 
+\i (00:30:07) setwindow pcb
+\i (00:30:07) zoom out 298.421 1442.285
+\i (00:30:07) trapsize 5957
+\i (00:30:07) zoom out 1 
+\i (00:30:07) setwindow pcb
+\i (00:30:07) zoom out 297.229 1442.285
+\i (00:30:07) trapsize 11914
+\i (00:30:07) zoom out 1 
+\i (00:30:07) setwindow pcb
+\i (00:30:07) zoom out 285.315 1177.802
+\i (00:30:07) trapsize 23827
+\i (00:30:07) zoom out 1 
+\i (00:30:07) setwindow pcb
+\i (00:30:07) zoom out 261.489 1182.567
+\i (00:30:07) trapsize 47655
+\i (00:30:08) roam start
+\i (00:30:08) roam x 64
+\i (00:30:08) roam end
+\i (00:30:08) zoom in 1 
+\i (00:30:08) setwindow pcb
+\i (00:30:08) zoom in 1235.436 829.922
+\i (00:30:08) trapsize 23827
+\i (00:30:09) drag_start grid 3070.147 -199.422
+\i (00:30:09) drag_stop -1042.466 2111.837
+\i (00:30:10) move '/ç§»`åŠ¨`å‘½`ä»`¤/' 
+\i (00:30:11) pick grid 1197.312 891.874
+\t (00:30:11) last pick:  1197.000 892.000
+\t (00:30:11) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:30:11) Moving J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM.
+\t (00:30:11) Moving J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:30:11) Moving U1 / GD32A503CCT3_LQFP-48P_GD32A503C / LQFP-48P.
+\t (00:30:11) Moving R1 / R_R0603_10K / R0603.
+\t (00:30:11) Moving C1 / CAP NP_C0603_1UF / C0603.
+\t (00:30:11) Moving R2 / R_R0603_10K / R0603.
+\t (00:30:11) Moving X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114 / SMD3225-4P.
+\t (00:30:11) Moving C2 / CAP NP_C0603_12PF / C0603.
+\t (00:30:11) Moving C3 / CAP NP_C0603_12PF / C0603.
+\t (00:30:11) Moving R3 / R_R0603_1K / R0603.
+\t (00:30:11) Moving D1 / LED_LED0603_LED / LED0603.
+\t (00:30:11) Moving J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM.
+\t (00:30:11) Pick new location for the element(s).
+\i (00:30:13) cancel '/`å–æ¶ˆæ“`ä½`œ/' 
+\i (00:30:13) placementedit 
+\i (00:30:14) setwindow form.find
+\i (00:30:14) FORM find all_on  
+\i (00:30:15) setwindow pcb
+\i (00:30:15) pick grid 2836.638 -108.878
+\t (00:30:15) last pick:  2837.000 -109.000
+\i (00:30:16) drag_start grid 2836.638 -56.458
+\i (00:30:16) drag_stop -737.475 2059.417
+\i (00:30:17) pick grid 63.127 1520.917
+\t (00:30:17) last pick:  63.000 1521.000
+\i (00:30:17) zoom in 1 
+\i (00:30:17) setwindow pcb
+\i (00:30:17) zoom in 525.379 1397.015
+\i (00:30:17) trapsize 11914
+\i (00:30:17) zoom in 1 
+\i (00:30:17) setwindow pcb
+\i (00:30:17) zoom in 503.934 1418.460
+\i (00:30:17) trapsize 5957
+\i (00:30:17) zoom out 1 
+\i (00:30:17) setwindow pcb
+\i (00:30:17) zoom out 477.724 1423.226
+\i (00:30:17) trapsize 11914
+\i (00:30:18) roam start
+\i (00:30:18) roam x 272
+\i (00:30:18) roam y 32
+\i (00:30:18) roam x 144
+\i (00:30:18) roam y 16
+\i (00:30:18) roam x 48
+\i (00:30:18) roam x 80
+\i (00:30:18) roam y 16
+\i (00:30:18) roam x 64
+\i (00:30:18) roam x 32
+\i (00:30:18) roam y 16
+\i (00:30:18) roam x 32
+\i (00:30:18) roam x 32
+\i (00:30:18) roam y 16
+\i (00:30:18) roam x 16
+\i (00:30:18) roam end
+\i (00:30:18) zoom out 1 
+\i (00:30:18) setwindow pcb
+\i (00:30:18) zoom out 1852.562 1037.665
+\i (00:30:18) trapsize 23827
+\i (00:30:18) zoom out 1 
+\i (00:30:18) setwindow pcb
+\i (00:30:18) zoom out 1804.908 1075.789
+\i (00:30:18) trapsize 47655
+\i (00:30:19) zoom in 1 
+\i (00:30:19) setwindow pcb
+\i (00:30:19) zoom in 1337.890 751.735
+\i (00:30:19) trapsize 23827
+\i (00:30:19) zoom in 1 
+\i (00:30:19) setwindow pcb
+\i (00:30:19) zoom in 1233.049 751.735
+\i (00:30:19) trapsize 11914
+\i (00:30:19) roam start
+\i (00:30:19) roam x -96
+\i (00:30:19) roam x -32
+\i (00:30:19) roam x -32
+\i (00:30:19) roam x -32
+\i (00:30:19) roam x -48
+\i (00:30:19) roam x -16
+\i (00:30:19) roam x -16
+\i (00:30:19) roam end
+\i (00:30:21) zoom in 1 
+\i (00:30:21) setwindow pcb
+\i (00:30:21) zoom in 1578.547 978.096
+\i (00:30:21) trapsize 5957
+\i (00:30:22) zoom out 1 
+\i (00:30:22) setwindow pcb
+\i (00:30:22) zoom out 1325.976 708.847
+\i (00:30:22) trapsize 11914
+\i (00:30:23) zoom in 1 
+\i (00:30:23) setwindow pcb
+\i (00:30:23) zoom in 878.021 899.466
+\i (00:30:23) trapsize 5957
+\i (00:30:25) roam start
+\i (00:30:25) roam x -16
+\i (00:30:25) roam x -16
+\i (00:30:25) roam x -16
+\i (00:30:25) roam end
+\i (00:30:26) zoom in 1 
+\i (00:30:26) setwindow pcb
+\i (00:30:26) zoom in 1255.685 729.100
+\i (00:30:26) trapsize 2978
+\i (00:30:26) zoom in 1 
+\i (00:30:26) setwindow pcb
+\i (00:30:26) zoom in 1255.686 730.888
+\i (00:30:26) trapsize 1489
+\i (00:30:28) add line 
+\i (00:30:38) add connect 
+\t (00:30:38) Pick first element.
+\i (00:30:40) pick grid 1239.304 731.186
+\t (00:30:40) last pick:  1240.000 730.000
+\t (00:30:40) last pick:  1238.000 730.600
+\t (00:30:40) Target Symbol Pin is defined on TOP.
+\t (00:30:40) last pick:  1238.000 730.600
+\i (00:30:41) mouse_pos 1275.343 744.886
+\i (00:30:43) mouse_pos 1314.361 734.462
+\i (00:30:43) mouse_pos 1311.084 729.994
+\i (00:30:43) mouse_pos 1272.365 729.696
+\i (00:30:43) mouse_pos 1272.663 735.653
+\i (00:30:44) mouse_pos 1280.407 753.524
+\i (00:30:44) mouse_pos 1275.641 762.757
+\i (00:30:45) mouse_pos 1277.130 757.396
+\i (00:30:45) mouse_pos 1280.407 747.269
+\i (00:30:45) pick grid 1290.533 722.548
+\t (00:30:45) last pick:  1290.000 725.000
+\t (00:30:45) No DRC errors detected.
+\t (00:30:45) Pick first element.
+\i (00:30:47) pick grid 1274.450 791.648
+\t (00:30:47) last pick:  1275.000 790.000
+\t (00:30:47) Pick first element.
+\t (00:30:47) last pick:  1273.583 797.189
+\t (00:30:47) Target Symbol Pin is defined on TOP.
+\t (00:30:47) last pick:  1273.583 797.189
+\i (00:30:47) mouse_pos 1272.663 744.886
+\i (00:30:47) mouse_pos 1281.598 752.630
+\i (00:30:48) pick grid 1281.598 752.630
+\t (00:30:48) last pick:  1280.000 755.000
+\t (00:30:48) No DRC errors detected.
+\i (00:30:48) mouse_pos 1288.151 747.269
+\i (00:30:49) pick grid 1288.746 737.440
+\t (00:30:49) last pick:  1290.000 735.000
+\t (00:30:49) No DRC errors detected.
+\t (00:30:49) Pick first element.
+\i (00:30:49) zoom in 1 
+\i (00:30:49) setwindow pcb
+\i (00:30:49) zoom in 1280.407 750.843
+\i (00:30:49) trapsize 745
+\i (00:30:49) zoom in 1 
+\i (00:30:49) setwindow pcb
+\i (00:30:49) zoom in 1280.407 750.844
+\i (00:30:49) trapsize 372
+\i (00:30:50) drag_start grid 1280.706 750.770
+\i (00:30:50) drag_stop 1287.630 750.323
+\t (00:30:50) Pick first element.
+\i (00:30:51) pick grid 1280.408 750.249
+\t (00:30:51) last pick:  1280.000 750.000
+\t (00:30:51) last pick:  1280.000 750.000
+\i (00:30:51) pick grid 1280.408 750.174
+\t (00:30:51) last pick:  1280.000 750.000
+\w (00:30:51) WARNING(SPMHAC-22): The pick was ignored.  It is the same as the previous pick.
+\i (00:30:52) pick grid 1280.259 750.025
+\t (00:30:52) last pick:  1280.000 750.000
+\w (00:30:52) WARNING(SPMHAC-22): The pick was ignored.  It is the same as the previous pick.
+\i (00:30:52) pick grid 1288.003 749.876
+\t (00:30:52) last pick:  1290.000 750.000
+\t (00:30:52) No DRC errors detected.
+\t (00:30:52) last pick:  1290.000 755.000
+\i (00:30:52) mouse_pos 1287.779 750.174
+\i (00:30:53) mouse_pos 1292.545 750.695
+\i (00:30:53) undo 
+\i (00:30:53) trapsize 372
+\i (00:30:53) placementedit 
+\i (00:30:54) zoom out 1 
+\i (00:30:54) setwindow pcb
+\i (00:30:54) zoom out 1290.758 751.514
+\i (00:30:54) trapsize 745
+\i (00:30:54) zoom out 1 
+\i (00:30:54) setwindow pcb
+\i (00:30:54) zoom out 1291.204 750.472
+\i (00:30:54) trapsize 1489
+\i (00:30:54) zoom out 1 
+\i (00:30:54) setwindow pcb
+\i (00:30:54) zoom out 1312.053 714.434
+\i (00:30:54) trapsize 2978
+\i (00:30:55) zoom out 1 
+\i (00:30:55) setwindow pcb
+\i (00:30:55) zoom out 1032.082 778.768
+\i (00:30:55) trapsize 5957
+\i (00:30:55) zoom out 1 
+\i (00:30:55) setwindow pcb
+\i (00:30:55) zoom out 1029.698 768.046
+\i (00:30:55) trapsize 11914
+\i (00:30:56) zoom in 1 
+\i (00:30:56) setwindow pcb
+\i (00:30:56) zoom in 1175.046 584.574
+\i (00:30:56) trapsize 5957
+\i (00:30:57) pick grid 1123.817 392.764
+\t (00:30:57) last pick:  1125.000 395.000
+\i (00:30:57) move 
+\t (00:30:57) last pick:  1352.000 390.000
+\t (00:30:57) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:30:57) Pick new location for the element(s).
+\i (00:30:58) undo 
+\i (00:30:58) trapsize 5957
+\i (00:30:58) placementedit 
+\i (00:31:00) add connect 
+\t (00:31:00) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:00) No valid items selected for the current operation, exiting.
+\i (00:31:00) placementedit 
+\i (00:31:02) pick grid 1197.682 398.720
+\t (00:31:02) last pick:  1200.000 400.000
+\i (00:31:02) move 
+\t (00:31:02) last pick:  1352.000 390.000
+\t (00:31:02) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:31:02) Pick new location for the element(s).
+\i (00:31:03) undo 
+\i (00:31:03) trapsize 5957
+\i (00:31:03) placementedit 
+\i (00:31:05) add connect 
+\t (00:31:05) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:05) No valid items selected for the current operation, exiting.
+\i (00:31:06) placementedit 
+\i (00:31:06) add connect 
+\t (00:31:06) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:06) No valid items selected for the current operation, exiting.
+\i (00:31:06) add connect 
+\t (00:31:06) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:06) No valid items selected for the current operation, exiting.
+\i (00:31:06) add connect 
+\t (00:31:06) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:06) No valid items selected for the current operation, exiting.
+\i (00:31:06) placementedit 
+\i (00:31:06) add connect 
+\t (00:31:06) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:06) No valid items selected for the current operation, exiting.
+\i (00:31:07) add connect 
+\t (00:31:07) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:07) No valid items selected for the current operation, exiting.
+\i (00:31:07) add connect 
+\t (00:31:07) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:07) No valid items selected for the current operation, exiting.
+\i (00:31:07) placementedit 
+\i (00:31:08) add connect 
+\t (00:31:08) Selected item not valid for current operation, ignored: Symbol "J3"
+\t (00:31:08) No valid items selected for the current operation, exiting.
+\i (00:31:08) placementedit 
+\i (00:31:09) pick grid 1220.318 389.189
+\t (00:31:09) last pick:  1220.000 390.000
+\i (00:31:09) move 
+\t (00:31:09) last pick:  1352.000 390.000
+\t (00:31:09) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:31:09) Pick new location for the element(s).
+\i (00:31:10) undo 
+\i (00:31:10) trapsize 5957
+\i (00:31:10) placementedit 
+\i (00:31:11) roam start
+\i (00:31:12) roam end
+\i (00:31:13) QtSignal ColorVisibilityPane CVPLayerSelectBox clicked true
+\i (00:31:14) pick grid 1207.213 389.189
+\t (00:31:14) last pick:  1205.000 390.000
+\i (00:31:14) move 
+\t (00:31:14) last pick:  1352.000 390.000
+\t (00:31:14) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:31:14) Pick new location for the element(s).
+\i (00:31:15) undo 
+\i (00:31:15) trapsize 5957
+\i (00:31:15) placementedit 
+\i (00:31:17) add line 
+\i (00:31:19) pick grid 1195.299 368.936
+\t (00:31:19) last pick:  1195.000 370.000
+\i (00:31:20) cancel '/`å–æ¶ˆæ“`ä½`œ/' 
+\i (00:31:20) placementedit 
+\i (00:31:20) zoom in 1 
+\i (00:31:20) setwindow pcb
+\i (00:31:20) zoom in 1222.701 401.103
+\i (00:31:20) trapsize 2978
+\i (00:31:21) pick grid 1203.044 390.381
+\t (00:31:21) last pick:  1205.000 390.000
+\i (00:31:21) move 
+\t (00:31:21) last pick:  1352.000 390.000
+\t (00:31:21) Moving J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM.
+\t (00:31:21) Pick new location for the element(s).
+\i (00:31:21) cancel '/`å–æ¶ˆæ“`ä½`œ/' 
+\i (00:31:22) placementedit 
+\i (00:31:22) zoom out 1 
+\i (00:31:22) setwindow pcb
+\i (00:31:22) zoom out 1188.747 538.111
+\i (00:31:22) trapsize 5957
+\i (00:31:22) zoom out 1 
+\i (00:31:22) setwindow pcb
+\i (00:31:22) zoom out 1188.748 535.729
+\i (00:31:22) trapsize 11914
+\i (00:31:22) zoom out 1 
+\i (00:31:22) setwindow pcb
+\i (00:31:22) zoom out 1183.982 530.963
+\i (00:31:22) trapsize 23827
+\i (00:31:22) undo 
+\i (00:31:22) trapsize 2978
+\i (00:31:23) placementedit 
+\i (00:31:23) save 
+\i (00:31:24) fillin yes 
+\t (00:31:24) > Sending response DoneOpenBoard
+\i (00:31:25) placementedit 
+\i (00:31:25) exit 
+\t (00:31:27)     Journal end - Tue Jul 28 15:32:50 2026

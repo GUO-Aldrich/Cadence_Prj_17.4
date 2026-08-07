@@ -14,3 +14,7 @@
 2026-07-20T22:28:40 ===> "C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxnet.dat"
 2026-07-20T22:28:40 ===> "C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxprt.dat"
 2026-07-20T22:28:40 ===> "C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstdmlmodels.dat"
+2026-07-28T15:01:19 ===> "C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstchip.dat"
+2026-07-28T15:01:19 ===> "C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxnet.dat"
+2026-07-28T15:01:19 ===> "C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxprt.dat"
+2026-07-28T15:01:19 ===> "C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstdmlmodels.dat"

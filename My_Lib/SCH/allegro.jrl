@@ -1,0 +1,821 @@
+\t (00:05:39) allegro 17.4 P001 Windows SPB 64-bit Edition
+\t (00:05:39)     Journal start - Fri Aug  7 14:39:37 2026
+\t (00:05:39)         Host=CH-ITZC-0645C User=guojt Pid=704 CPUs=8
+\t (00:05:39) CmdLine= e:\cadence\spb_17.4\tools\bin\allegro.exe C:\Users\Liyh1\Desktop\Cadence_Prj\My_Lib\PCB\PCBFootprint\molex_2239390060.dra
+\t (00:05:39) 
+\d (00:05:39) Design opened: C:/Users/Liyh1/Desktop/Task_Six/ZHD ZHD20260050B-485 版本/0630 ZHD20260050B-485 版本/PCB/r02_imu_zhd20260050.brd
+\i (00:05:39) placementedit 
+\i (00:05:42) roam start
+\i (00:05:42) roam x -48
+\i (00:05:42) roam x -16
+\i (00:05:42) roam x -32
+\i (00:05:42) roam end
+\i (00:05:43) zoom in 1 
+\i (00:05:43) setwindow pcb
+\i (00:05:43) zoom in 8992.32 6918.95
+\t (00:05:43) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:05:43) trapsize 262
+\i (00:05:50) replace padstack 
+\i (00:05:52) pick grid 8925.37 6913.72
+\t (00:05:52) last pick:  8925.00 6914.00
+\i (00:05:56) refresh padstack 
+\i (00:05:57) setwindow form.rf_pad
+\i (00:05:57) FORM rf_pad execute  
+\t (00:05:57) Starting Refreshing padstacks...
+\t (00:05:59) Opening existing design...
+\t (00:05:59) Grids are drawn 256.00, 256.00 apart for enhanced viewing.
+\t (00:05:59) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:05:59) setwindow pcb
+\i (00:05:59) trapsize 262
+\i (00:06:01) zoom in 1 
+\i (00:06:01) setwindow pcb
+\i (00:06:01) zoom in 9214.62 6957.66
+\t (00:06:01) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:06:01) trapsize 131
+\i (00:06:01) zoom in 1 
+\i (00:06:01) setwindow pcb
+\i (00:06:01) zoom in 9219.85 6954.26
+\i (00:06:01) trapsize 65
+\i (00:06:02) zoom out 1 
+\i (00:06:02) setwindow pcb
+\i (00:06:02) zoom out 9254.50 6931.77
+\i (00:06:02) trapsize 131
+\i (00:06:03) zoom out 1 
+\i (00:06:03) setwindow pcb
+\i (00:06:03) zoom out 9247.70 6930.72
+\t (00:06:03) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:06:03) trapsize 262
+\i (00:06:03) roam start
+\i (00:06:03) roam x 16
+\i (00:06:03) roam x 16
+\i (00:06:04) roam end
+\i (00:06:04) zoom in 1 
+\i (00:06:04) setwindow pcb
+\i (00:06:04) zoom in 8887.64 6900.91
+\t (00:06:04) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:06:04) trapsize 131
+\i (00:06:04) zoom in 1 
+\i (00:06:04) setwindow pcb
+\i (00:06:04) zoom in 8888.69 6902.74
+\i (00:06:04) trapsize 65
+\i (00:06:04) zoom in 1 
+\i (00:06:04) setwindow pcb
+\i (00:06:04) zoom in 8889.60 6903.40
+\i (00:06:04) trapsize 33
+\i (00:06:05) zoom out 1 
+\i (00:06:05) setwindow pcb
+\i (00:06:05) zoom out 8891.50 6906.99
+\i (00:06:05) trapsize 65
+\i (00:06:05) zoom out 1 
+\i (00:06:06) setwindow pcb
+\i (00:06:06) zoom out 8891.49 6906.87
+\i (00:06:06) trapsize 131
+\i (00:06:07) setwindow form.rf_pad
+\i (00:06:07) FORM rf_pad cancel  
+\i (00:06:07) setwindow pcb
+\i (00:06:07) placementedit 
+\i (00:06:07) zoom out 1 
+\i (00:06:07) setwindow pcb
+\i (00:06:07) zoom out 8914.51 6927.27
+\t (00:06:07) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:06:07) trapsize 262
+\i (00:06:07) zoom in 1 
+\i (00:06:07) setwindow pcb
+\i (00:06:07) zoom in 8942.22 6902.17
+\t (00:06:07) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:06:07) trapsize 131
+\i (00:06:08) zoom out 1 
+\i (00:06:08) setwindow pcb
+\i (00:06:08) zoom out 8966.80 6896.42
+\t (00:06:08) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:06:08) trapsize 262
+\i (00:06:08) zoom out 1 
+\i (00:06:08) setwindow pcb
+\i (00:06:08) zoom out 8965.22 6898.51
+\t (00:06:08) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:06:08) trapsize 523
+\i (00:06:08) roam start
+\i (00:06:08) roam x 64
+\i (00:06:08) roam y 16
+\i (00:06:08) roam x 32
+\i (00:06:08) roam y 16
+\i (00:06:08) roam x 32
+\i (00:06:08) roam x 48
+\i (00:06:08) roam y 16
+\i (00:06:08) roam x 32
+\i (00:06:08) roam y 16
+\i (00:06:08) roam x 32
+\i (00:06:08) roam x 48
+\i (00:06:08) roam y 32
+\i (00:06:08) roam x 16
+\i (00:06:08) roam x 16
+\i (00:06:08) roam y 16
+\i (00:06:08) roam end
+\i (00:06:09) zoom in 1 
+\i (00:06:09) setwindow pcb
+\i (00:06:09) zoom in 9173.30 6819.56
+\t (00:06:09) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:06:09) trapsize 262
+\i (00:06:09) zoom out 1 
+\i (00:06:09) setwindow pcb
+\i (00:06:09) zoom out 9104.26 6859.31
+\t (00:06:09) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:06:09) trapsize 523
+\i (00:06:10) delete 
+\i (00:06:11) pick grid 8981.86 7023.55
+\t (00:06:11) last pick:  8982.00 7024.00
+\i (00:06:12) delete 
+\i (00:06:13) setwindow form.find
+\i (00:06:13) FORM find all_on  
+\i (00:06:14) setwindow pcb
+\i (00:06:14) pick grid 8976.63 7019.37
+\t (00:06:14) last pick:  8977.00 7019.00
+\t (00:06:14) Symbol "#Ref"
+\i (00:06:15) pick grid 8982.91 7019.37
+\t (00:06:15) last pick:  8983.00 7019.00
+\i (00:06:15) prepopup 9141.92 6950.32
+\i (00:06:15) done 
+\i (00:06:15) placementedit 
+\i (00:06:16) pick grid 9066.60 6958.69
+\t (00:06:16) last pick:  9067.00 6959.00
+\i (00:06:19) place manual 
+\i (00:06:19) setwindow form.plc_manual
+\i (00:06:19) FORM plc_manual tree  'Components by refdes' 
+\i (00:06:22) FORM plc_manual categories Package symbols 
+\i (00:06:26) FORM plc_manual tree  MOLEX-FH-6P100W25T-1X6-800X535X470MM 'Package symbols' 
+\i (00:06:28) FORM plc_manual tree  OSC4-320X250X60MM 'Package symbols' 
+\i (00:06:37) FORM plc_manual categories Mechanical symbols 
+\i (00:06:37) FORM plc_manual tree  'Mechanical symbols' 
+\i (00:06:40) FORM plc_manual categories Format symbols 
+\i (00:06:42) FORM plc_manual categories New component 
+\i (00:06:43) FORM plc_manual tree  'CAP NP_C0402_1UF' 'New component' 
+\i (00:06:47) FORM plc_manual categories Components by refdes 
+\i (00:06:49) FORM plc_manual categories Components by net group 
+\i (00:06:50) FORM plc_manual categories Module instances 
+\i (00:06:51) FORM plc_manual categories Module definition 
+\i (00:06:52) FORM plc_manual categories Package symbols 
+\i (00:06:58) FORM plc_manual categories Mechanical symbols 
+\i (00:06:59) FORM plc_manual tree  'Mechanical symbols' 
+\i (00:07:01) FORM plc_manual categories Format symbols 
+\i (00:07:01) FORM plc_manual tree  'Format symbols' 
+\i (00:07:04) FORM plc_manual categories New component 
+\i (00:07:06) FORM plc_manual tree  RESISTOR_R0402_1K/UM/485 'New component' 
+\i (00:07:08) FORM plc_manual tree  GD32A503CX_1_LQFP48-50-700X700X170MM_GD32A503CCT3 'New component' 
+\i (00:07:08) FORM plc_manual tree 'MULTISEL YES' GD32A503CX_1_LQFP48-50-700X700X170MM_GD32A503CCT3 'New component' 
+\i (00:07:08) FORM plc_manual tree 'MULTISEL NO' GD32A503CX_1_LQFP48-50-700X700X170MM_GD32A503CCT3 'New component' 
+\i (00:07:19) FORM plc_manual advanced_settings  
+\i (00:07:19) FORM plc_manual placement_list  
+\i (00:07:21) FORM plc_manual categories Components by refdes 
+\i (00:07:21) FORM plc_manual tree  'Components by refdes' 
+\i (00:07:23) FORM plc_manual categories Components by net group 
+\i (00:07:23) FORM plc_manual tree  'Components by net group' 
+\i (00:07:24) FORM plc_manual categories Module instances 
+\i (00:07:25) FORM plc_manual tree  'Module instances' 
+\i (00:07:26) FORM plc_manual categories Module definition 
+\i (00:07:26) FORM plc_manual tree  'Module definitions' 
+\i (00:07:27) FORM plc_manual categories Package symbols 
+\i (00:07:29) FORM plc_manual tree  LQFP48-50-700X700X170MM 'Package symbols' 
+\i (00:07:29) FORM plc_manual tree 'MULTISEL YES' LQFP48-50-700X700X170MM 'Package symbols' 
+\i (00:07:30) FORM plc_manual tree 'MULTISEL NO' LQFP48-50-700X700X170MM 'Package symbols' 
+\i (00:07:32) FORM plc_manual tree 'MULTISEL YES' LQFP48-50-700X700X170MM 'Package symbols' 
+\i (00:07:34) FORM plc_manual tree 'MULTISEL NO' LQFP48-50-700X700X170MM 'Package symbols' 
+\i (00:07:35) FORM plc_manual tree  SOD882-100X60X45MM 'Package symbols' 
+\i (00:07:35) FORM plc_manual tree 'MULTISEL YES' SOD882-100X60X45MM 'Package symbols' 
+\i (00:07:36) FORM plc_manual tree 'MULTISEL NO' SOD882-100X60X45MM 'Package symbols' 
+\i (00:07:36) FORM plc_manual tree  R0402 'Package symbols' 
+\i (00:07:36) FORM plc_manual tree 'MULTISEL YES' R0402 'Package symbols' 
+\i (00:07:37) FORM plc_manual tree 'MULTISEL NO' R0402 'Package symbols' 
+\i (00:07:39) FORM plc_manual tree  'Package symbols' 
+\i (00:07:39) FORM plc_manual tree 'MULTISEL YES' 'Package symbols' 
+\i (00:07:40) FORM plc_manual tree 'MULTISEL NO' 'Package symbols' 
+\i (00:07:41) FORM plc_manual categories Mechanical symbols 
+\i (00:07:43) FORM plc_manual categories Format symbols 
+\i (00:07:43) FORM plc_manual tree  'Format symbols' 
+\i (00:07:44) FORM plc_manual tree 'MULTISEL YES' 'Format symbols' 
+\i (00:07:44) FORM plc_manual tree 'MULTISEL YES' 'Format symbols' 
+\i (00:07:44) FORM plc_manual tree 'MULTISEL YES' 'Format symbols' 
+\i (00:07:45) FORM plc_manual categories New component 
+\i (00:07:48) FORM plc_manual advanced_settings  
+\i (00:07:49) FORM plc_manual library YES 
+\i (00:07:50) FORM plc_manual library NO 
+\i (00:07:51) FORM plc_manual library YES 
+\i (00:07:51) FORM plc_manual library NO 
+\i (00:07:52) FORM plc_manual library YES 
+\i (00:07:52) FORM plc_manual tree  'New component' 
+\i (00:07:52) FORM plc_manual placement_list  
+\i (00:08:07) FORM plc_manual categories Format symbols 
+\i (00:08:09) FORM plc_manual categories Mechanical symbols 
+\i (00:08:12) FORM plc_manual categories Package symbols 
+\i (00:08:44) FORM plc_manual tree  MOLEX_2239390060 'Package symbols' 
+\w (00:08:44) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:08:45) FORM plc_manual tree 'MULTISEL YES' MOLEX_2239390060 'Package symbols' 
+\i (00:08:50) setwindow pcb
+\i (00:08:50) pick grid 9885.70 6741.10
+\t (00:08:50) last pick:  9886.00 6741.00
+\i (00:08:51) prepopup 9860.59 6981.71
+\i (00:08:51) done 
+\i (00:08:52) setwindow form.mini
+\i (00:08:52) FORM mini tree  'Package symbols' 
+\i (00:08:52) setwindow pcb
+\i (00:08:52) placementedit 
+\i (00:08:52) zoom out 1 
+\i (00:08:52) setwindow pcb
+\i (00:08:52) zoom out 9737.15 6797.59
+\t (00:08:52) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:08:52) trapsize 1046
+\i (00:08:52) zoom out 1 
+\i (00:08:52) setwindow pcb
+\i (00:08:52) zoom out 9651.37 6778.77
+\t (00:08:52) Grids are drawn 32.00, 32.00 apart for enhanced viewing.
+\i (00:08:52) trapsize 2092
+\i (00:08:53) zoom in 1 
+\i (00:08:53) setwindow pcb
+\i (00:08:53) zoom in 9747.63 6753.66
+\t (00:08:53) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:08:53) trapsize 1046
+\i (00:08:53) zoom in 1 
+\i (00:08:53) setwindow pcb
+\i (00:08:53) zoom in 9747.62 6751.57
+\t (00:08:53) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:08:53) trapsize 523
+\i (00:08:56) move 
+\t (00:08:56) Select element(s) to move.
+\i (00:08:57) pick grid 9793.65 6872.92
+\t (00:08:57) last pick:  9794.00 6873.00
+\t (00:08:57) last pick:  9888.08 6768.66
+\t (00:08:57) Pick new location for the element(s).
+\i (00:08:58) pick grid 9145.07 6912.68
+\t (00:08:58) last pick:  9145.00 6913.00
+\i (00:08:59) zoom in 1 
+\i (00:08:59) setwindow pcb
+\i (00:08:59) zoom in 8890.86 6946.15
+\t (00:08:59) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:08:59) trapsize 262
+\i (00:08:59) prepopup 8914.93 6933.07
+\i (00:08:59) done 
+\i (00:08:59) setwindow form.mini
+\i (00:08:59) FORM mini tree  'Package symbols' 
+\i (00:08:59) setwindow pcb
+\i (00:08:59) placementedit 
+\i (00:09:00) pick grid 8934.28 6928.89
+\t (00:09:00) last pick:  8934.00 6929.00
+\i (00:09:01) zoom out 1 
+\i (00:09:01) setwindow pcb
+\i (00:09:01) zoom out 8966.18 6996.88
+\t (00:09:01) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:01) trapsize 523
+\i (00:09:01) zoom out 1 
+\i (00:09:01) setwindow pcb
+\i (00:09:01) zoom out 8966.18 6995.85
+\t (00:09:01) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:09:01) trapsize 1046
+\i (00:09:02) roam start
+\i (00:09:02) roam x -96
+\i (00:09:02) roam x -32
+\i (00:09:02) roam x -16
+\i (00:09:02) roam x -16
+\i (00:09:02) roam x -32
+\i (00:09:02) roam x -16
+\i (00:09:02) roam x -16
+\i (00:09:02) roam y -16
+\i (00:09:02) roam x -32
+\i (00:09:02) roam x -16
+\i (00:09:02) roam end
+\i (00:09:02) zoom in 1 
+\i (00:09:02) setwindow pcb
+\i (00:09:02) zoom in 8699.41 6983.80
+\t (00:09:02) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:02) trapsize 523
+\i (00:09:03) zoom in 1 
+\i (00:09:03) setwindow pcb
+\i (00:09:03) zoom in 8622.00 7009.95
+\t (00:09:03) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:03) trapsize 262
+\i (00:09:03) roam start
+\i (00:09:03) roam y -16
+\i (00:09:03) roam y -16
+\i (00:09:03) roam y -16
+\i (00:09:03) roam y -32
+\i (00:09:03) roam y -32
+\i (00:09:03) roam y -64
+\i (00:09:03) roam x -16
+\i (00:09:03) roam y -48
+\i (00:09:03) roam y -48
+\i (00:09:03) roam y -48
+\i (00:09:03) roam y -48
+\i (00:09:03) roam x -16
+\i (00:09:03) roam y -48
+\i (00:09:03) roam y -48
+\i (00:09:03) roam y -32
+\i (00:09:03) roam y -16
+\i (00:09:03) roam end
+\i (00:09:03) zoom out 1 
+\i (00:09:03) setwindow pcb
+\i (00:09:03) zoom out 8889.22 7084.18
+\t (00:09:03) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:03) trapsize 523
+\i (00:09:03) zoom out 1 
+\i (00:09:03) setwindow pcb
+\i (00:09:03) zoom out 8879.79 7083.13
+\t (00:09:03) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:09:03) trapsize 1046
+\i (00:09:04) roam start
+\i (00:09:04) roam y 16
+\i (00:09:04) roam x 48
+\i (00:09:04) roam y 32
+\i (00:09:04) roam x 32
+\i (00:09:04) roam y 32
+\i (00:09:04) roam x 16
+\i (00:09:04) roam y 16
+\i (00:09:04) roam x 48
+\i (00:09:04) roam x 48
+\i (00:09:04) roam end
+\i (00:09:04) zoom in 1 
+\i (00:09:04) setwindow pcb
+\i (00:09:04) zoom in 8778.92 6958.70
+\t (00:09:04) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:04) trapsize 523
+\i (00:09:06) QtSignal ColorVisibilityPane CVPViewDropdown CurrentIndexChanged "Film: TOP"
+\i (00:09:06) QtSignal ColorVisibilityPane CVPViewDropdown activated "Film: TOP"
+\i (00:09:08) move 
+\t (00:09:08) Select element(s) to move.
+\i (00:09:09) pick grid 9047.77 7016.24
+\t (00:09:09) last pick:  9048.00 7016.00
+\t (00:09:09) last pick:  9145.00 6913.00
+\t (00:09:09) Pick new location for the element(s).
+\i (00:09:10) zoom in 1 
+\i (00:09:10) setwindow pcb
+\i (00:09:10) zoom in 8704.65 7047.62
+\t (00:09:10) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:10) trapsize 262
+\i (00:09:15) zoom in 1 
+\i (00:09:15) setwindow pcb
+\i (00:09:15) zoom in 8676.41 7054.42
+\t (00:09:15) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:09:15) trapsize 131
+\i (00:09:17) zoom out 1 
+\i (00:09:17) setwindow pcb
+\i (00:09:17) zoom out 8673.80 7054.16
+\t (00:09:17) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:17) trapsize 262
+\i (00:09:19) pick grid 8673.79 7054.17
+\t (00:09:19) last pick:  8674.00 7054.00
+\i (00:09:20) zoom in 1 
+\i (00:09:20) setwindow pcb
+\i (00:09:20) zoom in 8815.01 6992.97
+\t (00:09:20) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:09:20) trapsize 131
+\i (00:09:21) zoom out 1 
+\i (00:09:21) setwindow pcb
+\i (00:09:21) zoom out 8878.03 6947.47
+\t (00:09:21) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:21) trapsize 262
+\i (00:09:24) pick grid 8622.26 7123.74
+\t (00:09:24) last pick:  8622.00 7124.00
+\t (00:09:24) Cannot edit Symbol "Con1". It has the FIXED property.
+\t (00:09:24) last pick:  8674.00 7054.00
+\t (00:09:24) Pick new location for the element(s).
+\i (00:09:31) roam y -96 
+\i (00:09:31) roam y -96
+\i (00:09:38) pick grid 8675.61 7053.31
+\t (00:09:38) last pick:  8676.00 7053.00
+\i (00:09:39) zoom out 1 
+\i (00:09:39) setwindow pcb
+\i (00:09:39) zoom out 8838.28 7061.16
+\t (00:09:39) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:39) trapsize 523
+\i (00:09:40) roam start
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam y -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam y -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x -16
+\i (00:09:40) roam x 16
+\i (00:09:40) roam y 16
+\i (00:09:40) roam x 32
+\i (00:09:40) roam y 32
+\i (00:09:40) roam x 48
+\i (00:09:40) roam y 32
+\i (00:09:40) roam x 80
+\i (00:09:40) roam y 64
+\i (00:09:40) roam x 32
+\i (00:09:40) roam y 32
+\i (00:09:40) roam x 48
+\i (00:09:40) roam y 32
+\i (00:09:40) roam x 48
+\i (00:09:40) roam y 32
+\i (00:09:40) roam x 16
+\i (00:09:40) roam y 16
+\i (00:09:40) roam x 16
+\i (00:09:40) roam y 16
+\i (00:09:40) roam y 16
+\i (00:09:40) roam x 16
+\i (00:09:40) roam x 16
+\i (00:09:40) roam y 16
+\i (00:09:40) roam x 16
+\i (00:09:40) roam end
+\i (00:09:44) zoom in 1 
+\i (00:09:44) setwindow pcb
+\i (00:09:44) zoom in 8699.42 7132.35
+\t (00:09:44) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:44) trapsize 262
+\i (00:09:45) pick grid 8702.03 7132.87
+\t (00:09:45) last pick:  8702.00 7133.00
+\t (00:09:45) Cannot edit Symbol "Con1". It has the FIXED property.
+\t (00:09:45) last pick:  8676.00 7053.00
+\t (00:09:45) Pick new location for the element(s).
+\i (00:09:45) zoom out 1 
+\i (00:09:45) setwindow pcb
+\i (00:09:45) zoom out 8893.47 6968.63
+\t (00:09:45) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:09:45) trapsize 523
+\i (00:09:46) pick grid 9051.42 6894.36
+\t (00:09:46) last pick:  9051.00 6894.00
+\i (00:09:47) roam start
+\i (00:09:47) roam x 16
+\i (00:09:47) roam x 32
+\i (00:09:47) roam x 80
+\i (00:09:47) roam y 16
+\i (00:09:47) roam x 80
+\i (00:09:47) roam x 112
+\i (00:09:47) roam y 16
+\i (00:09:47) roam x 80
+\i (00:09:47) roam y 16
+\i (00:09:47) roam x 80
+\i (00:09:47) roam y 16
+\i (00:09:47) roam x 32
+\i (00:09:47) roam x 16
+\i (00:09:47) roam x 16
+\i (00:09:47) roam x 16
+\i (00:09:47) roam x 16
+\i (00:09:47) roam x -16
+\i (00:09:47) roam y 16
+\i (00:09:47) roam end
+\i (00:09:47) zoom in 1 
+\i (00:09:47) setwindow pcb
+\i (00:09:47) zoom in 9071.83 6795.50
+\t (00:09:47) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:09:47) trapsize 262
+\i (00:09:48) pick grid 9238.68 6980.66
+\t (00:09:48) last pick:  9239.00 6981.00
+\i (00:09:50) net logic 
+\i (00:09:50) setwindow form.mini
+\i (00:09:50) FORM mini tree  'Package symbols' 
+\t (00:09:50) Select a NET.
+   (00:09:50) Loading cmds.cxt 
+   (00:09:50) Loading fputil.cxt 
+\i (00:09:52) setwindow pcb
+\i (00:09:52) pick 8895.04 6870.30
+\t (00:09:52) last pick:  8895.04 6870.30
+\t (00:09:52) Select a PIN to assign to NET "".
+\i (00:09:53) pick 8898.70 6866.64
+\t (00:09:53) last pick:  8898.70 6866.64
+\t (00:09:53) Only component PINS can be assigned.
+\t (00:09:53) Select a PIN to assign to NET "".
+\i (00:09:54) setwindow form.find
+\i (00:09:54) FORM find nets YES 
+\i (00:09:55) setwindow pcb
+\i (00:09:55) pick 8912.82 6866.11
+\t (00:09:55) last pick:  8912.82 6866.11
+\t (00:09:55) Select a PIN to assign to NET "".
+\i (00:09:56) pick 8907.59 6848.85
+\t (00:09:56) last pick:  8907.59 6848.85
+\t (00:09:56) Only component PINS can be assigned.
+\t (00:09:56) Select a PIN to assign to NET "".
+\i (00:10:02) setwindow form.mini
+\i (00:10:02) FORM mini netlist GND 
+\t (00:10:02) Select a PIN to assign to NET "GND".
+\i (00:10:05) FORM mini netlist GND 
+\t (00:10:05) Select a PIN to assign to NET "GND".
+\i (00:10:07) FORM mini netlist GND 
+\t (00:10:07) Select a PIN to assign to NET "GND".
+\i (00:10:07) FORM mini netlist GND 
+\t (00:10:07) Select a PIN to assign to NET "GND".
+\i (00:10:08) FORM mini netlist GND 
+\t (00:10:08) Select a PIN to assign to NET "GND".
+\i (00:10:08) FORM mini netlist GND 
+\t (00:10:08) Select a PIN to assign to NET "GND".
+\i (00:10:08) FORM mini netlist GND 
+\t (00:10:08) Select a PIN to assign to NET "GND".
+\i (00:10:09) setwindow pcb
+\i (00:10:09) pick 8955.71 6984.32
+\t (00:10:09) last pick:  8955.71 6984.32
+\t (00:10:09) Only component PINS can be assigned.
+\t (00:10:09) Select a PIN to assign to NET "GND".
+\i (00:10:09) pick dbl 8955.71 6984.32
+\t (00:10:09) last pick:  8955.71 6984.32
+\i (00:10:10) pick 8824.95 7006.29
+\t (00:10:10) last pick:  8824.95 7006.29
+\t (00:10:10) PIN "CON1.8" is already assigned NET "GND".
+\t (00:10:10) Select a PIN to assign to NET "GND".
+\i (00:10:10) zoom out 1 
+\i (00:10:10) setwindow pcb
+\i (00:10:10) zoom out 8817.11 6997.40
+\t (00:10:10) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:10:10) trapsize 523
+\i (00:10:11) roam start
+\i (00:10:11) roam x -16
+\i (00:10:11) roam x -16
+\i (00:10:11) roam x -16
+\i (00:10:11) roam x -16
+\i (00:10:11) roam y -16
+\i (00:10:11) roam x -16
+\i (00:10:11) roam x -16
+\i (00:10:11) roam y -16
+\i (00:10:11) roam end
+\i (00:10:12) pick 8775.78 7131.30
+\t (00:10:12) last pick:  8775.78 7131.30
+\t (00:10:12) PIN "CON1.6" reassigned from NET "VCC_5V" to NET "GND".
+\t (00:10:12) Select a PIN to assign to NET "GND".
+   (00:10:12) Loading signal.cxt 
+\i (00:10:13) roam start
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam y -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam y -16
+\i (00:10:13) roam x -16
+\i (00:10:13) roam end
+\i (00:10:13) zoom in 1 
+\i (00:10:13) setwindow pcb
+\i (00:10:13) zoom in 8797.74 7132.35
+\t (00:10:13) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:10:13) trapsize 262
+\i (00:10:13) zoom in 1 
+\i (00:10:13) setwindow pcb
+\i (00:10:13) zoom in 8797.74 7132.35
+\t (00:10:13) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:10:13) trapsize 131
+\i (00:10:14) zoom out 1 
+\i (00:10:14) setwindow pcb
+\i (00:10:14) zoom out 8858.94 7111.16
+\t (00:10:14) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:10:14) trapsize 262
+\i (00:10:17) pick 8702.54 7124.77
+\t (00:10:17) last pick:  8702.54 7124.77
+\t (00:10:17) PIN "CON1.4" reassigned from NET "N16767375" to NET "GND".
+\t (00:10:17) Select a PIN to assign to NET "GND".
+\i (00:10:19) undo 
+\i (00:10:20) setwindow form.mini
+\i (00:10:20) FORM mini tree  'Package symbols' 
+\i (00:10:20) setwindow pcb
+\i (00:10:20) placementedit 
+\i (00:10:20) undo 
+\i (00:10:21) placementedit 
+\i (00:10:21) undo 
+\i (00:10:21) placementedit 
+\i (00:10:22) zoom out 1 
+\i (00:10:22) setwindow pcb
+\i (00:10:22) zoom out 8871.49 7047.88
+\t (00:10:22) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:10:22) trapsize 523
+\i (00:10:22) zoom out 1 
+\i (00:10:22) setwindow pcb
+\i (00:10:22) zoom out 8871.48 7038.47
+\t (00:10:22) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:10:22) trapsize 1046
+\i (00:10:23) zoom in 1 
+\i (00:10:23) setwindow pcb
+\i (00:10:23) zoom in 8522.08 7199.57
+\t (00:10:23) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:10:23) trapsize 523
+\i (00:10:23) zoom in 1 
+\i (00:10:23) setwindow pcb
+\i (00:10:23) zoom in 8551.37 7188.06
+\t (00:10:23) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:10:23) trapsize 262
+\i (00:10:23) zoom in 1 
+\i (00:10:23) setwindow pcb
+\i (00:10:23) zoom in 8723.46 7140.99
+\t (00:10:23) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:10:23) trapsize 131
+\i (00:10:24) zoom in 1 
+\i (00:10:24) setwindow pcb
+\i (00:10:24) zoom in 8734.18 7205.06
+\i (00:10:24) trapsize 65
+\i (00:10:24) zoom in 1 
+\i (00:10:24) setwindow pcb
+\i (00:10:24) zoom in 8733.78 7205.45
+\i (00:10:24) trapsize 33
+\i (00:10:25) zoom out 1 
+\i (00:10:25) setwindow pcb
+\i (00:10:25) zoom out 8714.43 7209.24
+\i (00:10:25) trapsize 65
+\i (00:10:25) zoom out 1 
+\i (00:10:25) setwindow pcb
+\i (00:10:25) zoom out 8714.55 7207.81
+\i (00:10:25) trapsize 131
+\i (00:10:25) zoom out 1 
+\i (00:10:25) setwindow pcb
+\i (00:10:25) zoom out 8721.34 7191.60
+\t (00:10:25) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:10:25) trapsize 262
+\i (00:10:25) zoom out 1 
+\i (00:10:25) setwindow pcb
+\i (00:10:25) zoom out 8727.10 7178.53
+\t (00:10:25) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:10:25) trapsize 523
+\i (00:10:26) zoom in 1 
+\i (00:10:26) setwindow pcb
+\i (00:10:26) zoom in 8946.77 6993.38
+\t (00:10:26) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:10:26) trapsize 262
+\i (00:10:26) pick grid 8958.27 6975.60
+\t (00:10:26) last pick:  8958.00 6976.00
+\i (00:10:26) move 
+\t (00:10:27) last pick:  9051.00 6894.00
+\t (00:10:27) Pick new location for the element(s).
+\i (00:10:28) pick grid 8690.47 6932.19
+\t (00:10:28) last pick:  8690.00 6932.00
+\i (00:10:28) placementedit 
+\i (00:10:28) roam start
+\i (00:10:28) roam x -160
+\i (00:10:28) roam y 16
+\i (00:10:28) roam x -16
+\i (00:10:29) roam x -16
+\i (00:10:29) roam x -16
+\i (00:10:29) roam x -16
+\i (00:10:29) roam x -32
+\i (00:10:29) roam x -16
+\i (00:10:29) roam end
+\i (00:10:31) net logic 
+\t (00:10:31) Select a NET.
+\i (00:10:33) setwindow form.mini
+\i (00:10:33) FORM mini netlist GND 
+\t (00:10:33) Select a PIN to assign to NET "GND".
+\i (00:10:34) setwindow pcb
+\i (00:10:34) pick 8591.07 7021.93
+\t (00:10:34) last pick:  8591.07 7021.93
+\t (00:10:34) Only component PINS can be assigned.
+\t (00:10:34) Select a PIN to assign to NET "GND".
+\i (00:10:35) pick 8633.44 7029.78
+\t (00:10:35) last pick:  8633.44 7029.78
+\t (00:10:35) Only component PINS can be assigned.
+\t (00:10:35) Select a PIN to assign to NET "GND".
+\i (00:10:40) pick 8575.90 7120.26
+\t (00:10:40) last pick:  8575.90 7120.26
+\t (00:10:40) PIN "CON1.1" reassigned from NET "RS485_A" to NET "GND".
+\t (00:10:40) Select a PIN to assign to NET "GND".
+\i (00:10:44) pick 8630.30 7029.78
+\t (00:10:44) last pick:  8630.30 7029.78
+\t (00:10:44) Only component PINS can be assigned.
+\t (00:10:44) Select a PIN to assign to NET "GND".
+\i (00:10:45) pick 8676.33 7027.68
+\t (00:10:45) last pick:  8676.33 7027.68
+\t (00:10:45) Only component PINS can be assigned.
+\t (00:10:45) Select a PIN to assign to NET "GND".
+\i (00:10:45) pick 8718.17 7025.07
+\t (00:10:45) last pick:  8718.17 7025.07
+\t (00:10:45) Only component PINS can be assigned.
+\t (00:10:45) Select a PIN to assign to NET "GND".
+\i (00:10:46) pick 8755.83 7028.21
+\t (00:10:46) last pick:  8755.83 7028.21
+\t (00:10:46) Only component PINS can be assigned.
+\t (00:10:46) Select a PIN to assign to NET "GND".
+\i (00:10:46) pick 8794.02 7027.68
+\t (00:10:46) last pick:  8794.02 7027.68
+\t (00:10:46) Only component PINS can be assigned.
+\t (00:10:46) Select a PIN to assign to NET "GND".
+\i (00:10:46) pick dbl 8794.02 7027.68
+\t (00:10:46) last pick:  8794.02 7027.68
+\i (00:10:47) pick 8794.02 7027.68
+\t (00:10:47) last pick:  8794.02 7027.68
+\t (00:10:47) Only component PINS can be assigned.
+\t (00:10:47) Select a PIN to assign to NET "GND".
+\i (00:10:47) pick dbl 8794.02 7027.68
+\t (00:10:47) last pick:  8794.02 7027.68
+\i (00:10:47) pick 8794.02 7027.68
+\t (00:10:47) last pick:  8794.02 7027.68
+\t (00:10:47) Only component PINS can be assigned.
+\t (00:10:47) Select a PIN to assign to NET "GND".
+\i (00:10:48) pick 8533.01 6905.29
+\t (00:10:48) last pick:  8533.01 6905.29
+\t (00:10:48) Only component PINS can be assigned.
+\t (00:10:48) Select a PIN to assign to NET "GND".
+\i (00:10:48) pick dbl 8533.01 6905.29
+\t (00:10:48) last pick:  8533.01 6905.29
+\i (00:10:48) pick 8533.01 6905.29
+\t (00:10:48) last pick:  8533.01 6905.29
+\t (00:10:48) Only component PINS can be assigned.
+\t (00:10:48) Select a PIN to assign to NET "GND".
+\i (00:10:48) pick 8858.87 6895.35
+\t (00:10:48) last pick:  8858.87 6895.35
+\t (00:10:48) Only component PINS can be assigned.
+\t (00:10:48) Select a PIN to assign to NET "GND".
+\i (00:10:48) pick dbl 8858.87 6895.35
+\t (00:10:48) last pick:  8858.87 6895.35
+\i (00:10:49) pick 8858.87 6895.35
+\t (00:10:49) last pick:  8858.87 6895.35
+\t (00:10:49) Only component PINS can be assigned.
+\t (00:10:49) Select a PIN to assign to NET "GND".
+\i (00:10:54) net schedule 
+\i (00:10:54) setwindow form.mini
+\i (00:10:54) FORM mini tree  'Package symbols' 
+\i (00:10:55) setwindow pcb
+\i (00:10:55) pick 8547.66 6877.05
+\t (00:10:55) last pick:  8547.66 6877.05
+\t (00:10:55) Please select a net with more than one pin.
+\i (00:10:58) setwindow form.mini
+\i (00:10:58) FORM mini tree  AT_35UX 'Package symbols' 
+\i (00:11:12) setwindow pcb
+\i (00:11:12) assign refdes 
+\t (00:11:12) Enter refdes in options panel.
+\i (00:11:13) pick grid 8524.12 6889.60
+\t (00:11:13) last pick:  8524.00 6890.00
+\e (00:11:13) ERROR(SPMHGE-30): Refdes was not found.
+\i (00:11:14) pick grid 8539.81 6871.82
+\t (00:11:14) last pick:  8540.00 6872.00
+\e (00:11:14) ERROR(SPMHGE-30): Refdes was not found.
+\i (00:11:15) pick grid 8546.09 6873.39
+\t (00:11:15) last pick:  8546.00 6873.00
+\e (00:11:15) ERROR(SPMHGE-30): Refdes was not found.
+\i (00:11:16) pick grid 8574.34 7137.52
+\t (00:11:16) last pick:  8574.00 7138.00
+\w (00:11:16) WARNING(SPMHGE-35): Symbol is already assigned.
+\i (00:11:17) pick grid 8574.34 7124.45
+\t (00:11:17) last pick:  8574.00 7124.00
+\w (00:11:17) WARNING(SPMHGE-35): Symbol is already assigned.
+\i (00:11:20) pick grid 8580.61 7123.40
+\t (00:11:20) last pick:  8581.00 7123.00
+\w (00:11:20) WARNING(SPMHGE-35): Symbol is already assigned.
+\i (00:11:21) pick grid 8582.18 7123.93
+\t (00:11:21) last pick:  8582.00 7124.00
+\w (00:11:21) WARNING(SPMHGE-35): Symbol is already assigned.
+\i (00:11:22) prepopup 8883.98 6998.39
+\i (00:11:22) done 
+\i (00:11:23) setwindow form.mini
+\i (00:11:23) FORM mini tree  'Package symbols' 
+\i (00:11:23) setwindow pcb
+\i (00:11:23) placementedit 
+\i (00:11:23) pick grid 8886.60 7030.82
+\t (00:11:23) last pick:  8887.00 7031.00
+\i (00:11:28) zoom out 1 
+\i (00:11:28) setwindow pcb
+\i (00:11:28) zoom out 8825.92 6995.26
+\t (00:11:28) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:11:28) trapsize 523
+\i (00:11:28) zoom out 1 
+\i (00:11:28) setwindow pcb
+\i (00:11:28) zoom out 8825.92 6987.93
+\t (00:11:28) Grids are drawn 16.00, 16.00 apart for enhanced viewing.
+\i (00:11:28) trapsize 1046
+\i (00:11:28) roam start
+\i (00:11:29) roam x -32
+\i (00:11:29) roam x -128
+\i (00:11:29) roam y -16
+\i (00:11:29) roam y -16
+\i (00:11:29) roam y -16
+\i (00:11:29) roam y -16
+\i (00:11:29) roam y -16
+\i (00:11:29) roam end
+\i (00:11:29) zoom in 1 
+\i (00:11:29) setwindow pcb
+\i (00:11:29) zoom in 8774.73 7092.60
+\t (00:11:29) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:11:29) trapsize 523
+\i (00:11:30) roam start
+\i (00:11:30) roam x 96
+\i (00:11:30) roam x 32
+\i (00:11:30) roam x 16
+\i (00:11:30) roam x 48
+\i (00:11:30) roam x 16
+\i (00:11:30) roam x 16
+\i (00:11:30) roam end
+\i (00:11:31) zoom in 1 
+\i (00:11:31) setwindow pcb
+\i (00:11:31) zoom in 8736.03 7139.68
+\t (00:11:31) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:11:31) trapsize 262
+\i (00:11:31) zoom in 1 
+\i (00:11:31) setwindow pcb
+\i (00:11:31) zoom in 8700.47 7187.80
+\t (00:11:31) Grids are drawn 2.00, 2.00 apart for enhanced viewing.
+\i (00:11:31) trapsize 131
+\i (00:11:32) zoom out 1 
+\i (00:11:32) setwindow pcb
+\i (00:11:32) zoom out 8687.92 7207.67
+\t (00:11:32) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
+\i (00:11:32) trapsize 262
+\i (00:11:32) zoom out 1 
+\i (00:11:32) setwindow pcb
+\i (00:11:32) zoom out 8687.91 7204.02
+\t (00:11:32) Grids are drawn 8.00, 8.00 apart for enhanced viewing.
+\i (00:11:32) trapsize 523
+\i (00:11:34) exit 
+\e (00:11:34) Do you want to save the changes you made to C:/Users/Liyh1/Desktop/Task_Six/ZHD ZHD20260050B-485 版本/0630 ZHD20260050B-485 版本/PCB/r02_imu_zhd20260050.brd?
+\i (00:11:36) fillin no 
+\t (00:11:38)     Journal end - Fri Aug  7 14:45:36 2026

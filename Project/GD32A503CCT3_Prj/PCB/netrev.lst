@@ -2,9 +2,9 @@
 (                                                                     )
 (    Allegro Netrev Import Logic                                      )
 (                                                                     )
-(    Drawing          : GD32A503CCT3_PCB.brd                          )
-(    Software Version : 17.4S035                                      )
-(    Date/Time        : Mon Jul 20 22:28:40 2026                      )
+(    Drawing          : gd32a503cct3_pcb.brd                          )
+(    Software Version : unreleased                                    )
+(    Date/Time        : Tue Jul 28 15:01:18 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -17,82 +17,68 @@ Ripup retain bondwire:       No
 Ripup symbols:               Always
 Missing symbol has error:    No
 DRC update:                  Yes
-Schematic directory:         'C:\Users\Guo_JT\Desktop\Cadence_Prj\Project\GD32A503CCT3_Prj\SCH\allegro'
-Design Directory:            'C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB'
-Old design name:             'C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd'
-New design name:             'C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd'
+Schematic directory:         'C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\allegro'
+Design Directory:            'C:/Users/Liyh1/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro'
+Old design name:             'c:/users/liyh1/desktop/cadence_prj/project/gd32a503cct3_prj/pcb/gd32a503cct3_pcb.brd'
+New design name:             'C:/Users/Liyh1/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/gd32a503cct3.brd'
 
-CmdLine: netrev -i C:\Users\Guo_JT\Desktop\Cadence_Prj\Project\GD32A503CCT3_Prj\SCH\allegro -y 1 -h -q netrev_constraint_report.xml C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/#Taaaaby12888.tmp
+CmdLine: netrev.exe -y 1 -i C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\allegro c:\users\liyh1\desktop\cadence_prj\project\gd32a503cct3_prj\pcb\gd32a503cct3_pcb.brd C:/Users/Liyh1/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/gd32a503cct3.brd
 
 ------ Preparing to read pst files ------
 
-Starting to read C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstchip.dat 
-   Finished reading C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstchip.dat (00:00:00.01)
-Starting to read C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxprt.dat 
-   Finished reading C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxprt.dat (00:00:00.00)
-Starting to read C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxnet.dat 
-   Finished reading C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/SCH/allegro/pstxnet.dat (00:00:00.00)
+Starting to read C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstchip.dat 
+   Finished reading C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstchip.dat (00:00:00.08)
+Starting to read C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxprt.dat 
+   Finished reading C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxprt.dat (00:00:00.00)
+Starting to read C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxnet.dat 
+   Finished reading C:/USERS/LIYH1/DESKTOP/CADENCE_PRJ/PROJECT/GD32A503CCT3_PRJ/SCH/allegro/pstxnet.dat (00:00:00.00)
 
 ------ Oversights/Warnings/Errors ------
 
 
-#1   WARNING(SPMHNI-192): Device/Symbol check warning detected. [help]
-
-WARNING(SPMHNI-194): Symbol 'PZ_2PIN_2-54MM' used by RefDes J1 for device 'CON2_PZ_2PIN_2-54MM_CON2' not found. 
-The symbol either does not exist in the library path (PSMPATH) or is an old symbol from a previous release.  
-
-Set the correct library path if not set or use dbdoctor to migrate old symbo
-
-#2   WARNING(SPMHNI-192): Device/Symbol check warning detected. [help]
-
-WARNING(SPMHNI-194): Symbol 'PZ_4PIN_2-54MM' used by RefDes J2 for device 'CON4_PZ_4PIN_2-54MM_CON4' not found. 
-The symbol either does not exist in the library path (PSMPATH) or is an old symbol from a previous release.  
-
-Set the correct library path if not set or use dbdoctor to migrate old symbo
-
-#3   WARNING(SPMHNI-192): Device/Symbol check warning detected. [help]
-
-WARNING(SPMHNI-194): Symbol 'PZ_20PIN_2-54MM' used by RefDes J3 for device 'CON20_PZ_20PIN_2-54MM_CON20' not found. 
-The symbol either does not exist in the library path (PSMPATH) or is an old symbol from a previous release.  
-
-Set the correct library path if not set or use dbdoctor to migrate old s
-
-#4   WARNING(SPMHNI-192): Device/Symbol check warning detected. [help]
-
-WARNING(SPMHNI-194): Symbol 'SMD3225-4P' used by RefDes X1 for device 'CRYSTAL-4P_SMD3225-4P_XC2OO-114-20M' not found. 
-The symbol either does not exist in the library path (PSMPATH) or is an old symbol from a previous release.  
-
-Set the correct library path if not set or use dbdoctor to migrate ol
-
 ------ Library Paths ------
 MODULEPATH =  . 
-           E:/Cadence/SPB_17.4/share/local/pcb/modules 
+           e:/cadence/spb_17.4/share/local/pcb/modules 
 
-PSMPATH =  . 
+PSMPATH =  D:/ZHD_IMU_footprint 
+           . 
            symbols 
            .. 
            ../symbols 
-           E:/Cadence/SPB_17.4/share/local/pcb/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
-           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint 
+           e:/cadence/spb_17.4/share/local/pcb/symbols 
+           e:/cadence/spb_17.4/share/pcb/pcb_lib/symbols 
+           e:/cadence/spb_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/footprint 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/sch/02/footprint 
+           C:/Users/Liyh1/Desktop/97 1633_COB/library 
+           C:/Users/Liyh1/Desktop/97 1633_COB - 2/lib 
+           C:/Users/Liyh1/Desktop/kdd studying/new studying/footprint 
+           C:/Users/Liyh1/Desktop/task2/footprint 
+           C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint 
 
-PADPATH =  . 
+PADPATH =  D:/ZHD_IMU_footprint 
+           . 
            symbols 
            .. 
            ../symbols 
-           E:/Cadence/SPB_17.4/share/local/pcb/padstacks 
-           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
-           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/Pads 
+           e:/cadence/spb_17.4/share/local/pcb/padstacks 
+           e:/cadence/spb_17.4/share/pcb/pcb_lib/symbols 
+           e:/cadence/spb_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/footprint 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/sch/02/footprint 
+           C:/Users/Liyh1/Desktop/97 1633_COB/library 
+           C:/Users/Liyh1/Desktop/97 1633_COB - 2/lib 
+           C:/Users/Liyh1/Desktop/kdd studying/new studying/footprint 
+           C:/Users/Liyh1/Desktop/task2 - 2/footprint 
+           C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/Pads 
 
 
 ------ Summary Statistics ------
 
 
-netrev run on Jul 20 22:28:40 2026
+netrev run on Jul 28 15:01:18 2026
    DESIGN NAME : 'GD32A503CCT3'
-   PACKAGING ON Jan 14 2023 14:52:27
+   PACKAGING ON Oct  7 2019 04:16:49
 
    COMPILE 'logic'
    CHECK_PIN_NAMES OFF
@@ -113,8 +99,8 @@ netrev run on Jul 20 22:28:40 2026
 
  No error detected
  No oversight detected
-  4 warnings detected
+ No warning detected
 
-cpu time      0:00:46
-elapsed time  0:00:00
+cpu time      0:06:02
+elapsed time  0:00:02
 

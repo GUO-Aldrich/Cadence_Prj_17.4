@@ -1,0 +1,152 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Padstack                                                 )
+(                                                                     )
+(    Drawing          : r02_imu_zhd20260050.brd                       )
+(    Software Version : unreleased                                    )
+(    Date/Time        : Fri Aug  7 14:39:57 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Fri Aug  7 14:39:57 2026				Page     1
+
+
+------ Pad Stack Refresh Options ------
+
+Input design  = 'C:/Users/Liyh1/Desktop/Task_Six/ZHD ZHD20260050B-485 °æ±¾/0630 ZHD20260050B-485 °æ±¾/PCB/r02_imu_zhd20260050.brd'
+Output design = ''
+Reset symbol text and size locations   = 'NO'
+
+
+------ Library Paths ------
+PSMPATH =  D:/ZHD_IMU_footprint 
+           . 
+           symbols 
+           .. 
+           ../symbols 
+           e:/cadence/spb_17.4/share/local/pcb/symbols 
+           e:/cadence/spb_17.4/share/pcb/pcb_lib/symbols 
+           e:/cadence/spb_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/footprint 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/sch/02/footprint 
+           C:/Users/Liyh1/Desktop/97 1633_COB/library 
+           C:/Users/Liyh1/Desktop/97 1633_COB - 2/lib 
+           C:/Users/Liyh1/Desktop/kdd studying/new studying/footprint 
+           C:/Users/Liyh1/Desktop/task2/footprint 
+           C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint 
+
+PADPATH =  D:/ZHD_IMU_footprint 
+           . 
+           symbols 
+           .. 
+           ../symbols 
+           e:/cadence/spb_17.4/share/local/pcb/padstacks 
+           e:/cadence/spb_17.4/share/pcb/pcb_lib/symbols 
+           e:/cadence/spb_17.4/share/pcb/allegrolib/symbols 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/footprint 
+           C:/Users/Liyh1/Desktop/kdd studying/cadence/sch/02/footprint 
+           C:/Users/Liyh1/Desktop/97 1633_COB/library 
+           C:/Users/Liyh1/Desktop/97 1633_COB - 2/lib 
+           C:/Users/Liyh1/Desktop/kdd studying/new studying/footprint 
+           C:/Users/Liyh1/Desktop/task2 - 2/footprint 
+           C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/Pads 
+
+
+------ Pad Stack Refresh Messages ------
+
+'135X320MM'  pad stack refresh starting.
+
+     '135X320MM'  pad stack refreshed successfully.
+     
+'60X150MM'  pad stack refresh starting.
+
+     '60X150MM'  pad stack refreshed successfully.
+     
+'VIA26'  pad stack refresh starting.
+
+     'VIA26'  pad stack refreshed successfully.
+     
+'60X100'  pad stack refresh starting.
+
+     '60X100'  pad stack refreshed successfully.
+     
+'PAD50SQ30D'  pad stack refresh starting.
+
+     'PAD50SQ30D'  pad stack refreshed successfully.
+     
+'PAD45CIR30D'  pad stack refresh starting.
+
+     'PAD45CIR30D'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'S50O130MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SC80MM', in directory search path.
+
+'S160R240MM'  pad stack refresh starting.
+
+     'S160R240MM'  pad stack refreshed successfully.
+     
+'S70R25MM'  pad stack refresh starting.
+
+     'S70R25MM'  pad stack refreshed successfully.
+     
+'VIA10_18'  pad stack refresh starting.
+
+     'VIA10_18'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'VIA10_22', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'V24C12', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'V20C10', in directory search path.
+
+'VIA'  pad stack refresh starting.
+
+     'VIA'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'S180R120MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S150R60MM', in directory search path.
+
+'S48R56'  pad stack refresh starting.
+
+     'S48R56'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'S150R230MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S78R33MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S60R110MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S165R60MM', in directory search path.
+
+'S125R30MM'  pad stack refresh starting.
+
+     'S125R30MM'  pad stack refreshed successfully.
+     
+'PAD53'  pad stack refresh starting.
+
+     'PAD53'  pad stack refreshed successfully.
+     
+'SS20'  pad stack refresh starting.
+
+     'SS20'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'S50R66MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S72R59MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S36R50', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SS40', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'S35R50MM', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SS32', in directory search path.
+
+'SS24'  pad stack refresh starting.
+
+     'SS24'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-286): Completed refreshing all pad stacks successfully. Warnings detected.

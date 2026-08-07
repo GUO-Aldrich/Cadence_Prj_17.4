@@ -1,6 +1,6 @@
 (ExpressProject "GD32A503CCT3"
   (ProjectVersion "19981106")
-  (SoftwareVersion "17.4-2019 S035 (4083846)  [1/14/2023]-[07/27/26]")
+  (SoftwareVersion "17.4-2019 P001 (3823098) [10/7/2019]-[07/28/26]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library"
@@ -69,7 +69,7 @@
     (DRC_Check_Pspice_Model_Lib_Path_Online "FALSE")
     (DRC_Run_Custom_Rules "FALSE")
     (DRC_Report_File
-       "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DRC")
+       "c:\users\liyh1\desktop\cadence_prj\project\gd32a503cct3_prj\sch\gd32a503cct3.drc")
     (ANNOTATE_Scope "0")
     (ANNOTATE_Mode "1")
     (ANNOTATE_Action "0")
@@ -100,8 +100,16 @@
     ("Allegro Setup Part Type Length" "255")
     ("Allegro Netlist Combine Property String" "PCB Footprint")
     ("Allegro Netlist Ignore Fixed Property" "FALSE")
-    ("Allegro Netlist User Defined Property" "FALSE"))
-  (Folder "Layout")
+    ("Allegro Netlist User Defined Property" "FALSE")
+    ("Allegro Netlist Input Board File"
+       "c:\users\liyh1\desktop\cadence_prj\project\gd32a503cct3_prj\pcb\gd32a503cct3_pcb.brd"))
+  (Folder "Layout"
+    (File ".\allegro\gd32a503cct3.brd"
+      (Type "Board File")
+      (OutputBoard ".\allegro\gd32a503cct3.brd")
+      (InputBoard "..\pcb\gd32a503cct3_pcb.brd")
+      (NetListPath ".\allegro")
+      (ActiveBoard "1")))
   (Folder "Outputs"
     (File ".\gd32a503cct3.drc"
       (Type "Report"))
@@ -175,48 +183,42 @@
       (FullPartName "GD32A503CCT3.Normal")
       (LibraryName "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\MY_LIB\MY_LIB.OLB")
       (DeviceIndex "0")))
-  (MPSSessionName "Guo_JT")
+  (MPSSessionName "guojt")
   (GlobalState
     (FileView
       (Path "Design Resources")
-      (Path "Design Resources"
-         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\gd32a503cct3.dsn")
-      (Path "Design Resources"
-         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\gd32a503cct3.dsn"
-         "SCHEMATIC1")
+      (Path "Design Resources" ".\gd32a503cct3.dsn")
+      (Path "Design Resources" ".\gd32a503cct3.dsn" "SCHEMATIC1")
       (Path "Design Resources" "Library")
-      (Path "Design Resources" "Library"
-         "C:\Users\Guo_JT\Desktop\Cadence_Prj\My_Lib\SCH\My_Lib.OLB")
+      (Path "Layout")
       (Path "Outputs")
-      (Select "Design Resources"
-         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\gd32a503cct3.dsn"
-         "SCHEMATIC1" "C02  MCU"))
+      (Select "Design Resources"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 235 0 191"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 233 0 665"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 522 28 213")
-        (Scroll "0 0")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1641 28 687")
+        (Scroll "-317 0")
         (Zoom "100")
         (Occurrence "/"))
       (Path
-         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
+         "C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
       (Schematic "SCHEMATIC1")
       (Page "C01  x"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 522 28 213")
-        (Scroll "338 79")
-        (Zoom "98")
+        (Placement "44 0 1 -1 -1 5 28 5 1641 28 687")
+        (Scroll "138 171")
+        (Zoom "106")
         (Occurrence "/"))
       (Path
-         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
+         "C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
       (Schematic "SCHEMATIC1")
       (Page "C02  MCU")))
   (LastUsedLibraryBrowseDirectory "E:\Cadence\SPB_17.4\tools\capture\library")
