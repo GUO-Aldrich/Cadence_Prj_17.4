@@ -4,28 +4,21 @@
 (                                                                     )
 (    Drawing          : GD32A503CCT3_PCB.brd                          )
 (    Software Version : 17.4S035                                      )
-(    Date/Time        : Mon Jul 20 22:54:37 2026                      )
+(    Date/Time        : Sat Aug  8 16:02:34 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
 State: Placing on layer TOP
 
-ERROR:   Could not find symbol:  J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM
 ERROR:   Could not find symbol:  J4 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM
+ERROR:   Could not find symbol:  J3 / CON20_PZ_20PIN_2-54MM_CON20 / PZ_20PIN_2-54MM
 ERROR:   Could not find symbol:  X1 / CRYSTAL-4P_SMD3225-4P_XC2OO-114-20M / SMD3225-4P
 ERROR:   Could not find symbol:  J2 / CON4_PZ_4PIN_2-54MM_CON4 / PZ_4PIN_2-54MM
 ERROR:   Could not find symbol:  J1 / CON2_PZ_2PIN_2-54MM_CON2 / PZ_2PIN_2-54MM
-         Placed symbol:  D1 / LED_LED0603_LED / LED0603 at (-279.000 483.000)
-         Placed symbol:  C3 / CAP NP_C0603_12PF / C0603 at (-172.900 473.000)
-         Placed symbol:  C2 / CAP NP_C0603_12PF / C0603 at (-74.700 473.000)
-         Placed symbol:  R1 / R_R0603_10K / R0603 at (23.500 473.000)
-         Placed symbol:  R2 / R_R0603_10K / R0603 at (121.700 473.000)
-         Placed symbol:  R3 / R_R0603_1K / R0603 at (219.900 473.000)
-         Placed symbol:  C1 / CAP NP_C0603_1UF / C0603 at (318.100 473.000)
 
 
-Placed 7 of 12 applicable (12 total) symbols.
+Placed 0 of 5 applicable (5 total) symbols.
 
 -----------------------------------------------------------------------
 

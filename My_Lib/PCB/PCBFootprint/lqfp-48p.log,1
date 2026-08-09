@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : LQFP-48P.dra                                  )
+(    Software Version : 17.4S035                                      )
+(    Date/Time        : Sat Aug  8 16:06:26 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint
+    Name      = lqfp-48p.psm
+    User      = Guo_JT
+    Machine   = GUO-PC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

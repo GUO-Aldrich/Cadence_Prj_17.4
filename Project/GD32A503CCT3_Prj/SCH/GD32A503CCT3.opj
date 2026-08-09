@@ -1,6 +1,6 @@
 (ExpressProject "GD32A503CCT3"
   (ProjectVersion "19981106")
-  (SoftwareVersion "17.4-2019 P001 (3823098) [10/7/2019]-[07/28/26]")
+  (SoftwareVersion "17.4-2019 S035 (4083846)  [1/14/2023]-[08/08/26]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library"
@@ -183,7 +183,7 @@
       (FullPartName "GD32A503CCT3.Normal")
       (LibraryName "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\MY_LIB\MY_LIB.OLB")
       (DeviceIndex "0")))
-  (MPSSessionName "guojt")
+  (MPSSessionName "Guo_JT")
   (GlobalState
     (FileView
       (Path "Design Resources")
@@ -192,33 +192,33 @@
       (Path "Design Resources" "Library")
       (Path "Layout")
       (Path "Outputs")
-      (Select "Design Resources"))
+      (Select "Design Resources" ".\gd32a503cct3.dsn" "SCHEMATIC1" "C02  MCU"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 233 0 665"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 620"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1641 28 687")
-        (Scroll "-317 0")
+        (Placement "44 0 1 -1 -1 -1 -1 5 5 28 28")
+        (Scroll "-84 0")
         (Zoom "100")
         (Occurrence "/"))
       (Path
-         "C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
+         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
       (Schematic "SCHEMATIC1")
       (Page "C01  x"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 5 28 5 1641 28 687")
-        (Scroll "138 171")
-        (Zoom "106")
+        (Placement "44 0 1 -1 -1 -1 -1 5 5 28 28")
+        (Scroll "481 510")
+        (Zoom "98")
         (Occurrence "/"))
       (Path
-         "C:\USERS\LIYH1\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
+         "C:\USERS\GUO_JT\DESKTOP\CADENCE_PRJ\PROJECT\GD32A503CCT3_PRJ\SCH\GD32A503CCT3.DSN")
       (Schematic "SCHEMATIC1")
       (Page "C02  MCU")))
   (LastUsedLibraryBrowseDirectory "E:\Cadence\SPB_17.4\tools\capture\library")

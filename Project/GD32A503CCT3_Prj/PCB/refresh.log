@@ -1,9 +1,9 @@
-Mon Jul 20 22:54:22 2026				Page     1
+Sat Aug  8 15:59:33 2026				Page     1
 
 
  
 Update Symbols/Modules Logfile
-	Mon Jul 20 22:54:22 2026
+	Sat Aug  8 15:59:33 2026
 
 ------ Module Refresh Messages ------
 
@@ -12,65 +12,4 @@ SUMMARY:    Updated 0 out of 0 modules
 ------ End Module Messages     ------
 
 
-
-(---------------------------------------------------------------------)
-(                                                                     )
-(    Refresh Symbol                                                   )
-(                                                                     )
-(    Drawing          : GD32A503CCT3_PCB.brd                          )
-(    Software Version : 17.4S035                                      )
-(    Date/Time        : Mon Jul 20 22:54:23 2026                      )
-(                                                                     )
-(---------------------------------------------------------------------)
-
-
-Mon Jul 20 22:54:23 2026				Page     1
-
-
------- Symbol Refresh Directives ------
-
-Input design  = 'C:/Users/Guo_JT/Desktop/Cadence_Prj/Project/GD32A503CCT3_Prj/PCB/GD32A503CCT3_PCB.brd'
-Output design = ''
-
-Update STEP mapping data only          = 'YES'
-Update mechanical symbols              = 'NO'
-Update format symbols                  = 'NO'
-Update package symbols                 = 'YES'
-Update shape/flash symbols             = 'NO'
-Update symbol padstacks                = 'NO'
-Preserve padstacks replaced on pins    = 'NO'
-Reset symbol text and size locations   = 'NO'
-Reset Pin Escapes (fanouts)            = 'NO'
-Ripup Etch                             = 'NO'
-Reset custom drill data                = 'NO'
-
-
------- Library Paths ------
-PSMPATH =  . 
-           symbols 
-           .. 
-           ../symbols 
-           E:/Cadence/SPB_17.4/share/local/pcb/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
-           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint 
-
-PADPATH =  . 
-           symbols 
-           .. 
-           ../symbols 
-           E:/Cadence/SPB_17.4/share/local/pcb/padstacks 
-           E:/Cadence/SPB_17.4/share/pcb/pcb_lib/symbols 
-           E:/Cadence/SPB_17.4/share/pcb/allegrolib/symbols 
-           C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/Pads 
-
-
------- Symbol Refresh Messages ------
-
-
-
------ Symbol Update Summary ----
-
-Updated symbols: 4 out 4
-    Design updated.
 

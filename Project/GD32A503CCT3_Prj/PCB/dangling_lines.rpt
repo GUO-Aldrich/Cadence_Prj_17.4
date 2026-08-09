@@ -4,7 +4,7 @@
 (                                                                     )
 (    Drawing          : GD32A503CCT3_PCB.brd                          )
 (    Software Version : 17.4S035                                      )
-(    Date/Time        : Mon Jul 20 22:18:03 2026                      )
+(    Date/Time        : Sat Aug  8 17:06:54 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
@@ -25,9 +25,10 @@ Report methodology:
 << Dangling Lines >>  - Location marked with a star (*) is dangling.
   Net                 Layer                  Length       Location
   ------------------------------------------------------------------------------------------
-  GND                  TOP                  140.885     *(46.843 408.189) to  (-12.600 315.000)
+  PB4                  TOP                  152.598      (722.472 244.811) to *(707.000 391.000)
+  PA11                 TOP                  186.849     *(1016.000 273.000) to  (913.811 191.268)
 
 << Summary >>
-  Total dangling lines:       1
+  Total dangling lines:       2
   Total dangling vias:        0
   Total antenna vias:         0

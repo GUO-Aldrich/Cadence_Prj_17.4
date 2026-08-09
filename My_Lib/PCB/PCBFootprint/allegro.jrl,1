@@ -1,27 +1,38 @@
-\t (00:05:13) allegro 17.4 P001 Windows SPB 64-bit Edition
-\t (00:05:13)     Journal start - Fri Aug  7 14:57:14 2026
-\t (00:05:13)         Host=CH-ITZC-0645C User=guojt Pid=5200 CPUs=8
-\t (00:05:13) CmdLine= e:\cadence\spb_17.4\tools\bin\allegro.exe C:\Users\Liyh1\Desktop\Task_Six\ZHD ZHD20260050B-485\PCB\r02_imu_zhd20260050.brd
-\t (00:05:13) 
-\d (00:05:13) Design opened: C:/Users/Liyh1/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint/molex_2239390060.dra
-\i (00:05:13) trapsize 960
-\i (00:05:14) zoom in 1 
-\i (00:05:14) setwindow pcb
-\i (00:05:14) zoom in -4.9070 -0.7580
-\i (00:05:14) trapsize 480
-\i (00:05:16) save 
-\i (00:05:19) fillin yes 
-\t (00:05:20) Symbol 'molex_2239390060.psm' created.
-\i (00:05:25) opencd 'C:/Users/Liyh1/Desktop/Task_Six/ZHD ZHD20260050B-485/SCH/r02_imu_zhd20260050.brd' 
-\t (00:05:26) Opening existing design...
-\t (00:05:26) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
-\i (00:05:26) trapsize 265
-\i (00:05:26) trapsize 273
-\t (00:05:26) Grids are drawn 4.00, 4.00 apart for enhanced viewing.
-\i (00:05:26) trapsize 262
-\i (00:05:26) setwindow form.mini
-\i (00:05:26) FORM mini tree  'Package symbols' 
-\i (00:05:26) setwindow pcb
-\i (00:05:26) trapsize 262
-\t (00:05:26) > Sending response DoneOpenBoard
-\t (00:05:26)     Journal end - Fri Aug  7 14:57:27 2026
+\t (00:00:01) allegro 17.4 S035 Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Sat Aug  8 16:11:57 2026
+\t (00:00:01)         Host=GUO-PC User=Guo_JT Pid=10956 CPUs=16
+\t (00:00:01) CmdLine= e:\cadence\spb_17.4\tools\bin\allegro.exe C:\Users\Guo_JT\Desktop\Cadence_Prj\My_Lib\PCB\PCBFootprint\R0603.dra
+\t (00:00:01) 
+   (00:00:01) Loading axlcore.cxt 
+\t (00:00:04) Opening existing design...
+\i (00:00:04) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged R0603
+\d (00:00:04) Design opened: C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint/R0603.dra
+\i (00:00:04) trapsize 495
+\i (00:00:04) trapsize 507
+\i (00:00:04) trapsize 495
+\i (00:00:04) trapsize 579
+\i (00:00:04) trapsize 590
+\t (00:00:04) Loaded GPU Plugin from: plugins/gpu
+\i (00:00:04) trapsize 504
+\i (00:00:04) trapsize 517
+\i (00:00:04) trapsize 504
+\i (00:00:04) trapsize 590
+\i (00:00:04) etchedit 
+\i (00:00:10) replace padstack 
+\i (00:00:11) pick grid -26.691 1.252
+\t (00:00:11) last pick:  -25.000 0.000
+\i (00:00:13) setwindow form.mini
+\i (00:00:13) FORM mini newname_browse  
+\i (00:00:17) fillin "Smd_Rectangle_315X354mm"
+\i (00:00:18) FORM mini replace  
+\t (00:00:18) Done, updated padstack.
+\t (00:00:18) 2 out of 2 old padstack REC315X354 were replaced with new padstack SMD_RECTANGLE_315X354MM.
+\i (00:00:20) setwindow pcb
+\i (00:00:20) save 
+\t (00:00:20) Performing DRC...
+\t (00:00:20) No DRC errors detected.
+\i (00:00:21) fillin yes 
+\t (00:00:21) Symbol 'r0603.psm' created.
+\i (00:00:21) etchedit 
+\i (00:00:22) exit 
+\t (00:00:22)     Journal end - Sat Aug  8 16:12:19 2026

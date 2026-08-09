@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : PZ_2Pin_2-54mm.dra                            )
+(    Software Version : 17.4S035                                      )
+(    Date/Time        : Sat Aug  8 16:10:27 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/Guo_JT/Desktop/Cadence_Prj/My_Lib/PCB/PCBFootprint
+    Name      = pz_2pin_2-54mm.psm
+    User      = Guo_JT
+    Machine   = GUO-PC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

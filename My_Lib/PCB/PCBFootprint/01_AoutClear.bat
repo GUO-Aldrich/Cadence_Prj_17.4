@@ -5,7 +5,7 @@ REM  功能：删除指定目录下所有 .log / .jrl / .log,1 等日志文件
 REM  使用方法：双击运行，或在 CMD 中执行
 REM ============================================================
 
-set TARGET_DIR=C:\Users\Liyh1\Desktop\Cadence_Prj\My_Lib\PCB\PCBFootprint
+set TARGET_DIR=C:\Users\Guo_JT\Desktop\Cadence_Prj\My_Lib\PCB\PCBFootprint
 
 echo.
 echo ============================================================
