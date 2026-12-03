@@ -1,0 +1,11 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-09042024-083309";"";
+"REFERENCE";"2083850509";"";
+"TraceParts.PartTitle";"Pico-Clasp";"";
+"TraceParts.InstanceId";"90-09042024-0833092N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"1.00mm Pitch, Pico-Clasp Low-Halogen PCB Header, Single Row, Right-Angle, Surface Mount, 1.01µm Tin Plated, Outer Positive Lock, 5 Circuits, Natural";"";
+"Part_Number_ProductPage_URL";"https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/208/208385/2083850509_sd.pdf";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.3";"";
